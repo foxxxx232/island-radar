@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:22:31.278245+00:00",
+  "updated_at": "2026-12-18T08:09:19.701498+00:00",
   "source_policy": "All curated records cite public articles. Campaign activity does not prove ad spend. Future dates are only estimates when explicitly labelled.",
   "campaigns": [
     {
@@ -596,6 +596,58 @@
       "official_url": "https://flotshelter.eworldgame.com/"
     },
     {
+      "game": "創世紀戰：放置 RPG",
+      "publisher": "LINE Games",
+      "status": "媒體預約線索（待複核）",
+      "registration_date": null,
+      "detected_at": "2026-12-18",
+      "expected_date": null,
+      "estimate": "上市時間未公布",
+      "evidence": "新聞標題提及預約，未確認官方預約頁或上市日期",
+      "source": "GNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HQTJLMXhYNHYxUmxVLTFxakxWb0NzU0hhTlF3SDkxSDhtMUlWdHNFcl8tT29rMkFfUjkxYi1xWGtORkwwM1FEWmZ5QlRmc0hRY0pNM3M2Ym8?oc=5",
+      "genre": "Games",
+      "signals": [
+        "媒體預約線索"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/d7/8c/1dd78c5e-1e09-cfde-5633-aa10e761f16c/GGAppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/ea/fc/43eafc89-6ca5-a727-e18c-a4ec459f3bb2/2611_gmi_kv_2556x1179.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/80/94/a180943e-712c-7acb-207d-99b67fe1fa2a/gmi_ss_tw_01_2556x1179.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/7d/a2/877da2e0-1ee0-c837-77bc-15a7ce7eb2e3/gmi_ss_tw_02_2556x1179.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/32/9d/d0329d3d-c99c-b91d-0f3f-581aefddf181/gmi_ss_tw_03_2556x1179.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/49/06/2a490679-4d3e-2848-21ef-e192f7015523/gmi_ss_tw_04_2556x1179.png/320x480bb.jpg"
+      ],
+      "ios_url": "https://apps.apple.com/tw/app/%E5%89%B5%E4%B8%96%E7%B4%80%E6%88%B0-%E6%94%BE%E7%BD%AErpg/id6805117419?uo=4",
+      "store_visual_source": "Apple iTunes Search, exact-title verified"
+    },
+    {
+      "game": "歌之☆王子殿下♪ LIVE EMOTION",
+      "publisher": "Gamonster Inc.",
+      "status": "媒體預約線索（待複核）",
+      "registration_date": null,
+      "detected_at": "2026-12-18",
+      "expected_date": null,
+      "estimate": "上市時間未公布",
+      "evidence": "新聞標題提及預約，未確認官方預約頁或上市日期",
+      "source": "GNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84NkJCbUxLLWpLdjBCZnV6aUlJbW5OLWc4YUFtY241MWFxSUNjUzdnd2VHS3A1VkdWU0dsMEF5TDRNUU8xSDN4V3RlYUk3RGZycTMyVmo0ZFU?oc=5",
+      "genre": "Games",
+      "signals": [
+        "媒體預約線索"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/a7/9d/16a79dcd-2fc8-7c1b-3f2a-7e59b709ad7a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/25/47/e525472d-acfe-5755-4700-454f8f2cd787/_U7d71_U54082556_1179__U24601_U0028_U76e3_U4fee1210_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/9e/bb/1e9ebbaf-1a08-7a2f-926a-c83a5b6f6458/_U7d71_U54082556_1179__U24602_U0028_U76e3_U4fee1210_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/df/4d/40df4d46-9956-959d-da61-e8a93e9cae90/_U7d71_U54082556_1179__U24603_U0028_U76e3_U4fee1210_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/7f/24/c77f249b-cf9c-2af9-f773-6bec381003cc/_U7d71_U54082556_1179__U24604_U0028_U76e3_U4fee1210_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9b/f3/f8/9bf3f8b9-c73a-7801-35a2-d429e82666d0/_U7d71_U54082556_1179__U24605_U0028_U76e3_U4fee1210_U0029.png/320x480bb.jpg"
+      ],
+      "ios_url": "https://apps.apple.com/tw/app/%E6%AD%8C%E4%B9%8B%E7%8E%8B%E5%AD%90%E6%AE%BF%E4%B8%8B-live-emotion/id6844920340?uo=4",
+      "store_visual_source": "Apple iTunes Search, exact-title verified"
+    },
+    {
       "game": "神契之印 - 血冠",
       "publisher": "SHARK ENTERTAINMENT LIMITED",
       "status": "媒體預約線索（待複核）",
@@ -620,6 +672,47 @@
       ],
       "ios_url": "https://apps.apple.com/tw/app/%E7%A5%9E%E5%A5%91%E4%B9%8B%E5%8D%B0-%E8%A1%80%E5%86%A0/id6788333666?uo=4",
       "store_visual_source": "Apple iTunes Search, exact-title verified"
+    },
+    {
+      "game": "Guesstion：20 問猜謎",
+      "publisher": "Gamtropy Co., Ltd.",
+      "status": "媒體預約線索（待複核）",
+      "registration_date": null,
+      "detected_at": "2026-12-17",
+      "expected_date": null,
+      "estimate": "上市時間未公布",
+      "evidence": "新聞標題提及預約，未確認官方預約頁或上市日期",
+      "source": "Ludens Media",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNMnoyS2JyWDdBREN0amNnQjI3QTNXZ1YxY2h1ck5Ja0lGR1FvQncwWHNPZTAtYXpCcGs0V2hyaGE2bzZDZ3F1V1o5YkhON05HN0c5ZlVBOUFKQWZSYWZETVpaVUtRWngwOXZfTGpoaFRxVHZk?oc=5",
+      "genre": "Games",
+      "signals": [
+        "媒體預約線索"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/fe/f5/bcfef579-ba1b-1784-887f-832c8b206221/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/18/d8/58/18d858ad-499f-21c4-5c4f-31aa3583aa20/Round.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/c3/e2/9bc3e291-a55c-2f71-fdde-8abf9606678f/Main.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/09/61/5a/09615aae-52a6-7afb-dd50-24b65ad5b4aa/Loading.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/44/b3/7744b3fd-5801-a692-7bff-eddd1e7230ab/Subscription_Yearly.png/320x480bb.jpg"
+      ],
+      "ios_url": "https://apps.apple.com/tw/app/guesstion-20-%E5%95%8F%E7%8C%9C%E8%AC%8E/id6796198392?uo=4",
+      "store_visual_source": "Apple iTunes Search, exact-title verified"
+    },
+    {
+      "game": "Suikoden STAR LEAP",
+      "publisher": "待核實",
+      "status": "媒體預約線索（待複核）",
+      "registration_date": null,
+      "detected_at": "2026-12-17",
+      "expected_date": null,
+      "estimate": "上市時間未公布",
+      "evidence": "新聞標題提及預約，未確認官方預約頁或上市日期",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNRHZMaGRCTFJPdldyWjIyRmNPSXJ2Nkg4UE5aZ0k1Z3lwVlh6SWVYMEJjZFVpb1M1SHBEYlpqS0RnWHAyN1hWSmtVU0M3SkhoY0RJYUI3ak9OYm9JaHVXdFNGZEVnbjhaZG83ZVNMNUpENlZPcUpVbFk0WkFZYjJwRG1MVnBKcGMwUmNUaWF4YlBuX1ZrVU5KbzFWOVotMEtXS2NLN1JXbl9MMS16aG1hcmtPWFVHREk0LWNNai1BX0tKV2NqZTRXQ0lfWUtIQkpLekVkT3VuY29jR2lnTFhlRDlXdWFOZHJJSU83SWJoSDJFRDhnMndMemlNWkVQcGQzLXJJX29FckhTMmhTWHcxSWM2RkdRSFB1UWdRaUtlNDNfNU5tLUxoSGt5NnVVNThVcUtRbXdqT0dsbWVueG5reXVSQWROTnRyd2tJTG8wTkJLZmVEMDVxbzk3eWFrSVN1SVNKZk1vNmtwWkhyaFotdG5FWDI1QUxoa3hMenJVbVhObnp2NjZIZzU0a1ROOXVETjhrQU04YXdfVEpwdGI0NnFDT0llZmdFczhGR1hleHgxbU9SQ2wxa2xoQ1NaMnJzeU5VYW9MOUVpOUZ4c0E?oc=5",
+      "genre": "待確認",
+      "signals": [
+        "媒體預約線索"
+      ]
     },
     {
       "game": "十二之天M The ONE",
@@ -765,7 +858,7 @@
     },
     {
       "game": "雷霆戰機：集結",
-      "publisher": "HongKong Dreamgame Limited",
+      "publisher": "待核實",
       "status": "媒體預約線索（待複核）",
       "registration_date": null,
       "detected_at": "2026-12-15",
@@ -774,20 +867,10 @@
       "evidence": "新聞標題提及預約，未確認官方預約頁或上市日期",
       "source": "JUKSY 街星",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Ra0Qwck5ETW5LNHZLTWdGQnVVSVJ5YjRiZmpsQnd3S1dmWmlxdmdpTzluUXpxRUprWEFsVjFia3RJbDVKYnlfaUtvdHY?oc=5",
-      "genre": "Games",
+      "genre": "待確認",
       "signals": [
         "媒體預約線索"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/12/e0/d212e0c0-1fa2-7eac-366c-f8406622ab85/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/512x512bb.jpg",
-      "screenshots": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/18/59/50185943-a2b6-7cbf-c6d1-d2eafae289dd/001.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/9d/5e/f69d5eb5-5ce4-b03b-c08e-c5b23a04fb72/006.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0d/f0/b0/0df0b0bb-6888-3616-a3f3-f8fd42fd930d/007.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/00/a8/83/00a88387-9968-d200-790d-de865b8127c1/002.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/13/9b/7b139bfb-ebe0-ac2f-4174-47f18fcee13b/005.png/320x480bb.jpg"
-      ],
-      "ios_url": "https://apps.apple.com/tw/app/%E9%9B%B7%E9%9C%86%E6%88%B0%E6%A9%9F-%E9%9B%86%E7%B5%90/id6799903239?uo=4",
-      "store_visual_source": "Apple iTunes Search, exact-title verified"
+      ]
     },
     {
       "game": "鬼滅之刃 血風劍戟",
@@ -839,6 +922,69 @@
     }
   ],
   "news": [
+    {
+      "title": "《創世紀戰：放置 RPG》開啟全球事前預約 預計 2027 年 1 月正式上市 - GNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HQTJLMXhYNHYxUmxVLTFxakxWb0NzU0hhTlF3SDkxSDhtMUlWdHNFcl8tT29rMkFfUjkxYi1xWGtORkwwM1FEWmZ5QlRmc0hRY0pNM3M2Ym8?oc=5",
+      "source": "GNN 新聞網",
+      "published_at": "2026-12-18",
+      "tags": [
+        "事前預約",
+        "上線"
+      ],
+      "source_type": "media_report"
+    },
+    {
+      "title": "《歌之☆王子殿下♪ LIVE EMOTION》繁中版今日開放事前登錄 日本周邊及事前限定商品同步開賣 - GNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84NkJCbUxLLWpLdjBCZnV6aUlJbW5OLWc4YUFtY241MWFxSUNjUzdnd2VHS3A1VkdWU0dsMEF5TDRNUU8xSDN4V3RlYUk3RGZycTMyVmo0ZFU?oc=5",
+      "source": "GNN 新聞網",
+      "published_at": "2026-12-18",
+      "tags": [
+        "事前預約"
+      ],
+      "source_type": "media_report"
+    },
+    {
+      "title": "定檔1月5日，李柯以代言，友誼時光探索快穿短劇的遊戲商業化 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wYnZYTXdHVHoyWXZDY1doLUtvNmxrWDF5a1hyOFRDNm5hVFE3Z0VRY3JDN1Iycl8yYy14OW5JMGdsNnV2Wi04VDFyMmpIdnFTN1VBY21qZWQwQ3M0Smw2R3BISVF1WkRwblE?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-18",
+      "tags": [
+        "行銷動態"
+      ],
+      "source_type": "media_report"
+    },
+    {
+      "title": "《幻獸帕魯》Epic 版上架 3 天後下架 Epic Games：會退款並免費贈送遊戲 - Ludens Media",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtRHFqamFUVnowWC1xY2haa25xM0pMSk85MlYtX3dJT2FhazB2R243WHBtTVFxNHVDSmM4anBEN05yRER5Y0JBVEQ0T1JzdXpXeVFoZ3N6c25VdTN1U2I0a1BBY0dVQnFzWG82cEdyVXJQS1NTdlRJ?oc=5",
+      "source": "Ludens Media",
+      "published_at": "2026-12-18",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
+      "title": "《GTA6》、《薩爾達傳說 時之笛》合力打破美國遊戲產業11月銷售歷史記錄 - 4Gamers",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYy1PYmY3Z1ByLXJmd2RkakdNemhyNzkzQ1A0RFp5S2JhMGtWOEFVVTQ1a3NON3M0TGk5SlA3a3cxRWlGWXNGN0dTWnM4VnphYUdzNVlBMHRQMXgxQkl0b1VDYk10YnBpa3J2b3pidWlpYXNFSFBxemE2bWNnSHJ4eFNLRTZaNVJJczd2LXNRUW95WExWUnJPVXhrUUtUREhRUGsxQV9EaEx4VTVyeVZUdW9wNVFvdm9mVVhubXJMLXFFRUdHT21ocTJvLVh6TnU4RDBiUW9NTXRRY2JpSGc?oc=5",
+      "source": "4Gamers",
+      "published_at": "2026-12-18",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
+      "title": "最佳音樂惜敗《空戰奇兵8 希孚之翼》全平台推出試玩版 記錄可繼承至正式版 - 4Gamers",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0JmUFZsb01lNmx2a1N2Z19ObjJuNzhDU2VmQUpwZElKbXZmcUtMWC14djVlQ055QkIzeDhnM21mV19OSzRGNzJrekE3cFc1YWluUzBjYXZldlhYQ3UyTkdqZVJaUDA5VXYteGY4elc4dGstcUNxT0R2UmtpYzJqN1pDV1plZkNOTURjeHczVl9sSHVUUU5n?oc=5",
+      "source": "4Gamers",
+      "published_at": "2026-12-18",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
+      "title": "紳士們準備通宵了！《徹夜麻將 兔兔秘密花園》讓系列美少女陪你打麻將 - 遊戲基地Gamebase",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DQ29xX1U2VHZsTWcxUjluNzdYWjN6ZnQ3Y3VNQXBTRGgtOFZWV2E1a2Zabjg4LWVFaGhoQjRib3VwcElGZWd3U0FRUnJyY3haRS1FT09PWG1Ud0dkY1E?oc=5",
+      "source": "遊戲基地Gamebase",
+      "published_at": "2026-12-18",
+      "tags": [],
+      "source_type": "media_report"
+    },
     {
       "title": "《鬼滅之刃 血風劍戟手遊》確定於 2027 年春季推出 - https://gamelife.tw/",
       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxONndJTUdSZnFYa3J5WFFCV3NoU05NcmZxM1FDY3FjaXUtZ1RpWmYzajdRT09xOXJZbVpBdWM3MlF2NE9CLU55MHlFR25SUkpWWlRzRjRucDdfaFFLQ0JnQlM1RzUtMmZ5dWM1RzRPckNfNTBDOWtWSmlBVFRjUGN3c3E0aTNWYzFfY3lXXzFHR09OTFdOUHR2WkVVQ3lxRm5JM09PZEZJTnhYNFZFeVJjNGlVSGFieHo3cGFLd0tBZzA2OFdHZTY0c0pPU21fQkJvOG9mdHhFLVpJaU5fQUJ6YWdSeG0xbmJPeHAyRzBNbjR5NlBTbVdhZC1PLVFobGhOcmNqR0V6cEVnNFdiWmoyQjVMUW90OHQzZWh4YnRES0ZIaU1OYk9TYTJXa2VYVE01Uk0ydk45eTdHZW01U2c?oc=5",
@@ -928,6 +1074,171 @@
     {
       "title": "大行評級｜花旗：短劇熱度降温加上新作登場，互聯網遊戲行業或重拾增長動力 - TradingView",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsMVVhWXB5MXlLZUZ3Tzl1SVBFUXhnclIxUXR6YVBZejAxRTdVUTVIZ01PZlNPWkVHLW5FR0Zsa1pKU3ZmaEpsV2M5RGZKSkQtQTdDZHo1Qmt6YTgtcGVLTFMzYUZ4UFoyZEE?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-17",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
+      "title": "《Guesstion：20 問猜謎》開放預註冊 沙發偵探團隊新作讓 AI 主持二十問 1 月 28 日上市 - Ludens Media",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNMnoyS2JyWDdBREN0amNnQjI3QTNXZ1YxY2h1ck5Ja0lGR1FvQncwWHNPZTAtYXpCcGs0V2hyaGE2bzZDZ3F1V1o5YkhON05HN0c5ZlVBOUFKQWZSYWZETVpaVUtRWngwOXZfTGpoaFRxVHZk?oc=5",
+      "source": "Ludens Media",
+      "published_at": "2026-12-17",
+      "tags": [
+        "事前預約",
+        "上線"
+      ],
+      "source_type": "media_report"
+    },
+    {
+      "title": "《DJMAX RESPECT V》新原創 DLC 系列「V STAGE」上線 以偶像競演為主題 - GNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BQkR2ZENZbmpxa2hOQkZ5em5VQ0E1Z3RuWGp2ZEpfXzVEb2lyN2dhNWs4X2VNdDQ5c2VjUk45Wl9PQmF0b21XRDJTb3IyTlVFRzV1RVhONXk?oc=5",
+      "source": "GNN 新聞網",
+      "published_at": "2026-12-17",
+      "tags": [
+        "上線"
+      ],
+      "source_type": "media_report"
+    },
+    {
+      "title": "《突擊風暴：零點》全新「吸血鬼模式」登場僅限狙擊的團隊死鬥地圖同步登場《Sudden Attack Zero Point》 - GNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZTUZESmxrS0hVSjJZVUxMa2VzUVZWZ0FkU3VlSndORU1DanMtWEpfMkYwR1hiUUREQ0Y3V3AwVVVyaUc3S3NMbW1GRHNFcVFVYVVobmJieEQ?oc=5",
+      "source": "GNN 新聞網",
+      "published_at": "2026-12-17",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
+      "title": "KONAMI 宣布《Suikoden STAR LEAP》已於 12 ⽉ 15 ⽇在 App Store 與 Google Play 開放事前預約，這是《幻想⽔滸傳》系列⾸款⼿機遊戲。\n\n《幻想⽔滸傳》系列以超過 108 名⾓⾊交織命運的宏⼤故事聞名，新作將這份傳統帶到⼿機平台，以鮮明像素美術與復古回合制戰⾾展開全新冒險。\n\n#KONAMI #SuikodenSTARLEAP - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNRHZMaGRCTFJPdldyWjIyRmNPSXJ2Nkg4UE5aZ0k1Z3lwVlh6SWVYMEJjZFVpb1M1SHBEYlpqS0RnWHAyN1hWSmtVU0M3SkhoY0RJYUI3ak9OYm9JaHVXdFNGZEVnbjhaZG83ZVNMNUpENlZPcUpVbFk0WkFZYjJwRG1MVnBKcGMwUmNUaWF4YlBuX1ZrVU5KbzFWOVotMEtXS2NLN1JXbl9MMS16aG1hcmtPWFVHREk0LWNNai1BX0tKV2NqZTRXQ0lfWUtIQkpLekVkT3VuY29jR2lnTFhlRDlXdWFOZHJJSU83SWJoSDJFRDhnMndMemlNWkVQcGQzLXJJX29FckhTMmhTWHcxSWM2RkdRSFB1UWdRaUtlNDNfNU5tLUxoSGt5NnVVNThVcUtRbXdqT0dsbWVueG5reXVSQWROTnRyd2tJTG8wTkJLZmVEMDVxbzk3eWFrSVN1SVNKZk1vNmtwWkhyaFotdG5FWDI1QUxoa3hMenJVbVhObnp2NjZIZzU0a1ROOXVETjhrQU04YXdfVEpwdGI0NnFDT0llZmdFczhGR1hleHgxbU9SQ2wxa2xoQ1NaMnJzeU5VYW9MOUVpOUZ4c0E?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-17",
+      "tags": [
+        "事前預約"
+      ],
+      "source_type": "media_report"
+    },
+    {
+      "title": "《Pokémon GO》淪為EA提款機？EA與Scopely併入沙國新公司Savvy Entertainment - 4Gamers",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbXZydG9pZXBjUnpreFEyZ29vNm9NR2pRYWRtdU5PRV9XcVk2U1BHeW12NjhPREQxblg2V0VMdjBKVXo3YTliUldUMjZ3TGFROUQ3LW9UQnhVSVFTandaQ1J1NFJmRjdfb2htVDBROUFPZHZpYllVOFB1bHlaN1pNOExtVXdDM3ZxMm5LMTU2MA?oc=5",
+      "source": "4Gamers",
+      "published_at": "2026-12-17",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
+      "title": "《Fate/EXTRA Record》體驗版微雷試玩：卡牌構築連擊指令 挑戰七日的首輪月之聖杯戰爭 - 4Gamers",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUjMzTFY4ekg3RUZZNHJabDNCa2NPcEhFeG5jcjcwOUF1OHpBU2lDUmFlb0ZaNFk5RWxzSE1WQTN1X3hmQnFTUlh4VzFRa2dKc0pLdjBBa0dLUEpLYjVUZmZEWnpnNEdTejJsRm1fQzFnckpTeF9CcWRqb2JjMkZ3bENlbmVETDRHeFE?oc=5",
+      "source": "4Gamers",
+      "published_at": "2026-12-17",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
+      "title": "EGS一日限免《沙石鎮時光》極好評農場經營24小時限時免費 打造荒漠工坊拯救殘破小鎮 - 4Gamers",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMmswNTlXakgtWXlYMVlqb1h1YXpOSEI1RWtMTzd3WVIwaGJkc0gwdEs4RHk2bEJsb1BYQmo2M0wwRkVxVDNzdXAzd1RzUlZRZVBhU1l0ekFKb3JUU2R2TC1aYlhaS3E4QWFkTllBSC12N1lNZTBQZ0Zsd3NpNGdwS2NuOFJkcjBNdjJKTVZjODAzajB0dG1GMUxwUnRaWXp1S0tiOG50aG9jRnpaU2JyQkxWNmprZVFwNXEtUmlLd01QR25GQ3pvaA?oc=5",
+      "source": "4Gamers",
+      "published_at": "2026-12-17",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
+      "title": "Riot透露3～4款新作開發中，害怕重蹈《2XKO》覆轍、《英雄聯盟》MMO 仍遙遙無期 - 4Gamers",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2lWeXAzVVNCLW9JcWhfUDBFOE9BVHhoSEVtUms4WjdMVURfM1VRYUdxM2pBWTRicEgwSWdUNHJZSjhVQVJuLWh0VTZTWXpnYU5tY09FWWNnbnNhM2IzbGhsdGtvNHdUNlZkbFRHaWQ5ZmlKQ29YLU05UlhTT3o3YlNId0xCUkhUQkFITUNIMA?oc=5",
+      "source": "4Gamers",
+      "published_at": "2026-12-17",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
+      "title": "《赤血沙漠》開發商珍艾碧絲新作《多可比》時隔5年發表新影片 預告2028推出 - 4Gamers",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOTlDSFRjR3JGQUVtWVk1WE93LWIxbTh6VXBUNTBKUzlneTg3T3d4RzJ6UDRGeUZlMVMzREg4NWw4MExPS2w5Qnp0dmZ6QUc2NHJmc3hyTTB1V2Z1YmJXalFYdURyTS1yLXJoTzFEZ2hYVFV0SzBlcno4LVo3OUpESThMZEpQWlljdHdfNXljbzNLamZ5US1YaQ?oc=5",
+      "source": "4Gamers",
+      "published_at": "2026-12-17",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
+      "title": "《徹夜麻將 兔兔秘密花園》首度公開 專為紳士打造的超不現實麻將 - 4Gamers",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcFg4cWJrMmg4WUcwTWYwZ3JGa2tndFpvaU9zbTNpdEprM2RmOUdKWktCVklPZEFOLWJlOHpHcnF6MUpKemtyN3hJclFQQjNHbzJtMlV1eEc5ek9OVThhM2lEbm9UclB2TFROb1Q2OEpuazRraS1xNjBfejNEdExmRmZxTF9FMWlJMG5SZQ?oc=5",
+      "source": "4Gamers",
+      "published_at": "2026-12-17",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
+      "title": "NEXON「跑跑卡丁車」1/14展開CBT，首度開放「16人淘汰制道具賽」 - 遊戲基地Gamebase",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xTkZocDdlbVZOYjNGNzYxNzlNc2hTbDlTSXF4NzlFdmhJTHF5aUlxNGdXMmRqZWVvelNWNThtXzRCdlBmdHJJMGNpNTVNN3UwOW9YekhvWWdFU2NCX2c?oc=5",
+      "source": "遊戲基地Gamebase",
+      "published_at": "2026-12-17",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
+      "title": "《DEATH NOTE 死亡筆記本》20週年紀念快閃店暗黑降臨西門地下市！ - 遊戲基地Gamebase",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xM0pxTnE5Vy1haGRod0xwXzVVdGdpQ3p1bzBUTGtYZGM1a1ZTbUF4MDF0YzhsZkxxZ3Q0V01RWTdZaUpZTU1aRXpuNDBnY09zXzJJTnpvY1VTbUtoSnc?oc=5",
+      "source": "遊戲基地Gamebase",
+      "published_at": "2026-12-17",
+      "tags": [
+        "行銷動態"
+      ],
+      "source_type": "media_report"
+    },
+    {
+      "title": "絢爛繪卷和風動作RPG《朧村正怪奇譚》連續4天公開實機遊玩影片！〈妖貓‧白蛇〉上線 - 遊戲基地Gamebase",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qSGFWWFlZcG52aUpicmJCV255SGoydlp4d2ZtRUpnOUplbjhyN2p0VXMxZklSZWdpNnFvTWUzTjJIT3VidVhiTFRWVzU5WFBhcnB0dUFzdWd6R3g1ZkE?oc=5",
+      "source": "遊戲基地Gamebase",
+      "published_at": "2026-12-17",
+      "tags": [
+        "上線"
+      ],
+      "source_type": "media_report"
+    },
+    {
+      "title": "《真珠美人魚》快閃店華山登場！八位公主一字排開，反派角色首現身驚豔全場 - 遊戲基地Gamebase",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pUjRVbFIyTXNCdHhMU3FEa0FuYW95TF9vMUVycElFTUtCZDN5T0R5bW1DQnRyUVZXNm1aazVaa09NODVNYVF4czhFOWs0QVQ0eHpvNWJBaG5DLXFZcVE?oc=5",
+      "source": "遊戲基地Gamebase",
+      "published_at": "2026-12-17",
+      "tags": [
+        "行銷動態"
+      ],
+      "source_type": "media_report"
+    },
+    {
+      "title": "《ROBLOX》熱門射擊遊戲《RIVALS》入選 2027 電競國家盃 - GNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44S19iWDdGYXZNUDVfaUtBSVJTLWZMX3M3QUE4aXZ1ZUFYbWg2Nk5naW1BMU12cmdNb2ZUQzNKVjZrc0Rqd3Y3aW42Q25xS2dFSlI1ek5xdXc?oc=5",
+      "source": "GNN 新聞網",
+      "published_at": "2026-12-17",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
+      "title": "相隔五年公開新畫面！《多可比》曝光最新實機影片 展現電話亭秘境與《赤血沙漠》街機小遊戲等內容 - GNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12TXVzdzRQUXNQX3I0OGljMk92XzRWdENYUGlCWTJwRWpPWTZSTWp4a2l1Y1ExTGlibVZHYk9oUFBPcHIwVGlMTm5XVWVrV3BTUXF4LUxyX1U?oc=5",
+      "source": "GNN 新聞網",
+      "published_at": "2026-12-17",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
+      "title": "月面聖杯戰爭再次開打！ 《Fate/EXTRA Record》體驗版試玩報導《フェイトエクストラレコード》 - GNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KYWRRbTVSTXZ1dHVFd0F4dlpQaDlrSWU3VjBaTHhYd2ZWMlUzbkFhVXc1ak10YTBNdzVXWjBKWVFCQ3VVamo5bE4yT0g5RjZkNHBzVHJmODY?oc=5",
+      "source": "GNN 新聞網",
+      "published_at": "2026-12-17",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
+      "title": "《軌跡》系列最新作《界之軌跡 II》2027 年登場 迎向卡爾瓦德共和國篇結局 - GNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GM1hrRnpuN29Xa3dNRUNfQXRnZGNmWWVXVkJYY2ZiSTh0WEUtdGRYOVFqRGNialN4Q2xGSlpXbkRBamFydE5mU2dCdFo0Nlk4UU14MzF4Y0s?oc=5",
+      "source": "GNN 新聞網",
+      "published_at": "2026-12-17",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
+      "title": "大行評級｜花旗：短劇熱度降温加上新作登場，互聯網遊戲行業或重拾增長動力 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyOFlJM09jRzdnOXBtbTMtU042bkJCNlJfbmhzNjUxLTNRU1JPUlFhOXFvUHJtR1JTV1FLVWsyQjVOVU5vUUFpUk1MRy15MTM2TjhhTjdrazM0QTFqLUd6WlY4X3J6WDg5YWc?oc=5",
       "source": "TradingView",
       "published_at": "2026-12-17",
       "tags": [],
@@ -1322,6 +1633,84 @@
       "tags": [
         "行銷動態"
       ],
+      "source_type": "media_report"
+    },
+    {
+      "title": "《瑪奇Mobile》解放禁忌之力全新轉職職業「暗黑術士」降臨愛爾琳《Mabinogi Mobile》 - GNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tTG9tcWlrT0t2aFl4VEJRVDZKMFlFVUZsUkVsSFRodnpuZy1ldlVKb2FERzQ3U1hncHRETkZ6S0FQS05uV09pNDF2dnE0b0QtOURZUTlnUTA?oc=5",
+      "source": "GNN 新聞網",
+      "published_at": "2026-12-16",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
+      "title": "《泡泡餐廳營業中》今日正式雙平台上線 限定店員「土地公」駕到、首季推出夜市主題傢俱與造型 - GNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vZ0VKbVl2WE1jRXhFVEJNQVFHMlhOSjZ6TlpDWkYzSmlJTG0zd3pNWjJCa0laNFlMQnd2OEw5NmJYZGh6UjdqbGQ3MEYyTGk1V0VVYkV4Y08?oc=5",
+      "source": "GNN 新聞網",
+      "published_at": "2026-12-16",
+      "tags": [
+        "上線"
+      ],
+      "source_type": "media_report"
+    },
+    {
+      "title": "湊成「役」就能出招 Roguelike 卡牌遊戲《妖怪花札》試玩版開放挑戰第一區頭目酒吞童子 - GNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CN0ZWYTBHZHpqTTlCdEVEZVdVbXV4Mk9KNWdOcnJ4Y25GQW4zakVURmtMdHZhVlBvQ0pYcURickw2X1QyUE9rRnkzUVlhLUtsWmNNSGdBME4?oc=5",
+      "source": "GNN 新聞網",
+      "published_at": "2026-12-16",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
+      "title": "機甲跑酷射擊《EMPULSE》改免費遊玩 1047Games創辦人宣告不再做服務型遊戲 - 4Gamers",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUFJsU2kwR0ZlQ1R3ZTBqanVHLUJ0TjgwcGpnNjd3UVRWNy11a0FtOTJkd094OXhfVHZManhqZ2dRWUM2OW1mME9LZnAwc09VNldmRWFSTVJ2Q2NxR0N3eXBnNEdhQjVjekNBeHVscGk0ZnN1dEZUbUFrRWppdG9XRHBNV1FucFAyRXRqSlB1WndQYk5yY09LN1hCMlBLN3c?oc=5",
+      "source": "4Gamers",
+      "published_at": "2026-12-16",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
+      "title": "《白銀之城》凌晨3點台灣實況主集體開台引發討論 Twitch空投別錯過 - 4Gamers",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUFRYMW1UTVQtc25fRUZGdVlEVndrMG9CMkhpQmZ3SUZBcnBqMlVjd3IyV2dWUkJja3RRRjk0YWJuT2N4WUEwZ0pVOHpsenhsRXYtV0VEZ0s0cG81WkdRR01wV09EX0lDVXE3WnJQLV8tZl8tdkxyYTFaT1VCYVhDdTVsdXdQVk95WjRfTw?oc=5",
+      "source": "4Gamers",
+      "published_at": "2026-12-16",
+      "tags": [
+        "行銷動態"
+      ],
+      "source_type": "media_report"
+    },
+    {
+      "title": "《進擊的巨人3》典藏版開箱 各種立體機動裝置創意周邊 - 4Gamers",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSHVsanh0VnlNTmdiaDBBdmNLemx5NllrQ0drSjhiT3RsZk1FTk5tdkttaHREX3pVM05Wc1Exd3FKWjc1bG9pTUZxZi1WT0w2eDBsNmlzbEFFenFiM0xjSHE2WHU1b1N5bUJ4VFNDTVp6QUR6VzZEVFI4UFBnRTB5dENwbDlpTl9hYm5xUnd3TnBqcGc?oc=5",
+      "source": "4Gamers",
+      "published_at": "2026-12-16",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
+      "title": "軍事 RTS《戰壕陣線 Defilade》搶先體驗開跑！強調高度擬真 AI 單兵戰術與醫療救援系統 - GNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yWjRMaFdQTmVxZk9nR1lTRVh5a2NnYjBDVHZaa0lRZHQ1TUNhcHE2OWFUVEE2eC1tYm05NDBMYmVRMElCMWl2SDItZVZMemZLUC1sV2lfc2U?oc=5",
+      "source": "GNN 新聞網",
+      "published_at": "2026-12-16",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
+      "title": "JAM Project 以演唱《超級機器人大戰》系列 41 首原創主題曲偉業 獲金氏世界紀錄認證 - GNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9icWM5d2lJUFNMckRfcGR4X2Q0N0hrV3hqWGdRWGdZUjZlaW5GVWRsdFEwXy1CSFBvN2FVb25Ta3NaN25xZ2MzazU4Skl0VWxYS2taZm9PYjE?oc=5",
+      "source": "GNN 新聞網",
+      "published_at": "2026-12-16",
+      "tags": [
+        "行銷動態"
+      ],
+      "source_type": "media_report"
+    },
+    {
+      "title": "《萬千星輝頒獎禮》10強名單出爐 視帝后競爭激烈 (19:02) - 20261216 - 明報 Our Lifestyle",
+      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQREFZVnJ2NnBibkFUSHR0cG1RdXlfRXF6X0txZGZJa3BTN2NGSFBzYlp2UVg1SWdZWXU2emMxYXhHeW5fc0EwM1hUMkMyRlJXSzl1c1hHQUJxNWc2MEkzV1RfcGFXT29kd3BZQ2gxV2p3SkxnRG51VDlpNGxVNFF0YUtXdy04VjhnckNHc29xZDJnck95Sm1pRENTZG02VE5IenlDelJnQzhTYkJ4em9fT2UwaFYxRWtpOGhuTGp4VEUzZGdUbDU2ZVM1c01tNF9INFlOMV81Rl9oRHlZSVZ1UkJIempCRE9BQWxZTmNab2R4V3owSmhJak1hSHVFanhzVTUxZngzTldnUVozeXZhU2lrSVJXZzA4Nk1hX1prSmZLUkQ1ZjIyWVFzSFNnM3dpUk5nMlEtUl9CRkFiWFZUVXc4cnRpU0ZudjRZWGl2azg0UnBEODFKWmt5bnJTS0E1V2Z3OWJ0VmVLaHNaSm1TVEo4TQ?oc=5",
+      "source": "明報 Our Lifestyle",
+      "published_at": "2026-12-16",
+      "tags": [],
       "source_type": "media_report"
     },
     {
@@ -1878,6 +2267,22 @@
       "source_type": "media_report"
     },
     {
+      "title": "《決勝時刻：現代戰爭4》就誤發點數回收事件認錯 補回扣除額度+10枚通行證代幣 - 4Gamers",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObG9qUjJJSUUyczcxdlFHMW9uZV9SV0ZENnEzcEl6UFN3dUN3NmpmcGxNZnBYN3Z5RGhNYUNCSHo0ODBpQjFrNXd3S2FPTlpTXzNZVnpIenZBQlI4SjdrdE5ZNEFCZ3BBT0kzVXU3VDNfaG9FMTQ0RGV2b3E0QmJONEwxV2VLQW8xNDVzcFJubmhNNjhzNHVpRTg0bDdiMGxKV2ZGX2ZB?oc=5",
+      "source": "4Gamers",
+      "published_at": "2026-12-15",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
+      "title": "玩家連續800天花式擊敗「武裝飾帶」等到《機戰傭兵》新作 最終回換回首日機甲完美謝幕 - 4Gamers",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSm9xZGVjb292VTRHMldlN0p3cEp1SVpoMW4zT1k4NXI2SlA0UU43YXJUVFRCSTl2T1dxR05MYllaaFVKaUV2ekpMT2hSb3E2d1FLcjNKeTZzMFZjY3R5MTZzUUNJY3NLVDVudVZoSHNBWmpUY3pMTmtVUnE3eDR2LW93NjlQcEp4RzlFMzVSS3FncERFbHpqcldKTUpJdDQ?oc=5",
+      "source": "4Gamers",
+      "published_at": "2026-12-15",
+      "tags": [],
+      "source_type": "media_report"
+    },
+    {
       "title": "《白銀之城》今日正式上線！現已登陸Android、iOS、PC、PlayStation®5平台，玩家可獲得相當於146抽的抽卡資源。 - Paradaily",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IWFI5d0ozOHdHTHZyem9FU1RzWG1sQlllZXJFMWtXTlZmdklfRXNrZnVvZWJON29RNXI2M3NhcWZCRlRLZmNjUldEVWdyMnN5Q1JQS0hDX0RVSHh2OVN5UUphbVBReFZjVC1lQUFJMA?oc=5",
       "source": "Paradaily",
@@ -1942,328 +2347,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNGdOMEticzFjdmtBdGV1WVBLMnJrRlVwZ0FiYjlSRTZxMFF2SGJBR0dzOWFqWXh4VGNFbFJkWkZMQWtEQVRaYVNLSzN2N05iZmZOX01kMHdfWWpnRmYyTkNTdHQyUm5FSllaSWJ6UFBPUDhVbWJZZnhZMVB0TWtDRFlmNGwtem1tbGdBeGkzNXFSVG9LaDFmLW8taExSdlhoNGVMTjd3ZElqT0RVYklqQUpGSVk3aXpEOXBpTUxORnBtZw?oc=5",
       "source": "4Gamers",
       "published_at": "2026-12-14",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "「TAMASHII FEATURE AREA」12/17至12/27，誠品生活新店3樓盛大登場！ - 遊戲基地Gamebase",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xLTBOTG00WEZacTFsdU55ZjE1dkM3SnhIQXJuR3h4WG1DYkJVcS1UOE1ycGRBX2FNcGhtSUxIajlkVEZsaTVvcjd3SG1WTGVEQUljTUh4R25GTC1tR1E?oc=5",
-      "source": "遊戲基地Gamebase",
-      "published_at": "2026-12-14",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "台灣原創團隊Stitches Games 首款手遊《我的異能學院: 對決》2027 年 iOS／Android 雙平台推出 - 遊戲基地Gamebase",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuMFIwSGxnUGlOVUpQZ1ptckVnMUVjSTl3VmtSTXZWcWJkU1dQbGJuVVpXbXhPVmdsSFNncWFUa3c5OXZyZW9hRTg5bW9uXzdMMXdUQ0lDVFl1Q1JQU1E?oc=5",
-      "source": "遊戲基地Gamebase",
-      "published_at": "2026-12-14",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "《活俠傳》錄音室專輯「君所願兮江湖行」，12 月 20 日花博流行館首賣 - 遊戲基地Gamebase",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fLUpQdlE4ZHB1UEdtSk5lYm5iLU1xaTdGeWRWT1A3Y3h6NFpLeVZCazJuU09FWGJBek1WR0xYMnRyb2lvaTRQZkFrbjRuTjY1NGp3TTI5RlJ2SmhSblE?oc=5",
-      "source": "遊戲基地Gamebase",
-      "published_at": "2026-12-14",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "大世界偵探ARPG《白銀之城》今日正式上線！ - 遊戲基地Gamebase",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZaTBSMnc2ZHVFbTFGdEVXZ2gtbzVUTnFjeFpaZmV6emFWeTlneXVMRWRra3FwT3BscktITDlmZ0dQZjhuaGlQdHJzSGh3dm0tVk13SHNFMTdXMksteUE?oc=5",
-      "source": "遊戲基地Gamebase",
-      "published_at": "2026-12-14",
-      "tags": [
-        "上線"
-      ],
-      "source_type": "media_report"
-    },
-    {
-      "title": "《飄流幻境Re:星之方舟》攜手「孫東寶台式牛排教父」聖誕合作，北中南三地同步快閃送好禮 - 遊戲基地Gamebase",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13N1FycmlidklkVWE2TFRtVjk0ekNhbVJJdXVEZmdOdUhLWXBlYUtMVGFWSmpZNWZaMDRjMWplbC11VjhlSzZDZWN4VE9ZSVJJYVlRTkZFVFhTOTJmQ0E?oc=5",
-      "source": "遊戲基地Gamebase",
-      "published_at": "2026-12-14",
-      "tags": [
-        "行銷動態"
-      ],
-      "source_type": "media_report"
-    },
-    {
-      "title": "Steam願望清單突破40萬的話題新作！俳句冒險遊戲《OKU：心奧》確定登上Google Play - 遊戲基地Gamebase",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TYzNvbElqaGMyWFlSbENOWmJxbVFtTy1BRVQ2M2xSY2RNc2Rqb3AtaVZOQnFPM2V2Qnd0NUZkd19NZGduZWFPVnZnSmtnSXlnQmZlN0FXSXhUN0Nzanc?oc=5",
-      "source": "遊戲基地Gamebase",
-      "published_at": "2026-12-14",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "《流亡黯道2》1.0正式版上線，史詩主線最終章與瓦爾克拉斯征服者登場 - 遊戲基地Gamebase",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VTklybzg3b1lCRDZCbkVMRGlMWHVsTGp1TkxBM21QQzk3ZG9BM0ctZ1I4SG55NmRscEQ3ZDdOaEhKaFB5aEVzbE9rczd2MmNXT2tmbWV1ZU9vaHFkNnc?oc=5",
-      "source": "遊戲基地Gamebase",
-      "published_at": "2026-12-14",
-      "tags": [
-        "上線"
-      ],
-      "source_type": "media_report"
-    },
-    {
-      "title": "《原子之心》IP新作首度公開實機展示，多款Level Infinite合作產品亮相TGA 2026 - 遊戲基地Gamebase",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOUThic2MwQ3NBT0RzVHlrX3BjdExnNnlPTzFfaXppZTJGSk9zVkRmSGs3eExFSG1DZGpCMWxEQmp3NkJCOXpOX0dRaHdqVTR2VG9uQl9iTEVKWjdzZ2c?oc=5",
-      "source": "遊戲基地Gamebase",
-      "published_at": "2026-12-14",
-      "tags": [
-        "行銷動態"
-      ],
-      "source_type": "media_report"
-    },
-    {
-      "title": "MOZA Racing 推出 PlayStation授權賽車模擬器新品，2027台北電玩展試玩《跑車浪漫旅7》挑戰賽贏R5S Pro套裝 - 遊戲基地Gamebase",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HNktyYkM4YmpUTnlfTzZFWmN6VGZoUThsQTRIaE9VdDhYWjVYa0U1eEV5d05FOERZdllTNjNBckRLb3hObGdfZEV6MUtKcHgyVjJkU1dwbTgtZUlYbkE?oc=5",
-      "source": "遊戲基地Gamebase",
-      "published_at": "2026-12-14",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "《伊莫》S2賽季「鳴海拾音」登場，全新傳說伊莫「鳴海螺」亮相，年末感恩好禮登入即送 - 遊戲基地Gamebase",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YNXpGdzRvaDc3dGZkTFUteVFwd1htNEdFZExXOEJ1SVlub1ZEU0ZlT0RzOUtuSWRhSW5YTEdCSXNtWVNTMHVaWTdLUXl6a3lvVEtlN0IzZ2FZZWlVVXc?oc=5",
-      "source": "遊戲基地Gamebase",
-      "published_at": "2026-12-14",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "嘿美、歪腿外套千元有找！GU×《哈利波特》12月18日開賣，藏電影彩蛋家居襪必收 - 遊戲基地Gamebase",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qQVhySnJHUVZDUjBqWjRGQS1UQkVTeG9DN0xCbVFFZHJmOVFXdmVnSGlKNzZmUHQwZWtVV1RrOWNncm5aMnhCZGV1UUdrWklJVHQteXAxbEwzUEpWU3c?oc=5",
-      "source": "遊戲基地Gamebase",
-      "published_at": "2026-12-14",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "《少女樂團吶喊吧First Riff》青春龐克樂團「KUZUMIMIZUKU」唱出珍視自我本色，全新單曲《泥中的哲學》發行 - 遊戲基地Gamebase",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QTVZuX2twWFphMVc1VFNOaWs5WFdQMlFMOVh3S2hfdmNwMDNPQXlqM1ljYWRERmpWVWt5a0ZmWUNPNjc4ajdrQ1l5UFRLVEpQM3JSdUszbnZBdUZiV2c?oc=5",
-      "source": "遊戲基地Gamebase",
-      "published_at": "2026-12-14",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "《女神異聞錄 4 Revival》公開繁體中文版通路預購原創特典 - GNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aN0JjNmNwY045VmVLQWlpN2VPbEJlSWo0QlpVRU50MFNYeTJaQk5WRE1ySXZFeWl2SDdzOWhlbEMta1VoRmctRjVuRlhiSEV4NWR3X2JCN2U?oc=5",
-      "source": "GNN 新聞網",
-      "published_at": "2026-12-14",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "《Lost Order 落世循跡》歷經約 10 年重新啟動！大幅改變的遊戲玩法與始終不變的世界觀 - GNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50V05Vc0hKU1UteDJLUF9NdGpsMTE4MmxxS1dEYXJkclFlQmdCaDJFaFFJcGdFdFFHUFRhRUd6eThuRG5xeVlQN3hvdGZkUDc4aEtnbFgzVGs?oc=5",
-      "source": "GNN 新聞網",
-      "published_at": "2026-12-14",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "King of Fighters: Cross Fight 軟體上市，鎖定東南亞| 全球手遊最新資訊 - Mobile Goddess",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT0RUOEFKOGZpaWlHZVNrd3lRY0kyYklUbVR1Z2hnbnYwQ29xc0hHMDl3dzU2WmpHOGFITkFEZW5GLTlUT29mNEk3Rm1lSk1CM0hEMWdUTm12S3gydGZSS2RxWkhSQllwVWlvNkN0YnhSVmdPclhsRDZqdWRsWUlXRUZ0RWQ5OERiVFVLU29JODBpTWRaQXV1eDFQT2w0NHRZb21pVERhT1FHNDBXaWVWV2JwWEg?oc=5",
-      "source": "Mobile Goddess",
-      "published_at": "2026-12-14",
-      "tags": [
-        "上線"
-      ],
-      "source_type": "media_report"
-    },
-    {
-      "title": "大世界偵探ARPG《白銀之城》展開全球公測「螻蟻的復仇」限時劇目開場《Silver Palace》 - GNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41ajJlYjlRUVdESVBvZlp6S3lnNXFpUllKWkoxbVJrakZac2RDd3JpUk4wenN5WjlvZ0MzU0MyQWdDOXFyMGh6MGVsUGNGeG85LW9IZ2oyN3k?oc=5",
-      "source": "GNN 新聞網",
-      "published_at": "2026-12-14",
-      "tags": [
-        "上線"
-      ],
-      "source_type": "media_report"
-    },
-    {
-      "title": "不是人別進門！免費恐怖網頁遊戲《最後一部電梯》50樓一路向下狂按關門 - 4Gamers",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcDUyVkEtT1JRWW5neWd2QWdYLTNhYUJsc1FXN2s2YlRJbjJIRVlQTnFjRThIeklwYjk5T3lUaFBXOGVOY1VTcmFwUEdhZjVQZHJOdGxhWmZhUGRPLWM4YXB6QmNibUhlVmotYnJlTU9HU05XWUQ0cTlRR2s4bjdDck92YUgwbFpsWjhVenpxQ3M?oc=5",
-      "source": "4Gamers",
-      "published_at": "2026-12-14",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "《金剛戰士：傳奇之戰》《金剛戰士：網絡之戰》開發工作室nWay 宣布關閉《Power Rangers：Battle for the Grid》 - GNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fLU1aWFRieXlmUzllYVhhOVdSRFFhb1lVTWhPSUZmLWZUbkdZWnl6NkZ1NTBMcXFiQVNMUlRSVHNkVGR5Vkw4QkJhSWdGVHBnX1ExcVJaUHc?oc=5",
-      "source": "GNN 新聞網",
-      "published_at": "2026-12-14",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "即將邁向 2027 的《SEGA 新創造球會》會如何發展？向久井製作人請教 Ver. 3.0 設計理念與未來規劃 - GNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PUG1SUWpzUHpzUnZ5T0ZIZ1hRSEplV0szZnVEMXpWaG9LOE9objRULTVYM3hNblJzY3oxRGpNNURyamJoQjFFSmQyYXQ0ejhUeEp3RGpfcDE?oc=5",
-      "source": "GNN 新聞網",
-      "published_at": "2026-12-14",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "「SEGA STORE」首度快閃登台 《索尼克》《人中之龍》《女神異聞錄》周邊搶先看 - GNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TQWRna3JpUUdMVkVrNnRCeTdkYV8yV2FCTkNpRktlcW1WM3NiOG5uX1ExbU1xOUxJaUZCMTNnLWtBbTVaRFFtOGk0QTY1WHZpOFpFZEl2eU0?oc=5",
-      "source": "GNN 新聞網",
-      "published_at": "2026-12-14",
-      "tags": [
-        "行銷動態"
-      ],
-      "source_type": "media_report"
-    },
-    {
-      "title": "《生化奇兵》重製版公開致粉絲訊息影片 將實現所有 20 年前未能達成的要素 - GNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4aWVNRFNIeTBQNzFWQkpSX3BNSWF3VEhZRldoeFM3dEhEdHRVT3lMQUM0R0FjaFhkamJKb19ZRFdlRGFDai1KNnNucWMwLUlDQWo0ODlxX2E?oc=5",
-      "source": "GNN 新聞網",
-      "published_at": "2026-12-14",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "《鳴潮》4.0 版本「歸於暮鄉的舊痂」12/22 上線年度篇章《永明的燼焰》正式揭幕《Wuthering Waves》 - GNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYTVh4ZmJzX0pVZ2tGbG9zNmFVV0tDR3dYbThqbzQ3NTR0WUhqZlJkWVlUUTdYMExHZnFEWUZQZzZTS2loa25Td3V4M1hmNVRuV1k3SWYzYVk?oc=5",
-      "source": "GNN 新聞網",
-      "published_at": "2026-12-14",
-      "tags": [
-        "上線"
-      ],
-      "source_type": "media_report"
-    },
-    {
-      "title": "《流亡黯道2》1.0 繁中正式版上線全平台同時在線人數再創紀錄、突破 95 萬人《Path of Exile 2》 - GNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xQkp1YmhQQVJnQjZLWmx2anRmOWd1b1NkTk05YUF5VnZpdkVqS0VfLUFBU0pCeUhHZXkza2x4bDd3LVppYzREbVlrT0g1aV9yRG5XU1JMVkE?oc=5",
-      "source": "GNN 新聞網",
-      "published_at": "2026-12-14",
-      "tags": [
-        "上線"
-      ],
-      "source_type": "media_report"
-    },
-    {
-      "title": "將帶來重大發表！《異於天堂》特別節目12/17 晚間公開《Stranger Than Heaven》 - GNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41bUlfamlRR1plVFJ0WExyZDB1RWVYa2FabU02QTRwbDZoN3h4YTljTVVLVzNhTXRxai1EUTEtSy12ZHVUd2NfNlJzYVg5bWtkN3cxcDU4MjA?oc=5",
-      "source": "GNN 新聞網",
-      "published_at": "2026-12-14",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "TV 動畫改編《超超超超超喜歡你的 100 個女朋友 觸電益智遊戲》宣布將於 2027 年 1 月底結束營運 - GNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MVW1qbjNBQnd1WDVxbUxPTkp0S2dvNldwQnBtQWxCTERBeVNVWEd5MFdOaWRHRllEMmFidEFmOTVUcDRMcjFnSjYxQ0Q2UGtKNUFGVWNIM2c?oc=5",
-      "source": "GNN 新聞網",
-      "published_at": "2026-12-14",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "《逃離塔科夫》凌晨宣布維修原定6 小時突改成「無限期延長」 原因未明引發玩家關注《Escape from Tarkov》 - GNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wT3pVOEptREU0YzFRdUNUTHp3Z3lGekJtZ1QzaTZTVndCc2NMZHVrbGlIdWxaanI0YmxEX1ZSV1U2V2RhZDFtYTYyQjg2YkFfeGtzSVdkRm4?oc=5",
-      "source": "GNN 新聞網",
-      "published_at": "2026-12-14",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "把地標拔起來揍人！自動戰鬥遊戲《地標大亂鬥》預計明年1 月開放搶先體驗《LANDMARK BRAWL》 - GNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHZmRZdzFJcFozWDF0NzFJNWt6WlFSMDNfRW9xWUpmTkc3OGRETEYwdDk2WGdQeWR3bUQybDdVZF9udDdBMkhRVHhPTkc2Y3o0am5jZExPZE8?oc=5",
-      "source": "GNN 新聞網",
-      "published_at": "2026-12-14",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "1-4 人合作盜寶遊戲《借光竊盜團》免費試玩版加入新關卡「冰冷爐膛」《Wicknick》 - GNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YcjBURTRPckl2RlpPa1oyZkZmbGVpSlR3aDh6WjFVYjZUbFJUOGIxOVB3UnpGSHJUdDBVYnJzNHhOcno4QW5zaXpuRHNNSWhET0VjUmpqRUM?oc=5",
-      "source": "GNN 新聞網",
-      "published_at": "2026-12-14",
-      "tags": [
-        "行銷動態"
-      ],
-      "source_type": "media_report"
-    },
-    {
-      "title": "【TpGS 27】台北電玩展早鳥票限量開賣 「GAME STAR 遊戲之星票選」已開放投票 - GNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBESzJ5NlhzVDRxLW1QcEhJdHBJbm1WbEhkMlZlaktZRUN6emVPWHA0ZWhHWlJ4Z2d1NFJuTTZwZFBKMGYyZ25FUFZrNmJhRjNsR2F6MU9LNF8?oc=5",
-      "source": "GNN 新聞網",
-      "published_at": "2026-12-14",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "在數織Roguelike 中征服九層地獄《數織煉獄：666 個願望》免費試玩版今日上線《Picferno: 666 Wishes》 - GNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SMjRrR2lmcFRXWUdwdU51V3pCLUVWMjNzSnFYMWhLUlN4X0t1dFptci15bVNkV3NPMm9DZ2pnM2pKS1NvYUF2YnRTcFdUZVYzX2V0MjE4MzU?oc=5",
-      "source": "GNN 新聞網",
-      "published_at": "2026-12-14",
-      "tags": [
-        "上線"
-      ],
-      "source_type": "media_report"
-    },
-    {
-      "title": "《男性止步！美女公寓的秘密》《哦莫！美女們的閃婚修羅場》12 月 15 日起陸續發售《The Serena Villa Files》 - GNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mOXpHRnpabEhWWDdEREFnZ2ZFNXpqQ0tOaDA0bkFWMUlkMFBDV20zTUZWdExNMlJaUzhZbkhDaUpXRkN0cnZFdGN5bUJ4dVVwYTg0aDhCZ3g?oc=5",
-      "source": "GNN 新聞網",
-      "published_at": "2026-12-14",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "《物怪之契》中文版明年3 月發售搶先公開主要角色介紹《勿ノ怪契リ》 - GNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pNWlTY2E2eUIwWDVTdmxjRUtoYjByTDNYZEo3aGI2OXNjbVBYZkFTZGx1cVdRd3RTNjBXWnBzcGNTU3l2Vm0yYUc5TElkREFrREJkQmRpTlM?oc=5",
-      "source": "GNN 新聞網",
-      "published_at": "2026-12-14",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "《勇者鬥惡龍RPG》試玩：最像單機正傳的DQ手遊 而且好像不用課太多!? - 4Gamers",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BSmZxUGdVbkt2aEo2QUZveFhaSmNsLXJKa3pQelJFNXZ6aElxejd6WnVSR0NQVUliVEJiVmtxRkRzNEQwRjZ6VmY1MmZwRlJaQTNUMjUzejNqNkd6S3RncE8tY3drQzU5VExseXlqRXdRZktON0FV?oc=5",
-      "source": "4Gamers",
-      "published_at": "2026-12-13",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "《酒鬼女神的酒詭》銷量突破 200 萬套 官方同時警告未授權周邊商品 - Ludens Media",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdE5wZ1RVTmVORVJRbGwtTDVwZWtCZGFlUXhRNkZ3YURkQ01meFhjX1lBNjhPMmx4d1g1Y0lHMzhDZWp1RkhSUHhubUlYZEZoVTFrMnlEZzNsYVBOelJmTlJJSzNqZ3U5a2JPcTNzSzBHcmJSVm5UUmxUcnJmeHlfSVFvTTFOMEd2TkYtNm1n?oc=5",
-      "source": "Ludens Media",
-      "published_at": "2026-12-13",
-      "tags": [],
-      "source_type": "media_report"
-    },
-    {
-      "title": "《新楓之谷》12 月 16 日聯動《奇妙萌可》 新 BOSS 貝蘿娜 12 月 31 日登場 - Ludens Media",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiTm5LMXBpSzdVcDZQREJ0S0NnRm8wem5CZUZQeEp4dlFLRC1LTlc1R291ejBZcWVXTnNUZGstVXFNazQzYkg0cG5mbDZaQUkzRXBGbjczbWpxbG1sVE56Zm90bGYtdGQzTldFY3dRajVIX28?oc=5",
-      "source": "Ludens Media",
-      "published_at": "2026-12-13",
-      "tags": [
-        "行銷動態"
-      ],
-      "source_type": "media_report"
-    },
-    {
-      "title": "《仙劍奇俠傳四：重製》2027 年 5 月 28 日全球同步上市 新增原創場景與支線任務 - Ludens Media",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5faEpvQWI4RnZsSWJ5ZGlINm45VFdZZkZyVWNLemJXaWlKd3dZSzYzWnNaZ0VSSHR6LTNYcE1MUjJ4dmJRbkVCXzRIZ2RJYjlmc1lnTWF4eTltbGZkYTAxRUpoOG5ObExHald3OXpYWVZCUQ?oc=5",
-      "source": "Ludens Media",
-      "published_at": "2026-12-12",
-      "tags": [
-        "上線"
-      ],
-      "source_type": "media_report"
-    },
-    {
-      "title": "《明日方舟：終末地》2.0新預告公開 華法琳變成擅長治療（物理）的羅德島主人 - 4Gamers",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNm5nWk90NTIycVNIbG54dUh0YVFnbWJySVpQd0FRVXFRWk05aHNHM3dkTU1jSWhLS1hFR0lRX0ItVmtPZmNUc1V0RktYQWR2ZzFEWGRWRkIzc3hLR01SWGQ4RmtUSTJuZFFtR1ZmQjRWLTZRaXBvWC1zZHgxMm8yLTZwTHR4N01mc0k0STVoUDFCVHJrZmdTVG5yYjhOUXpTd0E?oc=5",
-      "source": "4Gamers",
-      "published_at": "2026-12-12",
       "tags": [],
       "source_type": "media_report"
     }
@@ -2753,9 +2836,64 @@
   ],
   "topical_news": [
     {
-      "title": "2026全球10大事件出爐！黃仁勳婚外情、法國大規模示威都上榜 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPMlFkMWF6Q2JiRlVCd21pTUNsd3NSa09ib0xhTVVoZURRMFJVQmhycG9OWXJER3c2azhCbEJKdGQxNEMxRWFyaEptTFJUOGJvX1hRR01wblJrenN4VmtSWFZtdzhTc0FRZFlsZXJydmZpOEZtRXphM20taUNtSTUwbnA2SVZtMWFwZndPRVdlSS1nenVpaVkzc0V6dDVqMTJSekNDS2lsbmh4eF8tOFo4VWMzTUdta1RNN29nU09Tc3NobkxLZk5tY0hTcDBTbWs2RTl3WlpCNV93Mnc2VG51aTBqdU9TS1J5YzQyMUlaWGFFRmRnOFRXbVhQTFFBQTdDb1hlZGpwdzk2eE5LNnFYS3JkNFJhOUNkOExmUEpfSEdmT1JUREhfMW14ay1mRlV6eVF6WmhoOEdsdVhEN1o5R3E1UlY3UmtnRmFUNEtQemUxTTlZaG9lTWVNYmMxTHNlbzZLZi1KQVFmRjdaQXpPZmF3?oc=5",
-      "source": "Yahoo新聞",
+      "title": "2026回顧／外媒盤點AI翻車5大事件黃仁勳也入列| 新趨勢 - newsworld.com.tw",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WYm41bE9mNHREMmdiekYwQUNDb0xtdWVqRERxYTd3QzBGTlJHRnVwMnYwNUo5U3pSb050N1VIaU1BWm1kTURBTVVTeHRObUM0OG5FYTR3OHhLdw?oc=5",
+      "source": "newsworld.com.tw",
+      "published_at": "2026-12-18",
+      "category": "社會熱議",
+      "importance": "medium",
+      "source_type": "media_report",
+      "coverage_count": 1,
+      "source_count": 1
+    },
+    {
+      "title": "蔡明彥：貿易休兵是美中溫度計 - 中國時報- 翻爆",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ0plSU1WcnFkYlRjZDdZcXg1VHRIWUhhX01GVGlEa1o1aTRESVZaelE2eWdjTjNjS0tURVBwTzRGNnItdEFRdm41X25hYV8zNHFRaWNZY3V6LTZwaHhocFpWbzZPbmVmUGNrZUZrSUdhX1NiVEZDWDNycHNTcVIyWkt4U0dEdw?oc=5",
+      "source": "中國時報- 翻爆",
+      "published_at": "2026-12-18",
+      "category": "社會熱議",
+      "importance": "medium",
+      "source_type": "media_report",
+      "coverage_count": 1,
+      "source_count": 1
+    },
+    {
+      "title": "4次會晤 陸學者：中美關係更加確定 - 中國時報- 翻爆",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSWdpZmV6M05OZ25lM01mRERURUY1bDd2R3g5R1ktRGx6b0pJT3llSlo4RF8zQXZCQ1BsamgzQjcyYXU0bnlCajZLeGg2SktQMDMxcHR5RHBoV1dlMERSa1p6WDJXRURJZ01UcndFSmVfUmVmQnpCMVVzdnNqZmkyc1FVMEZ4QQ?oc=5",
+      "source": "中國時報- 翻爆",
+      "published_at": "2026-12-18",
+      "category": "社會熱議",
+      "importance": "medium",
+      "source_type": "media_report",
+      "coverage_count": 1,
+      "source_count": 1
+    },
+    {
+      "title": "2027北京求穩 考驗川習私人默契 - 中國時報- 翻爆",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPazNJTXhGd0FUSUUxbnY1ZnBKZkpCUE5fXzdPanI2bUxfR0tNQnVvd1FKUWR3SFpYUHA5UkQzR2hCajhfQ1F2M2ZFRVBVc2diY2s5cFNVZEFlM0xkMkdaeEM2aEt4eWVtWVBnN2xON21OT1FqcnZJVmsteXNmU0dzR013eExnUQ?oc=5",
+      "source": "中國時報- 翻爆",
+      "published_at": "2026-12-18",
+      "category": "社會熱議",
+      "importance": "medium",
+      "source_type": "media_report",
+      "coverage_count": 1,
+      "source_count": 1
+    },
+    {
+      "title": "社論／川習蜜月期 賴清德自救之道 - 中國時報- 翻爆",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORWNjZjBLOWtaekluODQ5a2FHZmhFbmZtNUd6Y0NPM2prSWZyR2tQZTQ1b24tYnVtcmRlc0RaejFIZVRnZ2luSGNSLTZXR0RGTUt0dnJMVE9qRmlWbFdIcjhFdTJLc0dheVdNOGJGYkJKWTVycmF2enN1TzRaamtiMXNtMHpDUQ?oc=5",
+      "source": "中國時報- 翻爆",
+      "published_at": "2026-12-18",
+      "category": "社會熱議",
+      "importance": "medium",
+      "source_type": "media_report",
+      "coverage_count": 1,
+      "source_count": 1
+    },
+    {
+      "title": "中東戰火到AI失控疑慮法新社盤點2026年10大事件| 國際 - 中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wVUN3YjR0M1QyMHphQV9xWFUtTlZldkVsbE9ndElFcFlYM3RMSzdDUlR2aUJmbEdURjNCWExtMU00dU9NN3RtMEpxYVpzQUtPZGd4TG04WUw4TVhtOEJF?oc=5",
+      "source": "中央社 CNA",
       "published_at": "2026-12-17",
       "category": "社會熱議",
       "importance": "medium",
@@ -2764,9 +2902,9 @@
       "source_count": 1
     },
     {
-      "title": "法新社盤點2026全球10大事 中東開戰、黃仁勳婚外情上榜 - TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zSDFmTlRXY2VpTHhfUDByMUYzeVhLLVkwZjdDbTRTNmctSTdhUDJJNHRzOTZXNHR3ZHNYcGdScy1TQTJPNHJMWUpvRUpHaTg?oc=5",
-      "source": "TVBS新聞",
+      "title": "全球經濟指標 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MWDczb0VIbE5YVlR6aDRlcDBqNlhFWUNZVndjczlpX2xNUmt3WTVsQXhEbmFEUGVGVUR4YjNLUTdlUUl4a3ZmTnNRWk1hSjFf?oc=5",
+      "source": "鉅亨網",
       "published_at": "2026-12-17",
       "category": "社會熱議",
       "importance": "medium",
@@ -2775,9 +2913,9 @@
       "source_count": 1
     },
     {
-      "title": "2026日娛大事件｜東野圭吾、草間彌生大師辭世 木村拓哉54歲生日與台粉歡度 - 壹蘋新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZlNOek1aS1RpTnhoRXVlaW5scHMyVUdEUEVnekRDSGplQXozbl9acC1CSS1QbTNwUkhGc2dGdFE3UVZpZGM0cEJhSDNhTVF0eEF1TGlkVmFRQnRtTUtubDdTTlFiY3RBSy1FTV80OXFCaWZ3ekpoX3VIU2x1bVp4ZEFncDFqM3BDekE?oc=5",
-      "source": "壹蘋新聞網",
+      "title": "防輝達晶片流中台灣列入調查- 焦點新聞1 - 新聞 - 華人今日網",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHOERXTVdWZjBLZU1XWWlnclhXN1R1QTNOTHRGaTJKZUFVNGp0UTBSdnlwNEZ5cFczTENVQ0JiN1ZGUmFfaHAyWFhscHg2dmpuZlBXQ2NXSURITmQ5bFhRQy1GWkppdw?oc=5",
+      "source": "華人今日網",
       "published_at": "2026-12-17",
       "category": "社會熱議",
       "importance": "medium",
@@ -2786,8 +2924,52 @@
       "source_count": 1
     },
     {
-      "title": "金馬紅毯／翁倩玉睽違54年再入圍！《陽光》何曼希被拱跳舞　害羞反應曝 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE80elEtWEdRQm01ZlQ3TDBVQ0tfNFVjTC1vbVVMaXY3RnhZaC11dWRWelE1Y1RsbEMxdHAwQ2xWdmdtVUVvOXJDc9IBTEFVX3lxTE9HRUZJS2tKRGhsMmRTb3F1ZkxBdE1ZcDRaQm1nNl9OWWJFaXJvVXZtd0s0M2F3eWM3eGdFdUJtd0dvQ0wzZnIzbm9fYkc?oc=5",
+      "title": "2026全球10大事件出爐！黃仁勳婚外情、法國大規模示威都上榜 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ibjJXdFdiMEozWXp3NjlUWExvN215YjBMaXBGVG8wd2piR045NC1CdXZCbGdXTExlQ3RjZ1J6enJjNlBqWHVwVdIBTEFVX3lxTE5kSVJ3VkJEZ21pRzh2TkJGUjVvM3pUWm5DU3JnbnlrTDJLT1lfRnJ3bkVkZEhVcU0wSktjUVFsS1BtYXdOTDhRRWZaSWw?oc=5",
+      "source": "三立新聞",
+      "published_at": "2026-12-17",
+      "category": "社會熱議",
+      "importance": "medium",
+      "source_type": "media_report",
+      "coverage_count": 1,
+      "source_count": 1
+    },
+    {
+      "title": "臺大首次舉辦「創新高峰論壇」 串聯研究與創新實踐 - 國立臺灣大學",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yNnluRDJ6d3NNRU5KbGtvN3R4MXN1aWRNb1B6emkzVDBpQlNwVmFRalAwWEMzbG52SmtRX2dHa2J1TlFGVElpSmFBaWkwbmdqUU5ELWhlUXduUS1uUU1Pay1TTVFYbWc?oc=5",
+      "source": "國立臺灣大學",
+      "published_at": "2026-12-17",
+      "category": "社會熱議",
+      "importance": "medium",
+      "source_type": "media_report",
+      "coverage_count": 1,
+      "source_count": 1
+    },
+    {
+      "title": "中方稱川習談台灣川普打臉：沒討論- 台灣時報焦點- 新聞 - 華人今日網",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yTDE5QWhjMFN1VlNJUG5EZmV4YW5qc2poak9wQkV0NXZVNkZic0N4ZUtBcmMyZVp2dXJNQWRvdFpScy15R3A4QVRaUUY0aHhJOTZVNEM3Q2tMWnNPU2R6QUdWQzk3dw?oc=5",
+      "source": "華人今日網",
+      "published_at": "2026-12-17",
+      "category": "社會熱議",
+      "importance": "medium",
+      "source_type": "media_report",
+      "coverage_count": 1,
+      "source_count": 1
+    },
+    {
+      "title": "《今日焦點新聞》央行升息半碼 祭四大鬆綁房市措施 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU2xCeUEzWFZEMkdNbDhXcnpqdjhZT28teGFxTzhObzZENlBIZUxTZ0l4ZEpPRzNsVF95TEE1R3BKWTVOOS03WDZKN0xqR1FDQjFkdDB6eTg1RDFMNFBzbG1URjg2UHV6TXBvX21BNG9XRVAtc1BtVXBiRVFiSm1mSHBEckNzbHZf?oc=5",
+      "source": "富聯網",
+      "published_at": "2026-12-17",
+      "category": "社會熱議",
+      "importance": "medium",
+      "source_type": "media_report",
+      "coverage_count": 1,
+      "source_count": 1
+    },
+    {
+      "title": "金馬63／《善男信女》奪「最佳劇情片」　完整得獎名單一次看 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Gdy14YnQyNi04Wk1RQk1rTkhacjM0cXVrR3dXRXI4SHgzbnZwYVdabjZSTTZfaUJuN21jMWI4bE90UVRxZkVqRtIBTEFVX3lxTE11NWZhOXNSUXktbWFsTFRyeUlxNkVpRUVaLW13c3VTb2R0WTM0NExZcjE0bWpQN2d3Y0Jqa093RjB5eDJoY1Q1bXFZZzQ?oc=5",
       "source": "三立新聞",
       "published_at": "2026-12-16",
       "category": "娛樂焦點",
@@ -2797,9 +2979,9 @@
       "source_count": 1
     },
     {
-      "title": "韓軍火商 涉走私潛艦零件到台灣 - 中國時報- 翻爆",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLXBMV2pBTnVNQzEwMzVtNjdZc1o5VllvTXctVGExYmZyWEZTZE4yeXkxYU16WjBvZHdRR3FOMFZ2LUN4LUNtTXB5dTI1OVpJU00tTnJveHJheFZpY2JkUnBMWWhCTEpmN0xycVhVbnA1UVpBX1FfeEVFWFJ5aVoxVjFpbEMyc1d0?oc=5",
-      "source": "中國時報- 翻爆",
+      "title": "扎根臺灣史料、AI回答句句可查證 臺大跨校團隊研發「臺鵠」系統讓歷史文獻「活」起來 - 國立臺灣大學",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93aW5nbnFlOXBtRmpMdkFYZnlTeGQ3LVk3V0hXYl94MXJOVFBlaExqVnRFaW10NEx2RVJkYnd4QmZ4cXdEMnFfNnR6aTdvQjdXZHVFYzR3b1BIVEtLemp0M0MySktPRGs?oc=5",
+      "source": "國立臺灣大學",
       "published_at": "2026-12-16",
       "category": "社會熱議",
       "importance": "medium",
@@ -2808,9 +2990,9 @@
       "source_count": 1
     },
     {
-      "title": "安基生技(7754)開發中新藥AJ305在蟹足腫病人之臨床一期試驗，獲台灣衛生福利部食品藥物管理署(TFDA)核准執行(12/16股價64.4元) - 生技投資第一站 - 生技投資第一站-Genet觀點",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNbFotaGxaUkk0SDJERVRUSG0tOXFLeDBPWVh1ZVE2MjlVRDdjc0k2Vi1nRV85Y0hJWlBSakVndTRScUFWQTBvTzNXczdGTDFMX0JRTlVhOU1XaXM0SEUwcXFhQXNNU003V2pkOFdLNVliOGt4?oc=5",
-      "source": "生技投資第一站-Genet觀點",
+      "title": "韓軍火商 涉走私潛艦零件到台灣 - 中國時報- 翻爆",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbUtjQWxJQ29tQ0NlWlFUQ1NKc2VadkQxbzVtVDJDZU5tMkt4WWY3UXYtR0Ewd0RTZ2xBLU5PU3pyVmhwVmZocUVqamtRbEV3Z1NlbEJVS3puZTJhaGZac2FLdnJibk9UaG1FdXdoNzNJSDNEVmE5SXRaaVA2XzdHYXBkSnc5clFx?oc=5",
+      "source": "中國時報- 翻爆",
       "published_at": "2026-12-16",
       "category": "社會熱議",
       "importance": "medium",
@@ -2830,31 +3012,9 @@
       "source_count": 1
     },
     {
-      "title": "社評／和平人人愛 但要有方法 - 中國時報- 翻爆",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT0llR1R0bzcwS0NpRHF6ZFFZb3N1RldyZUs0eXloeTlYZVZnS19HNzRXYXU0VFVaLU5mQzVUQ3d0UHBYcC1XZ2lxdnR3T1pKS21RRjg1R3dHTEwxMTFuVHk5ZW5ZNTJEMEx0WU5YbTRFOHh6aXF1ZENXTjJIeGx6QmtrTE40WWpx?oc=5",
-      "source": "中國時報- 翻爆",
-      "published_at": "2026-12-16",
-      "category": "社會熱議",
-      "importance": "medium",
-      "source_type": "media_report",
-      "coverage_count": 1,
-      "source_count": 1
-    },
-    {
-      "title": "賴清德過境美國本土有望解凍 - 中國時報- 翻爆",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbW8wd0dHR0NzVTlwVlRPSnNxU3hOLTVPVEkzbFNQNDIzWkNaRU1lekswaU0wRkptaEQ4MW91aTk0RE16R0haaXFnbEtlTHBBbnoxbzgzTF9ZMEtOX01nckxkX054NGl2aGVBQ2t1eWZHVm1rZ3lVenprc1VMUkRENE5DSlltUQ?oc=5",
-      "source": "中國時報- 翻爆",
-      "published_at": "2026-12-16",
-      "category": "社會熱議",
-      "importance": "medium",
-      "source_type": "media_report",
-      "coverage_count": 1,
-      "source_count": 1
-    },
-    {
-      "title": "台股止跌反攻能走多遠？法人曝四大訊號牽動年底行情- 日報 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01XzliX3VHa1Q1aDJWNXZhRjhUS3NGc3RQQTZnaE5nOFBhUFdGMS1CcF8zbmtjaTdjSW5oZm5yZ2t0bzZ4dnppYk9wZnFrdGp5Rk96Z1NHdFRJV2RrZUdn?oc=5",
-      "source": "工商時報",
+      "title": "安基生技(7754)開發中新藥AJ305在蟹足腫病人之臨床一期試驗，獲台灣衛生福利部食品藥物管理署(TFDA)核准執行(12/16股價64.4元) - 生技投資第一站 - 生技投資第一站-Genet觀點",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNbFotaGxaUkk0SDJERVRUSG0tOXFLeDBPWVh1ZVE2MjlVRDdjc0k2Vi1nRV85Y0hJWlBSakVndTRScUFWQTBvTzNXczdGTDFMX0JRTlVhOU1XaXM0SEUwcXFhQXNNU003V2pkOFdLNVliOGt4?oc=5",
+      "source": "生技投資第一站-Genet觀點",
       "published_at": "2026-12-16",
       "category": "社會熱議",
       "importance": "medium",
@@ -2885,17 +3045,6 @@
       "source_count": 1
     },
     {
-      "title": "泰媒回顧年度大事以書籍解讀中東戰火、洪災與校園槍擊| 國際 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBodkp0cU9FNHpIdnlVanBOY2I4dEswZG5sdkpwYmxVRjg4Vy1NdzJTUlBuWXhYamVyRU51cUFlTUdGemtGWDlyd2hUdC00bjNFeXlUbzcydlRGOHQ0bFFN?oc=5",
-      "source": "中央社 CNA",
-      "published_at": "2026-12-15",
-      "category": "社會熱議",
-      "importance": "medium",
-      "source_type": "media_report",
-      "coverage_count": 1,
-      "source_count": 1
-    },
-    {
       "title": "2026時尚大事｜Chanel熱潮，愛馬仕進軍高級訂製，10件事看懂精品業 - Bella.tw儂儂",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pRWdZWkFzcFNuVVllRi1tQVUyV0dvYW9yWUJQM2hVZDhaYllPWkc1OUJBdmMwVjVVQjJYM1RpbWh5cDdSQldUOS1QVDJkTmlrNVJJSnlZQTB2MVFwSmpPczVRVUFFcGhKMmJzZnBOLTEzaFU?oc=5",
       "source": "Bella.tw儂儂",
@@ -2918,17 +3067,6 @@
       "source_count": 1
     },
     {
-      "title": "教召改1年14天掀討論 國防部喊「非口水戰素材」：國家安全存亡的大事 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxObXJoR01IaE9WVDMtSU1aSWJzcjQ3eUFmMndyb1ExLWIxWGFqZ0JLZDctZ0dLQlhDdUFJSTd6M1VSdVlLZVJxTlFBcG5JejZmVkhpbzhoejZUVzNsWm9qelRWNW1fbzl5RXNOSDhjU0pLNWtXMFF1d0xxMEVzSGcwOWs5clE5dmpkVk1fZ09BMFNobWJVVzdXMXpSY2dBejR6cjRaSjhDdHB3bmRyZTRNQjlaVFB6NE9WS0hxWEdMZ2ZydkpTeGNCakw4ckFWbUNxSFBXeXdIa2lqNWx6R21PS0lqX0RXdkJuRjZ1WGE5aWUyYmF0a1hVaFZMUjZadkJRRG1JdGNIOW5SWW54aEpGRndjWFlYX0FHM0RFVVJPaWRSbkZvTm55b3l2WFlHMkhySFhId1BmMzZxV0EwdDVRcFMwbjV5Z3pNd3haU1U0TWFZQmQyWU1FMFNldFJnd2JoWXlUTkJsU1FWckRjY0JNZVlTQTV2eTU2V2NZT2d0ODI4aVNwWVhRa3NFMVBYdDFsYUdJNHdKd3owMHBZSjk4?oc=5",
-      "source": "Yahoo新聞",
-      "published_at": "2026-12-15",
-      "category": "社會熱議",
-      "importance": "medium",
-      "source_type": "media_report",
-      "coverage_count": 1,
-      "source_count": 1
-    },
-    {
       "title": "吳宗憲霸氣回應藝人赴中任代表爭議　「戰爭沒有贏家，和平沒有輸家」 | 娛樂 | CTWANT - CTWANT",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mbEQ1dE81eGNlek50c0RDelhzY2hVdGRmeVNuX1ZFZ1VWOUlrNEx4ZFF2eDU2c1c5Rkd6UGE2anRtYnBNNHE4aldLLTZNNlHSAVRBVV95cUxQZjFHYzV3dV9ZeHlxSDZBMjN1ZFhvbWhjd3pUMU1lR3FRMm9oQXpJcG15Qk5zYkNqaV9VM0RmNTZYMGdXbzNUQ21wV1VSYnc0STE2bmI?oc=5",
       "source": "CTWANT",
@@ -2936,13 +3074,13 @@
       "category": "明星話題",
       "importance": "medium",
       "source_type": "media_report",
-      "coverage_count": 2,
-      "source_count": 2
+      "coverage_count": 1,
+      "source_count": 1
     },
     {
-      "title": "金馬63／《善男信女》奪「最佳劇情片」　完整得獎名單一次看 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Gdy14YnQyNi04Wk1RQk1rTkhacjM0cXVrR3dXRXI4SHgzbnZwYVdabjZSTTZfaUJuN21jMWI4bE90UVRxZkVqRtIBTEFVX3lxTE11NWZhOXNSUXktbWFsTFRyeUlxNkVpRUVaLW13c3VTb2R0WTM0NExZcjE0bWpQN2d3Y0Jqa093RjB5eDJoY1Q1bXFZZzQ?oc=5",
-      "source": "三立新聞",
+      "title": "【獎電影】金馬 63 完整入圍名單：台日動作片《狂忘警探》入圍 11 項領跑；影后死亡之組成焦點｜蘇東 - 方格子 - vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkVnZWdmsxQV9GdmJCY1hiaU0tRTdQTFo1dmpzR0M2OUkxbDcyZ3UwQUtwZTNlRDNWX3JscXBEYXNfU3p6bWNJWklzU3k1elp4MTZBejBqc2diNmV5ZnfSAWNBVV95cUxPS203aF9XUG5uSkxHSGtBd21NamN3Q1RnNDhNRkN1QVZ2R2dmczg0MzI3NDJwcXVGQUNyY01aMFZfQmlmOHRyamtqd2R0TjVhSmY1Z1dVbTlFWkFTNlVTTGJuQ2M?oc=5",
+      "source": "vocus.cc",
       "published_at": "2026-12-14",
       "category": "娛樂焦點",
       "importance": "medium",
@@ -2951,9 +3089,9 @@
       "source_count": 1
     },
     {
-      "title": "金馬60／最佳女主角入圍出爐！陸小芬對戰12歲林品彤「史上最年輕入圍」 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5mLVJKTWNoRGlfbnY0bVd6S3dKNExKUXF3ZGd0NmxYNFdOTGt3UGVFSV9KMjBSZjBkdUg4SHZybS1pZmpMdGxBZdIBTEFVX3lxTE54RHdMdTdQV3k0bURoZWllUWJrZDZfU2poRUc1MEIweEszbUpkLUdSU3hvNXR1bUJnYXlMcGxvQ25rTmlVYUVDYWpEdUY?oc=5",
-      "source": "三立新聞",
+      "title": "《亞洲說》得獎名單公布　天心毛遂自薦爭取演出機會 | 娛樂 | CTWANT - CTWANT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SdExjYUY5aGRVdi15dEoteXBadFlRR2dYdFp3TERuaktNWWszUWl6eGNnS3pLcFhPMXZuUEpvT2JTOE4yYVFZUVZUdlVxQVHSAVRBVV95cUxPcmFmbF9CLVU0NnFzOXdzWGNBSnliLV9pSVZNX1BUcHlkSWFyZWdVMWk0LWhfNEFKQ1F3aEwwWnRNc21RU0F3WkZWOFpjdzZrYlZLamo?oc=5",
+      "source": "CTWANT",
       "published_at": "2026-12-14",
       "category": "娛樂焦點",
       "importance": "medium",
@@ -3006,31 +3144,20 @@
       "source_count": 1
     },
     {
+      "title": "台海若開戰 南韓恐難置身事外 - 中國時報- 翻爆",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR0hDNDlxR2czdldiUkdlOXlFb1A3Z3g4M3ZoSkc1U1hGcjFjcE83MUhXUlRQcjBnaTV5TUw0MDJXSERGZnh0NFhJdTl0YkR5NzF0d2o5SGNjMHNfM3RGUWhsSzZNXzAtS3EtLXh4WDVfUVpGa09QY1ZPT1hhd0g2X1I2NXJpUQ?oc=5",
+      "source": "中國時報- 翻爆",
+      "published_at": "2026-12-14",
+      "category": "社會熱議",
+      "importance": "medium",
+      "source_type": "media_report",
+      "coverage_count": 1,
+      "source_count": 1
+    },
+    {
       "title": "雙胞胎兒女監誓拉曼就任洛市長- 台灣時報焦點- 新聞 - 華人今日網",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tTC02U05HVnZVMHp1MTI4TEdwSU1VUVpVTWhIc0kzVlRMUXNxSU9DQTBSN2Rqa0ZCdmhnUUVNekZVOVZBUDdtdGRlTWkxZXRlNnItalJ2YW95ck9KdE9qTFBIUEJaZw?oc=5",
       "source": "華人今日網",
-      "published_at": "2026-12-14",
-      "category": "社會熱議",
-      "importance": "medium",
-      "source_type": "media_report",
-      "coverage_count": 1,
-      "source_count": 1
-    },
-    {
-      "title": "台中議長藍白合出大事？黃國昌突爆料要求交代1事 沈伯洋喊話了 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPU1Q1T1dGTFBSS0o3bnRTcHNsa2ZiRkJmX1A3RXRZRjBHWDY2YUFsbjZ5b0lSRFdfeGRsd3Y2YWlJSEdDQjVRelNUNFlnWlN3S3d6QTlqU3ljc004bnVEMDYyNlpfS1NkdjlTUWRNRVhZR3M2NlQtWnZiYVNGUVdGSVoxMWY5bVd6NnVsSFIxbjF2cWQzSjcyQVNvRXcwWlhxU3o0c3BFNUhNV21OaTNRYTRVcGNLUFROYkhVTTh4WGt0cU8yTHFBUUZ1QnkyMzhoSlQwZU5DX2JvZDM0cC1RRkU4enl3bmE0bjQycVRIbmpGNXY4UTNtYUFkVlYzREpyeUNyNE5XVGk2RWZwbmlWZWFnLVcxaG5iTWJ2Z212aVRCTFN1TnhwaWR5RDVkN1hEbS1aLWpZS3lYYm1KWXNvM0pVNHpVU2tMZGp0RW9zcVU1djNxUXpSNGFkYXZ3SFZ5cURYV3dfMTdZckxzeWs5S3hrYkE2XzE4TXZQWGU0UWJ2VEJRbk5iSFdnYUhTQmhLMkxNMThYbElUdVU?oc=5",
-      "source": "Yahoo新聞",
-      "published_at": "2026-12-14",
-      "category": "社會熱議",
-      "importance": "medium",
-      "source_type": "media_report",
-      "coverage_count": 1,
-      "source_count": 1
-    },
-    {
-      "title": "社評／交流不能停 兩會先休兵 - 中國時報- 翻爆",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONUVydWtScU5BZTB6d25PN2tWbHpxSlVfWW9COWRMUUEtczZ6eVB6dUZ0UVB6ZjNXYnN1cnZkODhCNFgwRjZzemwzTjk3TU0yb1hVVzhzd1VVXy1RbzhOdXBoZG1qX1hyNW50RWZfQlR4dVhZckh0TTctWWZPcm4zR2gxQWFMd3dU?oc=5",
-      "source": "中國時報- 翻爆",
       "published_at": "2026-12-14",
       "category": "社會熱議",
       "importance": "medium",
@@ -3061,17 +3188,6 @@
       "source_count": 1
     },
     {
-      "title": "國會提案新設小組預警中國侵台- 台灣時報焦點- 新聞 - 華人今日網",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OSkYxOHNXYjN4SFFEbUIwQ0NaU2tNSF9Kc05hcklSZW1mQnFNRXhqUDdPTmJJRzgxOW5jYTdtalh0MllRRTJfQ0NuLXhTUXlaLWtTODFfeUlzdkM2eUtjcGpsOGo1UQ?oc=5",
-      "source": "華人今日網",
-      "published_at": "2026-12-13",
-      "category": "社會熱議",
-      "importance": "medium",
-      "source_type": "media_report",
-      "coverage_count": 1,
-      "source_count": 1
-    },
-    {
       "title": "台股本周迎反彈？ 5天全球財經大事一次看 - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxONnFJQWloLVJUZm1LdzJ5NmNhZmxoQUhBTlRZRktLQ1RjQXdyQ3JVaGVGYldzOEwtWDdrbVVrVW5BazRhT0o5czJQYTZsbHVuQkJzbGNkN2dtNXJ3cC1GbmVkbVVjejRFcFlvY2ZUalhVaTlSU0dRYkpudUZMOUZ4TXB2UWNNd01zR0hoSnFyS1NhSkFtYVZIbmZoNndSNXE3OXh1NWlKNVZ3MWJCX0VMNHhBTW1rN0Y2M2RxTDVvUGJodmVaSVlkc2RLZTBKbWlIMVNVVGJvVzUtMkh1SjI3WFpGd2xSa0lKdmlaeDNzdmdEd2tFYjMxRHVWUGUzNWdvbXU1ZVFPdlRYMm5vZ2d0YnpFQVBTMFU?oc=5",
       "source": "Yahoo新聞",
@@ -3083,9 +3199,20 @@
       "source_count": 1
     },
     {
-      "title": "下週美股大事一次看！Anthropic 3.03億股解禁、甲骨文美光財報登場、四巫日同步引爆 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZXZNQWVsSko4Nk9xeXNoME8xTlVRQXBSMnVtTW16dkRTWVgwMk5FWjM3WFlEcXNmUUNIWjFXLW03VkgtOHNnbzlVbzQ5UGpta3BEOUxPY2hib3p6SjZTdVprNVVRUEtQbXNUc1VtSHp4azVWR0JYdUdrM2d4VHJKYWg4VE5Xb1pFSTdEYkJrUTdHTGRfeFNTLWFYNEJ6cHlJNjRqS05icUZLUEhRMnVHM19yeVo1el9XSTBWS3RrSUJzNFZNMjE1dGp2RUdrdHRqdDN3c0YtcUd4WWEwajB5Y1I5Y1BRcWxpQm5XYmxMaWdEckdHN19SWVdNeXNaUjJu?oc=5",
-      "source": "Yahoo股市",
+      "title": "國會提案新設小組預警中國侵台- 台灣時報焦點- 新聞 - 華人今日網",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OSkYxOHNXYjN4SFFEbUIwQ0NaU2tNSF9Kc05hcklSZW1mQnFNRXhqUDdPTmJJRzgxOW5jYTdtalh0MllRRTJfQ0NuLXhTUXlaLWtTODFfeUlzdkM2eUtjcGpsOGo1UQ?oc=5",
+      "source": "華人今日網",
+      "published_at": "2026-12-13",
+      "category": "社會熱議",
+      "importance": "medium",
+      "source_type": "media_report",
+      "coverage_count": 1,
+      "source_count": 1
+    },
+    {
+      "title": "下週美股大事一次看！Anthropic 3.03億股解禁、甲骨文美光財報登場、四巫日同步引爆 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vS3hsUGZqWXh0Q2YtZ0VPaTNoU2ZCUUJUM1F1Uk5OdmtfUU5SbldWcVlEeHpmWnVVNGM2SlpIRmJFdl9PeHhuYkh5ZVAtT0k?oc=5",
+      "source": "鉅亨網",
       "published_at": "2026-12-12",
       "category": "社會熱議",
       "importance": "medium",
@@ -3119,28 +3246,6 @@
       "title": "2317 鴻海 - 2025-2027 AI 泡沫大事件- 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyMHEzOFpGTDFCUTBuWTN4M2tBUEhXRlVhTzVVWEtUcEs0M3dFanVDRTdCYlpkN1Y4ZE9XcnF3bmxVREZ0OWZKWW80S1gyQkxhRlVtYXhlLWo?oc=5",
       "source": "CMoney",
-      "published_at": "2026-12-11",
-      "category": "社會熱議",
-      "importance": "medium",
-      "source_type": "media_report",
-      "coverage_count": 1,
-      "source_count": 1
-    },
-    {
-      "title": "張忠謀談台灣缺電引論戰 企業擴廠、電網穩定面臨雙重考驗 - 台灣新聞雲",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5RWkNSMUFSaTFRclFjcWtGTE1OWTJpSjRFem4zNTBDdmhQcDYyMkpYWGN0SS00VFZXM1R5UHNSRGo4cnBaVlRN?oc=5",
-      "source": "台灣新聞雲",
-      "published_at": "2026-12-11",
-      "category": "社會熱議",
-      "importance": "medium",
-      "source_type": "media_report",
-      "coverage_count": 1,
-      "source_count": 1
-    },
-    {
-      "title": "「小橘書」實體化！台灣全民安全包正式亮相，全家、全聯、萬家福12/18開放預購 - 城市學",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kVnlrZ0hYZE5aeTJRSXlZckI1Q3c4RmtOa0NTUGJwYnBrVF9JR0V0a2cwcTFJMFdVMk5DOXdiWnRDa3NQc193aWxBclVFVEU?oc=5",
-      "source": "城市學",
       "published_at": "2026-12-11",
       "category": "社會熱議",
       "importance": "medium",
@@ -3206,6 +3311,13 @@
       "review_status": "待人工確認熱度與原始影音"
     },
     {
+      "title": "不尋常迷因合輯 V393 - 4Gamers",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Rd252WWhWT041WXpLWmFCd3FMeTh5ZHBZTHpPYXI3U2hpQWdrdnN3dWVDUkNpWmkzN0hBMnZLWUtUWllMMXBRaUtOOUx5M1ZBd3hmU3lqY1hkOXRaUDlfMGhJVms?oc=5",
+      "source": "4Gamers",
+      "published_at": "2026-12-14",
+      "review_status": "待人工確認熱度與原始影音"
+    },
+    {
       "title": "不尋常迷因合輯 V392 - 4Gamers",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZMm9sNWRsMFdmVVd0a2NTc3IzLUw0SDl5bXA0UkwxLWVyNWpXQ3NTRkhuMzgtN3hLWEU2N09ONEdCTHVab0wwX1NBdXhodmxpbXJfaHV0akVNcjc4SHowd1p5MDE?oc=5",
       "source": "4Gamers",
@@ -3227,30 +3339,9 @@
       "review_status": "待人工確認熱度與原始影音"
     },
     {
-      "title": "迷因梗圖 - 4Gamers",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PSGNkZ2NCYlhCU1c2U2NLRTVyYkJCMFF4TkM3Y0t5TkNCRWF6RXZFWWNNQVFkdkFSWlFyNEVseC1VZkpTQWktYXZMUUMzOUVMQ19XeGdmWmhIRmhkc3I5VDVkNXYyZw?oc=5",
-      "source": "4Gamers",
-      "published_at": "2026-12-10",
-      "review_status": "待人工確認熱度與原始影音"
-    },
-    {
-      "title": "社群炸鍋TOP 3｜桃機男喊行李有炸彈遭拒載ATEEZ崔傘引體向上爆紅錢都雞肉片薄如紙掀議｜熱門話題 - 網路溫度計 DailyView",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPc081RHltWU9CQ3ZvVFFPbC15YUVMSHNpNG1SZkxzNVh6TjRYTDgwT3J2a2NIVFVvR2h5Vy1IeTBTTEJnZjdhMjdCV3Znb1I4TGl3?oc=5",
-      "source": "網路溫度計 DailyView",
-      "published_at": "2026-12-10",
-      "review_status": "待人工確認熱度與原始影音"
-    },
-    {
       "title": "YENA甜爆高雄「嗨跳洗腦神曲！」網友全暈船：台北這年我跨定了 - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQQUhlaWhqSURJcFp0aXo1dzhTX1BJcXZmZEZGbkM4Q1JGa1JJb01qSzkwSVdTaXNxNXpXR0hJM3c3OHg4cUZEMGdWSmYyLVBRZE0wR1djeG9LNGt3d245ZG14b0xHbG0yajNTWmYtU1JrRGZvZWpjLTcwT2c3UXVxb1BacUZnRWRWMDVyLTJjNkY5a2hKbURXNWIyZy1WZEJONTNLTEVCdGJwTXFOamJWNTZ6TE1fRGNCejVOMFgyWlZEd2ZTdGR2MjVkOFRPOUlCUXZQTXA2OFh3ZjV6OVM2NHdoRXhIdlktZVdaWWRiSWZCSFRuU2JDb3RVc0c5cS03VnpVeGNoSGtBZE5KYWtGRTdxZ1FlUnFVUHZ2Qk96V05SZ3hnTEx1MDRQTnlKbTVsNFFaYVRnVXpKR1RWLVpHdWlYOXpJWE1JX0Z2NXhRN2wxV2lSQ2RDNU0zNmkxUVRYeUdjbHdPTWM2V3BQbFVuUg?oc=5",
       "source": "Yahoo新聞",
-      "published_at": "2026-12-05",
-      "review_status": "待人工確認熱度與原始影音"
-    },
-    {
-      "title": "2026 AAA／Yena白翅膀化身甜美天使！洗腦神曲〈Catch Catch〉嗨翻5萬人 - TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JdE9uYlpoWkI3MTMyX2RhWXlVck9WVmQ3d1c2azJSNzN1akVXaTh2ekpsbHpBTnNsRVFkZDJ0SGZMaDk0SWQtVnhwNmNYdXZRamxfRDNNUlJKS3YyQlJpd1JCWQ?oc=5",
-      "source": "TVBS新聞",
       "published_at": "2026-12-05",
       "review_status": "待人工確認熱度與原始影音"
     },
@@ -3262,14 +3353,44 @@
       "review_status": "待人工確認熱度與原始影音"
     },
     {
-      "title": "脆皮捏捏爆紅！花錢買玩具只為捏碎它 聲量飆38倍揭紓壓新風潮｜熱門話題 - 網路溫度計 DailyView",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kODdJWGFQT282a1BXNDZfbWoyLUtnU3VjR3BzQnNxMHNRZzZtbi1ydE8zRlNOUU9LRDZ4TjNsUVpXWllOT0I4VzJzdkZmVDhGSV80?oc=5",
-      "source": "網路溫度計 DailyView",
-      "published_at": "2026-11-28",
+      "title": "2026 AAA／Yena白翅膀化身甜美天使！洗腦神曲〈Catch Catch〉嗨翻5萬人 - TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JdE9uYlpoWkI3MTMyX2RhWXlVck9WVmQ3d1c2azJSNzN1akVXaTh2ekpsbHpBTnNsRVFkZDJ0SGZMaDk0SWQtVnhwNmNYdXZRamxfRDNNUlJKS3YyQlJpd1JCWQ?oc=5",
+      "source": "TVBS新聞",
+      "published_at": "2026-12-05",
       "review_status": "待人工確認熱度與原始影音"
     }
   ],
   "marketing_news_candidates": [
+    {
+      "title": "定檔1月5日，李柯以代言，友誼時光探索快穿短劇的遊戲商業化 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wYnZYTXdHVHoyWXZDY1doLUtvNmxrWDF5a1hyOFRDNm5hVFE3Z0VRY3JDN1Iycl8yYy14OW5JMGdsNnV2Wi04VDFyMmpIdnFTN1VBY21qZWQwQ3M0Smw2R3BISVF1WkRwblE?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-18",
+      "tags": [
+        "行銷動態"
+      ],
+      "source_type": "media_report"
+    },
+    {
+      "title": "《DEATH NOTE 死亡筆記本》20週年紀念快閃店暗黑降臨西門地下市！ - 遊戲基地Gamebase",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xM0pxTnE5Vy1haGRod0xwXzVVdGdpQ3p1bzBUTGtYZGM1a1ZTbUF4MDF0YzhsZkxxZ3Q0V01RWTdZaUpZTU1aRXpuNDBnY09zXzJJTnpvY1VTbUtoSnc?oc=5",
+      "source": "遊戲基地Gamebase",
+      "published_at": "2026-12-17",
+      "tags": [
+        "行銷動態"
+      ],
+      "source_type": "media_report"
+    },
+    {
+      "title": "《真珠美人魚》快閃店華山登場！八位公主一字排開，反派角色首現身驚豔全場 - 遊戲基地Gamebase",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pUjRVbFIyTXNCdHhMU3FEa0FuYW95TF9vMUVycElFTUtCZDN5T0R5bW1DQnRyUVZXNm1aazVaa09NODVNYVF4czhFOWs0QVQ0eHpvNWJBaG5DLXFZcVE?oc=5",
+      "source": "遊戲基地Gamebase",
+      "published_at": "2026-12-17",
+      "tags": [
+        "行銷動態"
+      ],
+      "source_type": "media_report"
+    },
     {
       "title": "玖壹壹洋蔥化身勇者天命人！手持大刀首度代言手遊 花絮影片搶先釋出 - LIFE 生活網",
       "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPRm5fWEN3VUlqUE9UYWpyV0VSVm1MM2dWblZIQ1BHN3l6dWluaFdNVmM4NXJLOUpKVFRmMG11Q05SeGwxU2MyQXNyeHREbFFOVlhBd1lzY1RrNjF4UFVYckxtdUhUU2NFTUx2VnIwXzNQbk1ZN05VUjhsNEdGcGtCUFJ2M3RJMUtGbDRfaEZUZDFMWGw1cUMtczI2MTN5c3lWQ0EyaGN5ZFFuYjN4a3Y1NVpVbjNJR1NyNV9OY2lHMzdHYjdwUHFDcGFkYzlHa1AtV05XT1g5VnFzVjJkczNYX1VyZ0Fya0hiS3Zmb0l5NjJSRE1YenpYQ2dWbFhUQ183SXphYVAwc2s1c1hmZHBtYUVnVjFUbFN5MTRJZUhoSkFaWG5XcG9yemRuODJhMUI2OERET1NodEY1UXRDR0hNUXAtWXduZ3E2QW5wY09mMzQyRnpNUEt2NEZ2WW1ZZlMxelppZm80VVJLMG9iSlBPTWlCSzA2a2o3VXhzYzBpR2hmNUZwOVdMdHpVdnE3VWplenhwSkFwdEcwQQ?oc=5",
@@ -3324,6 +3445,26 @@
       "title": "北中南威秀「宅一番」快閃店12/22推出超過50款全新周邊 - 遊戲基地Gamebase",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zbHFndk5iSTNVVzJ1Z0p6TGd3Mk5vdVNmN3pMaG41QUV2WWZsU1BoWlVjb0JHaFVUODlBRXhxOW9YeVpEQ29Mc1FvRGJWSkRKVUhrVWxvMlM0bDd3b1E?oc=5",
       "source": "遊戲基地Gamebase",
+      "published_at": "2026-12-16",
+      "tags": [
+        "行銷動態"
+      ],
+      "source_type": "media_report"
+    },
+    {
+      "title": "《白銀之城》凌晨3點台灣實況主集體開台引發討論 Twitch空投別錯過 - 4Gamers",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUFRYMW1UTVQtc25fRUZGdVlEVndrMG9CMkhpQmZ3SUZBcnBqMlVjd3IyV2dWUkJja3RRRjk0YWJuT2N4WUEwZ0pVOHpsenhsRXYtV0VEZ0s0cG81WkdRR01wV09EX0lDVXE3WnJQLV8tZl8tdkxyYTFaT1VCYVhDdTVsdXdQVk95WjRfTw?oc=5",
+      "source": "4Gamers",
+      "published_at": "2026-12-16",
+      "tags": [
+        "行銷動態"
+      ],
+      "source_type": "media_report"
+    },
+    {
+      "title": "JAM Project 以演唱《超級機器人大戰》系列 41 首原創主題曲偉業 獲金氏世界紀錄認證 - GNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9icWM5d2lJUFNMckRfcGR4X2Q0N0hrV3hqWGdRWGdZUjZlaW5GVWRsdFEwXy1CSFBvN2FVb25Ta3NaN25xZ2MzazU4Skl0VWxYS2taZm9PYjE?oc=5",
+      "source": "GNN 新聞網",
       "published_at": "2026-12-16",
       "tags": [
         "行銷動態"
@@ -3419,36 +3560,6 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00U09OcEdBc19iVHdzeFFsQlZjanBwM3FMUzlGbTZOV1NyekxOWGg5SDRYcXlFUGJWRWFkeE9leEFqRk9DN19mSk9yRm5WM2dJM2h1WWQ5VU0?oc=5",
       "source": "GNN 新聞網",
       "published_at": "2026-12-15",
-      "tags": [
-        "行銷動態"
-      ],
-      "source_type": "media_report"
-    },
-    {
-      "title": "《飄流幻境Re:星之方舟》攜手「孫東寶台式牛排教父」聖誕合作，北中南三地同步快閃送好禮 - 遊戲基地Gamebase",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13N1FycmlidklkVWE2TFRtVjk0ekNhbVJJdXVEZmdOdUhLWXBlYUtMVGFWSmpZNWZaMDRjMWplbC11VjhlSzZDZWN4VE9ZSVJJYVlRTkZFVFhTOTJmQ0E?oc=5",
-      "source": "遊戲基地Gamebase",
-      "published_at": "2026-12-14",
-      "tags": [
-        "行銷動態"
-      ],
-      "source_type": "media_report"
-    },
-    {
-      "title": "「SEGA STORE」首度快閃登台 《索尼克》《人中之龍》《女神異聞錄》周邊搶先看 - GNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TQWRna3JpUUdMVkVrNnRCeTdkYV8yV2FCTkNpRktlcW1WM3NiOG5uX1ExbU1xOUxJaUZCMTNnLWtBbTVaRFFtOGk0QTY1WHZpOFpFZEl2eU0?oc=5",
-      "source": "GNN 新聞網",
-      "published_at": "2026-12-14",
-      "tags": [
-        "行銷動態"
-      ],
-      "source_type": "media_report"
-    },
-    {
-      "title": "《新楓之谷》12 月 16 日聯動《奇妙萌可》 新 BOSS 貝蘿娜 12 月 31 日登場 - Ludens Media",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiTm5LMXBpSzdVcDZQREJ0S0NnRm8wem5CZUZQeEp4dlFLRC1LTlc1R291ejBZcWVXTnNUZGstVXFNazQzYkg0cG5mbDZaQUkzRXBGbjczbWpxbG1sVE56Zm90bGYtdGQzTldFY3dRajVIX28?oc=5",
-      "source": "Ludens Media",
-      "published_at": "2026-12-13",
       "tags": [
         "行銷動態"
       ],
