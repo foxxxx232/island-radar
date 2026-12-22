@@ -1708,9 +1708,9 @@
       "grossing_status": "unavailable"
     }
   },
-  "last_attempt_at": "2026-12-21T08:49:21.722035+00:00",
+  "last_attempt_at": "2026-12-22T08:49:29.194847+00:00",
   "refresh_status": "failed",
   "refresh_source": "https://gamerscroll.com/zh-tw/rankings/free/tw/",
   "refresh_error": "No verifiable public Google Play ranking source returned 10+ records",
-  "metadata_refreshed_at": "2026-12-21T08:49:21.722035+00:00"
+  "metadata_refreshed_at": "2026-12-22T08:49:29.194847+00:00"
 }
