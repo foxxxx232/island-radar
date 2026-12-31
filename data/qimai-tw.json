@@ -1,0 +1,986 @@
+{
+  "observed_on": "2026-12-31",
+  "url": "https://www.qimai.cn/rank/preOrder/genre/6014/country/tw/order/1/status/3",
+  "items": [
+    {
+      "id": "6815595997",
+      "game": "Castborn",
+      "publisher": "Luca Versen",
+      "date": "2027-01-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/6b/d5/c16bd540-8403-568d-0ec9-1d9ce795a05f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6820095815",
+      "game": "Histago: Timeline Game",
+      "publisher": "Mike Kraaijeveld",
+      "date": "2027-01-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e9/e8/33/e9e83349-8861-03aa-34cf-3f746ac40277/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6824276425",
+      "game": "Sewage Utopia",
+      "publisher": "Joel Brecker",
+      "date": "2027-01-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/3b/fc/753bfc13-6142-ccb2-37b7-4ed99804a194/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6827630812",
+      "game": "Alice: Defense",
+      "publisher": "Hyeseung Yong",
+      "date": "2027-01-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/9c/49/f69c495d-1ce4-a15e-c693-16051ed7988f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6831495512",
+      "game": "AlcheBlocks",
+      "publisher": "Murat Karaagac",
+      "date": "2027-01-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5c/d0/88/5cd088c3-ae9c-78e2-f4aa-11bf4650aa1f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6832132055",
+      "game": "四字熟語クエスト",
+      "publisher": "Dan Yonehara",
+      "date": "2027-01-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/fb/d6/f1fbd61e-4457-96ea-d2d0-dbc9fcf24592/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6836329480",
+      "game": "Alldle: Word & Trivia Games",
+      "publisher": "Yigit Akture",
+      "date": "2027-01-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/54/ba/3354ba7a-5030-8d95-48db-9031df2c253e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6836816413",
+      "game": "Storna: Stock Market Game",
+      "publisher": "Florian Kurt Schmid",
+      "date": "2027-01-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/04/f5/1204f52d-5602-2a45-2309-5957b46a269a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6839301945",
+      "game": "Velvet Landing: Airliner Sim",
+      "publisher": "Akshay Kumar Goel",
+      "date": "2027-01-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/a4/27/86a42732-8bbd-a9ce-0057-8ef89aa95efd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6839726039",
+      "game": "Çoyişkimi - Benim Köyüm",
+      "publisher": "Mustafa DEDECAN",
+      "date": "2027-01-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/30/39/3b30398f-7a13-104f-3555-7597cdd107d5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6840321319",
+      "game": "Super Oscar 2：2D平台跳躍",
+      "publisher": "CHORRUS GAMES S.L.",
+      "date": "2027-01-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/19/5b/fa195be3-b445-d475-2bf2-d4d42cf685ad/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6840381167",
+      "game": "Mineveil: Mine Duel",
+      "publisher": "Guy Gerson",
+      "date": "2027-01-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/9b/14/b39b149d-ad9d-d6c1-61f6-564fb0363de8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6841461211",
+      "game": "怪物們來襲：放置防禦RPG",
+      "publisher": "YONGSOO KWON",
+      "date": "2027-01-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/f1/4f/6ff14f3c-50fc-f74a-770b-245c6f3348b2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6842535761",
+      "game": "Whimsy City cozy building game",
+      "publisher": "Sphere Game Studios",
+      "date": "2027-01-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/b9/c3/34b9c329-b5e8-7b8d-fd3d-48b4989bdf24/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png"
+    },
+    {
+      "id": "6843139151",
+      "game": "芭芭雅嘎的低語",
+      "publisher": "LPR Studio",
+      "date": "2027-01-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/ac/36/95ac367c-99af-b93c-0d41-7719e62c488b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6843814697",
+      "game": "Leaf It All Alone Cleaning Sim",
+      "publisher": "Shabana Andleeb",
+      "date": "2027-01-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/82/6c/a9826cf7-3933-9e9f-f9d1-5907a78ad484/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6845340967",
+      "game": "神人生すごろく -だんじりGP外伝-",
+      "publisher": "JYUNTO YOSHIKAWA",
+      "date": "2027-01-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/8c/fb/af8cfb4b-b4a5-f00d-5511-bc70a90d066a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6852174427",
+      "game": "FML Racing: Arcade Kart GP",
+      "publisher": "Jean Jerome Bilbao",
+      "date": "2027-01-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/cf/67/21cf6725-eac8-fba9-3b0c-bd3156b988fe/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6813079661",
+      "game": "Soccer Kickoff League",
+      "publisher": "Abdul Qayyum",
+      "date": "2027-01-02",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/64/79/5d6479c0-e482-9110-bd8c-20e2a3fdc4c2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6851421444",
+      "game": "螺絲童話屋",
+      "publisher": "ShangHai Panbao Network Technology Co.,Ltd.",
+      "date": "2027-01-02",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/ab/89/4fab8909-43ce-ab7e-2928-bc0329807078/AppIcon-1x_U007epad-0-1-85-220-0.png/180x180bb.png"
+    },
+    {
+      "id": "6848651095",
+      "game": "Mahalle Fırını",
+      "publisher": "mehmet kaan yilmam",
+      "date": "2027-01-03",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/88/f4/9288f4d2-5641-d52c-88fe-44eaae734aba/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6803070312",
+      "game": "Wheelie King 9",
+      "publisher": "K1 Games Oy",
+      "date": "2027-01-04",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/c1/16/63c1164b-a4a2-711d-2a38-0c068747ebf2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6747767284",
+      "game": "Parallel Poker: Texas Holdem",
+      "publisher": "DUPLICATE POKER LIMITED",
+      "date": "2027-01-05",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/55/5b/7f555bd4-3780-870a-c01e-28ee84459fb1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6828449743",
+      "game": "Stillbreaker",
+      "publisher": "Michael Shafir",
+      "date": "2027-01-05",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/4a/49/f44a49f7-c0a8-c6de-6075-b006a83ed027/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6840809376",
+      "game": "Hack & Slash Requiem",
+      "publisher": "Isao Nakamura",
+      "date": "2027-01-05",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1e/68/71/1e68716b-8d84-5ce3-89db-09c216e38600/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6841423189",
+      "game": "哪輛車先走？停車解謎",
+      "publisher": "KANSTANTSIN MAZURKEVICH",
+      "date": "2027-01-05",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/7b/04/877b04a8-7c88-9368-bda1-7e0f32b2c079/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6464297796",
+      "game": "MiSide",
+      "publisher": "Yaozuo Games Ltd",
+      "date": "2027-01-06",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/08/19/700819a2-d122-11f9-862f-077c71a9d7a7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6818789457",
+      "game": "Sticky Snap! 黏黏史萊姆",
+      "publisher": "Tepes Ovidiu",
+      "date": "2027-01-06",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/66/e6/9466e66c-5b1f-fb1f-7a8a-7c5d97378bab/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6753164530",
+      "game": "CATAN Arcade Edition",
+      "publisher": "USM",
+      "date": "2027-01-07",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/2d/6f/222d6f2c-3cd7-21ff-0318-b53bbe86222e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6755683591",
+      "game": "Word Lanes: Relaxing Puzzles+",
+      "publisher": "Fanatee",
+      "date": "2027-01-07",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/cb/24/14cb24c0-d5cd-8fd5-329d-92eee53e8d5d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6788333666",
+      "game": "神契之印-血冠",
+      "publisher": "SHARK ENTERTAINMENT LIMITED",
+      "date": "2027-01-07",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/90/79/c3907924-c960-dc1b-5edb-bfa9496ab9cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6823422635",
+      "game": "Pictheca：藝術拼圖",
+      "publisher": "驿 张",
+      "date": "2027-01-07",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/23/ff/1b23ff1f-1902-3396-aac6-c158a0b56205/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6826311619",
+      "game": "晶靈大暴走",
+      "publisher": "Zhen yu Zheng",
+      "date": "2027-01-07",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/41/02/854102c6-ed61-c77f-7873-425fa90cb906/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6836142573",
+      "game": "符文召喚師",
+      "publisher": "IMPRESSAENTERTAINMENT, K.K.",
+      "date": "2027-01-07",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/ba/65/ebba65b3-e0df-1026-f59f-513cb43fa4fa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6838232957",
+      "game": "3號室：即將銷毀的案件紀錄",
+      "publisher": "Hyunseok Yang",
+      "date": "2027-01-07",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/5e/8e/ee5e8e17-22cc-13c8-d3df-bf33792103d1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6839430467",
+      "game": "Bloom Summoner",
+      "publisher": "APtheVC Games",
+      "date": "2027-01-07",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/28/8a/69288a55-6ed8-5a31-08cc-e8bd2b1450fb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6845131881",
+      "game": "開放世界警察執法",
+      "publisher": "Rida Fatima",
+      "date": "2027-01-07",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/d0/6d/fed06d60-ede5-8646-7daa-db5a46fcdb80/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png"
+    },
+    {
+      "id": "6781112811",
+      "game": "環環爆撃錘",
+      "publisher": "648 HK TECHNOLOGY CO., LIMITED",
+      "date": "2027-01-08",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/48/ee/dd48ee9c-1a60-4b53-3b8a-e2d700aa5801/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6827549997",
+      "game": "ローグ＆ロール",
+      "publisher": "Koji Murakami",
+      "date": "2027-01-08",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/aa/85/c3aa8575-b923-10ee-f729-03cc79c68fd1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6837668146",
+      "game": "Piggy Rail: Coin Express",
+      "publisher": "Haz Studio",
+      "date": "2027-01-08",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/5e/48/805e48eb-6d37-d92d-6afb-8810ac77647d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6847987896",
+      "game": "辣妹忍者養成",
+      "publisher": "Return Pixel Co., Ltd.",
+      "date": "2027-01-08",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/5b/98/7b5b98bb-0742-42fe-a480-a604450a1a8e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6797546095",
+      "game": "踏入黑暗",
+      "publisher": "kyeongha hwang",
+      "date": "2027-01-09",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/79/01/467901ff-64a5-ace5-45ea-0135b2b03170/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6832538946",
+      "game": "Juice Sort : Color Sorting",
+      "publisher": "二鹏 李",
+      "date": "2027-01-09",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2d/5c/7a/2d5c7abc-676b-b017-57ee-4c1bcd75c0ce/AppIcon-1x_U007epad-0-1-85-220-0.png/180x180bb.png"
+    },
+    {
+      "id": "6839877759",
+      "game": "Bakso Life",
+      "publisher": "Akhir Pekan Studio",
+      "date": "2027-01-09",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/b0/ac/d2b0acf6-c2a9-c37c-4c76-d13482e06737/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6842678280",
+      "game": "التايهة: لعبة أسئلة جماعية",
+      "publisher": "Elham Alattar",
+      "date": "2027-01-10",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/49/3b/02493b9c-d3c9-917f-6fce-bd6280cda63d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6843672027",
+      "game": "Ryusei Laundry: Escape Game",
+      "publisher": "X-Border Agent合同会社",
+      "date": "2027-01-12",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/df/6d/ba/df6dbace-8cee-a0ca-161b-aeebf347e912/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6844403027",
+      "game": "Emberbond",
+      "publisher": "Remus Andrei Nichiteanu",
+      "date": "2027-01-12",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/2f/12/1f2f1288-cf1f-e219-4204-e6616d8abf85/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6844612653",
+      "game": "白球錦標：棒球人生模擬器・球團經營放置遊戲",
+      "publisher": "Shameow studio",
+      "date": "2027-01-13",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/e5/8b/73e58bcd-e163-358e-7afe-bb0a05b4d3f8/AppIcon-1x_U007ephone-0-1-85-220-0.png/180x180bb.png"
+    },
+    {
+      "id": "6749342133",
+      "game": "Sanrio Kawaii Me Live!",
+      "publisher": "SANRIO CO., LTD.",
+      "date": "2027-01-14",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/d8/23/b0d823a2-6229-3533-1537-7c690070b5ba/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png"
+    },
+    {
+      "id": "6818995219",
+      "game": "斯威奇靈斯",
+      "publisher": "Fleon Labs",
+      "date": "2027-01-14",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/84/ab/6084aba4-6422-863a-2a37-be8f0742a1c0/AppIcon-0-0-1x_U007epad-0-1-0-0-GLES2_U002c0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6830827718",
+      "game": "Guardians of Iritia",
+      "publisher": "MICHAEL ANTHONY ROGERS",
+      "date": "2027-01-14",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/ed/0b/65ed0b58-6f62-d945-0ce0-66f63e1278c2/AppIcon-1x_U007epad-0-11-0-85-220-0.png/180x180bb.png"
+    },
+    {
+      "id": "6837482065",
+      "game": "Zero Trust: Pentest Puzzle",
+      "publisher": "ULISSES DIAS",
+      "date": "2027-01-14",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/c1/ba/a3c1ba13-2113-3e99-cc9b-93969442aa09/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6846959555",
+      "game": "Cube Smash: Color Block Puzzle",
+      "publisher": "Shyam Khokhariya",
+      "date": "2027-01-14",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/ed/1e/05ed1e39-6fa7-f7c3-ae8e-f966093bebad/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6848023548",
+      "game": "PLINK LEGION",
+      "publisher": "KENICHI KIWAKI",
+      "date": "2027-01-14",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/73/6c/48/736c4826-d690-90ff-be7c-92d48fdbbbcb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6780335064",
+      "game": "無限大",
+      "publisher": "Heart Core Entertainment (H.K.) Co., Limited",
+      "date": "2027-01-15",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/35/bb/8535bbb8-7d74-240f-bff7-2d4cd09b9c39/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6824960905",
+      "game": "Panzerkeil: WW2 Hex Wargame",
+      "publisher": "MICHAEL LEVI HOPPER",
+      "date": "2027-01-15",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/fb/57/17fb573d-2dcf-7f03-662e-9041e325d9f3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6828602438",
+      "game": "Trench Chickens",
+      "publisher": "Roman Alifanov",
+      "date": "2027-01-15",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/41/9f/f5419f70-f8c0-fa8e-8d08-ff20fc76aac0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6828805303",
+      "game": "Widget Fangs: 狼人/吸血鬼 RPG",
+      "publisher": "Serdar OZKAN",
+      "date": "2027-01-15",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/e9/e2/b9e9e2f4-bafe-c104-36c4-179f16518dab/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6835423579",
+      "game": "Harbor Flow: Port Sort Puzzle",
+      "publisher": "Nikolai Simonov",
+      "date": "2027-01-15",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/79/7e/83797ee2-7eb0-d013-08a1-d20099f9614d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6841329119",
+      "game": "女武神特快車",
+      "publisher": "Yes Games Co., Ltd.",
+      "date": "2027-01-15",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/61/50/34615023-935a-cbb9-37fa-7e4e4f1e9885/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6847628391",
+      "game": "蜜蜂搬搬 Bee Carry",
+      "publisher": "MIQI",
+      "date": "2027-01-15",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0d/6c/32/0d6c325c-1844-787a-a035-78d0b6434320/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6851028245",
+      "game": "Tower Bunker: Idle Defense",
+      "publisher": "Haz Studio",
+      "date": "2027-01-15",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/d8/7e/d0d87e05-c407-919f-1870-c18be1f9931f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6801988766",
+      "game": "Fishopolis: Aquarium Tycoon",
+      "publisher": "Tzolkin Labs LLC",
+      "date": "2027-01-17",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/b7/35/65b73587-7851-fd7d-783a-9186e04742b3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6819932990",
+      "game": "Brick Rampage",
+      "publisher": "KhaoLam Interactive",
+      "date": "2027-01-18",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/f0/54/9ff0545a-4b12-9b9e-026a-8561bc37636d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6838834625",
+      "game": "Riftunia: Live-Looping RPG",
+      "publisher": "BRIAN MATTHEW PROVOST",
+      "date": "2027-01-19",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/09/bd/1109bd91-148b-80b1-b8f0-967ca012b92e/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6761521748",
+      "game": "浮世劍客：少年無雙",
+      "publisher": "Sahlem's Roofing & Siding, Inc.",
+      "date": "2027-01-20",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/56/5e/12565eee-8c93-ecdd-6c44-9b604fd78ece/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/180x180bb.png"
+    },
+    {
+      "id": "6805117419",
+      "game": "創世紀戰：放置RPG",
+      "publisher": "LINE Games",
+      "date": "2027-01-20",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/d7/8c/1dd78c5e-1e09-cfde-5633-aa10e761f16c/GGAppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6843629377",
+      "game": "Pipa MMO",
+      "publisher": "Felipe Lima",
+      "date": "2027-01-20",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/61/31/66613169-20c9-b18a-ba84-62cd5c60fb0e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6851251381",
+      "game": "Shredith: Guitar Gods",
+      "publisher": "Necdet Kaan Vural",
+      "date": "2027-01-20",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/0a/ec/000aecdb-d7a1-26c4-ab09-813b6a858800/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6814084715",
+      "game": "雀皇麻雀2",
+      "publisher": "SAIL HONGKONG LIMITED",
+      "date": "2027-01-21",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/19/b3/7419b336-5564-4d0d-e35a-3314bc69c638/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6844559114",
+      "game": "Don's Choice: Mafia Card Game",
+      "publisher": "Alex Smirnov",
+      "date": "2027-01-21",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/99/45/78994571-8d21-0c3c-e3cf-e9a7838a8040/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6846749359",
+      "game": "Split Ball Heroes",
+      "publisher": "Matthias Reese",
+      "date": "2027-01-21",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/7f/bd/f27fbd91-d8fb-cf78-f93a-f064b4192300/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6847414735",
+      "game": "Night Parade Breaker",
+      "publisher": "Storm Co., Ltd.",
+      "date": "2027-01-21",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/84/d5/7a84d5c1-7dca-744f-f2a9-b06d73d5fbd6/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6784161170",
+      "game": "Bug Smasher Ant Squish Games",
+      "publisher": "KidloLand Kids & Toddler Games",
+      "date": "2027-01-22",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/9b/a6/159ba697-e77c-d886-d2da-c86a1db7482d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6823833927",
+      "game": "Merge Vanguard: Champions",
+      "publisher": "Hyogi Gim",
+      "date": "2027-01-22",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/03/a9/2303a913-6930-97db-78cd-a26fa480b7a6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6783646308",
+      "game": "魔卡紀元",
+      "publisher": "XINGXING INTERNATIONAL CO.,LIMITED",
+      "date": "2027-01-25",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/a6/e2/dba6e2ca-abfc-adc5-3d25-072808e8339c/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png"
+    },
+    {
+      "id": "6847971221",
+      "game": "星光書閣：重生",
+      "publisher": "JONGKUY KIM",
+      "date": "2027-01-25",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/41/59/ac415943-78de-76de-5ece-2a4b4a64a902/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6786351662",
+      "game": "Planet of Lana II",
+      "publisher": "Snapbreak Games",
+      "date": "2027-01-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/45/6c/69456cf3-3ff5-6145-4c88-dae40c6cfcf4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6801351451",
+      "game": "Electric Crust",
+      "publisher": "Swamp City",
+      "date": "2027-01-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/88/5d/10885d3d-ec90-7e1e-8fa1-8265518075b4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6840990106",
+      "game": "冥獄戰術 (Hadean Tactics)",
+      "publisher": "Emberfish Games",
+      "date": "2027-01-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/16/6e/f9166ee0-76c5-e5ec-83d1-62cdc74c3711/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6844859160",
+      "game": "Starlit Atlas: Jigsaw Puzzle",
+      "publisher": "Maple Deer Entertainment",
+      "date": "2027-01-27",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/0e/0f/9d0e0f07-147f-b02b-a074-eeb1875cac06/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6796198392",
+      "game": "Guesstion：20 問猜謎",
+      "publisher": "Gamtropy Co., Ltd.",
+      "date": "2027-01-28",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/7c/66/e07c6685-945a-631b-03cf-769fa3d60708/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6836231339",
+      "game": "Heistwatch",
+      "publisher": "Alexander Thanos",
+      "date": "2027-01-28",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/73/70/9b7370a0-f7de-7e38-7c66-ad3c10f08dba/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6839665107",
+      "game": "Formfolge",
+      "publisher": "Michael Kuehnel",
+      "date": "2027-01-28",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/bb/d0/4cbbd0ae-9487-7589-6f36-77cb552cab14/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6845968803",
+      "game": "一房一貓",
+      "publisher": "Yujeong Choi",
+      "date": "2027-01-28",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/d4/cd/0fd4cd58-d36f-5c43-d1a1-45412d76d14d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6850545972",
+      "game": "Spiky Sort：刺蝟串燒整理消除",
+      "publisher": "MOBIRIX",
+      "date": "2027-01-28",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/b6/ab/3ab6ab44-62be-9147-98ed-7fac5a85e359/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6762336894",
+      "game": "中年騎士 金大叔：初代放置RPG",
+      "publisher": "NADDIC GAMES Co Ltd.",
+      "date": "2027-01-29",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/6e/1b/ac6e1b9e-3b6e-4137-ea78-fb9af173e261/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6850090947",
+      "game": "Road to Success Journey",
+      "publisher": "Hamza Rahman",
+      "date": "2027-01-29",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/c6/69/dec669d3-11a9-b10e-e4cf-7f9042bdd0b0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6798421229",
+      "game": "War Cat",
+      "publisher": "DRO1D LABS LIMITED",
+      "date": "2027-01-30",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/91/8c/23918c8b-0e82-16dd-8b48-942612d1a65d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6740911222",
+      "game": "冒險客棧 菇菇亭",
+      "publisher": "BeeworksGames",
+      "date": "2027-01-31",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/2d/5e/bc2d5e87-5ec6-ad5b-112b-84df4274b162/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6812922127",
+      "game": "Go! Go! 100 Runners: Racing",
+      "publisher": "MITSUHARU SAIKAWA",
+      "date": "2027-01-31",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6e/d5/b1/6ed5b154-03b7-4ba0-03fe-a1a885e17e74/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6824573102",
+      "game": "Abyss Lineage",
+      "publisher": "Isares Samruayruen",
+      "date": "2027-01-31",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fa/65/a6/fa65a6c3-1b14-c4c8-c19d-e42ea3e9ebb5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6832877935",
+      "game": "摔角冠軍女王 3D",
+      "publisher": "Mustafa Malik",
+      "date": "2027-01-31",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/62/13/84621320-79de-299a-ce6a-72059d087d8e/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png"
+    },
+    {
+      "id": "6756513545",
+      "game": "勇者來奪寶-休閒放置刷寶大冒險",
+      "publisher": "HONGKONG ZHANGYU TECHNOLOGY LIMITED",
+      "date": "2027-02-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/08/8d/6c088de1-a8a1-54c0-5372-1b2747f78e43/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6779527511",
+      "game": "風之痕跡",
+      "publisher": "Neptune Company",
+      "date": "2027-02-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/a7/f1/37a7f1f8-1a33-1cef-a605-8523952202e5/AppIcon-0-0-1x_U007ephone-0-1-85-220.jpeg/180x180bb.png"
+    },
+    {
+      "id": "6794714444",
+      "game": "魔法少女編年史",
+      "publisher": "Kenjirou Uesaka",
+      "date": "2027-02-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/b4/0a/86b40a2a-4507-f520-f497-d23de61a73fa/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6804956663",
+      "game": "Catty Clinic Adventure Games",
+      "publisher": "Muhammad Zubair Riaz",
+      "date": "2027-02-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/9b/2a/569b2a96-ed97-b9e0-91bb-de363ce60914/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6837301124",
+      "game": "Bumpsters：滑動解謎",
+      "publisher": "Ronald Solkner",
+      "date": "2027-02-02",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/1c/82/681c825f-a1fe-9ce0-056f-8f5d59a78861/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6847373850",
+      "game": "Weather Creatures",
+      "publisher": "Trumis Pty Ltd",
+      "date": "2027-02-04",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/42/01/9442019c-8e09-0a55-2928-d06504b312b8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6836283017",
+      "game": "Lone Warfare: Tactical FPS",
+      "publisher": "Salih OZ",
+      "date": "2027-02-05",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/ec/de/bbecde44-6385-2cda-f0c4-79a22a904e6e/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6824837222",
+      "game": "Kingsguard TD：英雄魔法塔防",
+      "publisher": "GEMPAK SDN. BHD.",
+      "date": "2027-02-07",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/9b/60/949b6017-bf78-19f5-a2ac-421b97b86f6a/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png"
+    },
+    {
+      "id": "6791206072",
+      "game": "Immersive Billiards",
+      "publisher": "Entropie 1618",
+      "date": "2027-02-08",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/3e/67/ed3e6706-4744-afcf-61e7-15a2412f77e2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6765781814",
+      "game": "Tideward",
+      "publisher": "Manu Games LLC",
+      "date": "2027-02-11",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/a0/3e/80a03e11-76f7-097f-0d49-299c22ab73f3/ManuAppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6449565026",
+      "game": "史萊姆世界",
+      "publisher": "TEAM42 CO., LTD.",
+      "date": "2027-02-12",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/e5/98/b5e59806-c634-b21e-cf08-d446c1a8a704/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6825360933",
+      "game": "Civico 38/D",
+      "publisher": "EngeeSoftware S.r.l.",
+      "date": "2027-02-14",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/23/5d/d8235dab-9c43-3e75-55e1-12e295197900/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg"
+    },
+    {
+      "id": "6843649367",
+      "game": "江戶求生：從村莊到城池",
+      "publisher": "DIGITAL CHOP",
+      "date": "2027-02-14",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/d3/85/50d38506-bf8c-3450-f910-ab23ff4dd40f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6756610707",
+      "game": "Meme Wars!",
+      "publisher": "Yoyo Studio Inc",
+      "date": "2027-02-15",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/f9/00/0cf900db-129f-e763-ac11-30a04f759f23/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6804509188",
+      "game": "Cafe Lane: Cozy Cooking",
+      "publisher": "Matchala Games",
+      "date": "2027-02-16",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/28/aa/3028aa9d-5eb2-f1a8-8671-12ce9c0d5623/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6845035594",
+      "game": "Horror! School Escape & Sister",
+      "publisher": "Satoru Ogawa",
+      "date": "2027-02-18",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/a9/09/7ca9098b-5e93-5e97-b55c-46be01defe27/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6813659167",
+      "game": "Category Connections",
+      "publisher": "TrampolineTales",
+      "date": "2027-02-22",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/40/02/404002fe-bf1e-a531-493e-1f79e9cef984/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6839807415",
+      "game": "Bloom Ants: Cozy Flower Sort",
+      "publisher": "2LINE AI LLC",
+      "date": "2027-02-24",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/eb/16/04eb167a-7053-de1e-beef-8474f1170547/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6839824956",
+      "game": "Flower Tidy Up: Sorting Games",
+      "publisher": "2LINE AI LLC",
+      "date": "2027-02-24",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/4b/b2/164bb25d-f89f-0b05-985c-e34ce130d67a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6839834317",
+      "game": "Bus Blitz: Traffic Jam Puzzle",
+      "publisher": "2LINE AI LLC",
+      "date": "2027-02-24",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/a2/3f/a5a23f2a-c30a-4a3c-64b6-9eb6ec42aa1a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6762230836",
+      "game": "DCKO: Super Hero Fighting Game",
+      "publisher": "Drop Fake Inc.",
+      "date": "2027-02-25",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/f8/67/bcf867af-610d-4343-630b-c569b24a409c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6746398030",
+      "game": "萌爪配對碰",
+      "publisher": "Com2uS Holdings",
+      "date": "2027-02-27",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/61/dc/db61dcd3-3d3b-ebe4-2a44-c588a081be8f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6814862246",
+      "game": "Daring Path Adventure",
+      "publisher": "Playnix Labs (SMC-Private) Limited",
+      "date": "2027-02-28",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/67/4d/c0/674dc0a0-7f3f-b18e-de38-efff5ad1c95d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6840846643",
+      "game": "AI Worlds: Idle Tycoon Game",
+      "publisher": "2LINE AI LLC",
+      "date": "2027-03-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/3b/68/7d3b6844-9d76-a45c-27a7-6519c860d7b0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6845925781",
+      "game": "Space Survival Story",
+      "publisher": "Hamza Rahman",
+      "date": "2027-03-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/3d/30/243d3011-ae18-de5f-a49d-3a1e9ea436f2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6829042448",
+      "game": "HyperPuck",
+      "publisher": "Nicolas LIDON",
+      "date": "2027-03-02",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/7c/95/337c954e-34c2-dd52-2119-0e1a8e876e39/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6843629242",
+      "game": "RockLeaf : Golem Quest",
+      "publisher": "Bulldev",
+      "date": "2027-03-08",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2a/c2/b4/2ac2b4d5-d3a7-c222-f4bd-02bee7436964/AppIcon-1x_U007epad-0-11-0-85-220-0.png/180x180bb.png"
+    },
+    {
+      "id": "6811838014",
+      "game": "My Shift At Market Midnight 3D",
+      "publisher": "FIRE BOX PRIVATE LIMITED",
+      "date": "2027-03-13",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/0d/e2/c20de2b7-7ec3-07ed-a3a2-cb099fea9bc6/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png"
+    },
+    {
+      "id": "6788333249",
+      "game": "GOD：血冠",
+      "publisher": "SHARK ENTERTAINMENT LIMITED",
+      "date": "2027-03-16",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/2a/03/312a03e1-5c2a-2814-45f5-c450806a43fd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6828002450",
+      "game": "枪战王者现代战争三角州行动多人联机反恐射击游戏版",
+      "publisher": "InterApp Inc",
+      "date": "2027-03-25",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/77/6d/f6776d21-6139-3950-d04f-12d4c79c2cbe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6831929945",
+      "game": "Apex Rex: Dinosaur Survival",
+      "publisher": "Muhammad Moman",
+      "date": "2027-03-25",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/88/32/b7/8832b711-5417-2281-f61f-ea10a035a4c6/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/180x180bb.png"
+    },
+    {
+      "id": "6746180100",
+      "game": "幻想水滸傳 STAR LEAP Fantasy RPG",
+      "publisher": "KONAMI",
+      "date": "2027-03-31",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/62/13/de62139d-ae7f-bd1d-ef0b-c8d76b4f60f4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6753793164",
+      "game": "Sol Cesto",
+      "publisher": "Snapbreak Games",
+      "date": "2027-03-31",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/ae/b9/3daeb942-4acc-4c3d-fc0c-b528dcb3c742/AppIcon-0-0-1x_U007epad-0-2-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6759781273",
+      "game": "死亡帳號：蒼藍雙炎",
+      "publisher": "Smilegate, Inc.",
+      "date": "2027-03-31",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/04/c4/c804c444-edbb-fce9-5f9e-e3fdc542e89d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6798783773",
+      "game": "Beast Block Breaker",
+      "publisher": "KAEDE Games",
+      "date": "2027-03-31",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/c1/1c/59c11cee-c2df-d23c-dc01-5142efc9dba0/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6820784098",
+      "game": "Omega Frontier: 生存製作",
+      "publisher": "Satoshi Masui",
+      "date": "2027-03-31",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e1/62/3e/e1623e98-72cb-b1ed-34de-fe9971cbb5e8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6745814650",
+      "game": "崩壞：因緣精靈",
+      "publisher": "COGNOSPHERE PTE. LTD.",
+      "date": "2027-04-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/74/b5/9474b558-2642-8893-fad6-451f17a95742/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png"
+    },
+    {
+      "id": "6814056055",
+      "game": "怒神志：大黑天篇",
+      "publisher": "CosmoView Technology Limited",
+      "date": "2027-04-20",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/0a/fa/860afabf-df40-2229-22bb-50325a4a380f/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6786529686",
+      "game": "少年歌行：江湖逐夢",
+      "publisher": "fist-game",
+      "date": "2027-04-28",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/0b/af/d00baff9-be33-43ee-4a69-2bf428381e28/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6808555178",
+      "game": "开局自创武学的掌门模拟器：赛季制武侠开放世界沙盒游戏",
+      "publisher": "Hangzhou Yiyou Valley Technology Co., Ltd.",
+      "date": "2027-04-28",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/ea/d0/a4ead034-03be-c325-e402-64b1639ba972/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6811797329",
+      "game": "BLAZE CROWN（ブレクラ）",
+      "publisher": "Studio Z,Inc.",
+      "date": "2027-05-05",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/8d/85/718d85be-d528-7dfc-fec7-e37ddb1c08c7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6830676286",
+      "game": "萬神殿的黃昏: 放置RPG",
+      "publisher": "Shin Junghoon",
+      "date": "2027-05-09",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/60/91/5a6091ff-3d48-8b61-21bb-8f27cd49beb4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6838829986",
+      "game": "BOINGBOUND",
+      "publisher": "Enes Evgin",
+      "date": "2027-05-20",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/46/b7/4c46b726-7915-2c73-827d-949226e6ed64/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6837266258",
+      "game": "草野球GM物語",
+      "publisher": "iykyk.tokyo inc, K.K.",
+      "date": "2027-05-24",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/96/71/1f/96711fb5-0d15-8ebf-ca12-ef15859e0668/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6840343478",
+      "game": "Sigils: Fantasy Card RPG",
+      "publisher": "ZHI BIAO GUAN",
+      "date": "2027-05-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/6c/c6/f36cc649-5cb4-9d7f-b53d-194aea9148da/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6783280197",
+      "game": "Raising Noa",
+      "publisher": "LinkZ inc.",
+      "date": "2027-11-21",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/ee/23/17ee23be-9b56-b205-c693-62f6bd04751a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    },
+    {
+      "id": "6822819386",
+      "game": "超市改造ASMR遊戲拼圖",
+      "publisher": "Nasma Al Khawaneej",
+      "date": "2027-12-02",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/d0/dc/2ed0dc3f-0160-f820-52c3-dba7c2fcfea5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+    }
+  ]
+}

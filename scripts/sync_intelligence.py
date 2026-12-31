@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Aggregate Taiwan mobile game news from multiple media search feeds; preserve curated evidence."""
-from focus import update_focus
+from focus import update_focus, key
 import json, pathlib, urllib.request, urllib.parse, xml.etree.ElementTree as ET, datetime, email.utils, re, difflib, time
 PATH=pathlib.Path("data/intelligence.json")
 data=json.loads(PATH.read_text(encoding="utf-8"))
@@ -59,7 +59,7 @@ def obsolete_prereg(title,published):
     return any(game in title and str(published or "")[:10]>launch for game,launch in released_games.items())
 articles={x["url"]:x for x in data.get("news",[]) if x.get("url") and relevant(x.get("title","")) and not obsolete_prereg(x.get("title",""),x.get("published_at","")) and not outdated_game_story(x.get("title",""),x.get("published_at","")) and not blocked_source(x) and not stale_article(x.get("published_at",""))}
 marketing_terms=re.compile(r"代言|KOL|網紅|實況|聯名|聯動|合作|主題曲|演唱會|戶外|快閃|地鐵|捷運|廣告|宣傳",re.I)
-pre_terms=re.compile(r"事前預約|事前登錄|預先註冊|預註冊|開放預約|預約開啟|預約開跑|商店預訂|預訂開啟|雙平台預約")
+pre_terms=re.compile(r"事前預約|事前登錄|預先註冊|預註冊|開放預約|預約開啟|預約開跑|商店預訂|預訂開啟|雙平台預約|搶先預約")
 for label,query in queries:
     url="https://news.google.com/rss/search?"+urllib.parse.urlencode({"q":query,"hl":"zh-TW","gl":"TW","ceid":"TW:zh-Hant"})
     try:
@@ -189,7 +189,8 @@ for label,query in meme_queries:
     except Exception as e:print("Meme discovery unavailable",label,str(e)[:120])
 data["meme_candidates"]=sorted(meme_candidates.values(),key=lambda x:x["published_at"],reverse=True)[:40]
 # Candidate preregistrations from media headlines, distinctly separated from confirmed official dates.
-existing={re.sub(r"\s+","",g.get("game","")) for g in data.get("preorders",[]) if g.get("status")!="媒體預約線索（待複核）"}
+known_names={key(alias) for g in data["preorders"] if g.get("status")!="媒體預約線索（待複核）"
+             for alias in [g["game"],*g.get("aliases",[])]}
 candidates=[]
 for article in data["news"]:
     if not pre_terms.search(article.get("title","")):continue
@@ -198,8 +199,8 @@ for article in data["news"]:
     m=re.search(r"《([^》]{2,45})》",article["title"])
     if not m:continue
     game=m.group(1).strip()
-    if re.sub(r"\s+","",game) in existing:continue
-    existing.add(re.sub(r"\s+","",game))
+    if key(game) in known_names:continue
+    known_names.add(key(game))
     candidates.append({"game":game,"publisher":"待核實","status":"媒體預約線索（待複核）",
         "registration_date":None,"detected_at":article.get("published_at"),"expected_date":None,"estimate":"上市時間未公布",
         "evidence":"新聞標題提及預約，未確認官方預約頁或上市日期",
@@ -208,7 +209,7 @@ data["preorders"]=[g for g in data.get("preorders",[]) if g.get("status")!="媒�
 # Optional low-confidence planning window: a rough 30–90 day period after
 # announced preregistration, never treated as an official release date.
 for g in data["preorders"]:
-    if g.get("expected_date") or g.get("expected_precision") or not g.get("registration_date"):continue
+    if g.get("launch_date") or g.get("ios_release_date") or g.get("expected_month") or g.get("expected_date") or g.get("expected_precision") or not g.get("registration_date"):continue
     try:
         start=datetime.date.fromisoformat(g["registration_date"])
         if 0 <= (now.date()-start).days <= 90 and not g.get("rewards"):
@@ -219,6 +220,7 @@ for g in data["preorders"]:
 # A released iOS store listing is not evidence that a preregistration is still active.
 def normal(t):return re.sub(r"[\W_]+","",str(t or "").casefold())
 for g in data["preorders"][:25]:
+    if g.get("launch_date") or g.get("ios_release_date") or g.get("ios_url"):continue
     if g.get("icon") and g.get("screenshots"):continue
     try:
         term=g.get("game","").strip()

@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="/calendar.css">
 <title>情報雷達｜台港澳手游市場情報</title>
 <style>
 :root {
@@ -294,8 +295,6 @@ th.sticky-col { z-index: 4; background: var(--surface-2); }
   .crumb { min-width: 0; }
   .crumb .crumb-parent, .top-select, .backup-label { display: none; }
   .top-actions { gap: 6px; }
-  #refreshData span { display:none }
-  #refreshData { padding: 6px 9px; font-size:18px }
   .global-search { width: 34vw; min-width: 90px; }
   .head-actions { width: 100%; }
   .page-head { display: block; }
@@ -360,7 +359,7 @@ html[data-theme="dark"] .intel-news-heat{background:#4e2e26;color:#ffb8a4}
         <button class="nav-item" id="restoreBtn"><span class="nav-icon">⇧</span><span>還原資料備份</span></button>
         <input type="file" id="restoreFile" accept="application/json,.json" hidden>
       </nav>
-      <div class="source-card"><div class="source-top"><span class="pulse"></span>原型資料模式</div><p>目前載入示範資料。市場排名、下載量、收入與新聞尚未連接即時資料源。</p></div>
+      <div class="source-card"><div class="source-top"><span class="pulse"></span>資料更新</div><p id="snapshotNote">正在讀取最新資料…</p></div>
       <div class="side-footer">INTEL RADAR · TAIWAN / HK / MACAU</div>
     </div>
   </aside>
@@ -373,7 +372,6 @@ html[data-theme="dark"] .intel-news-heat{background:#4e2e26;color:#ffb8a4}
       <div class="top-actions">
         <div class="global-search"><span class="search-icon">⌕</span><input id="globalSearch" placeholder="搜尋遊戲、行銷案例、新聞…" aria-label="全站搜尋"></div>
         <select id="globalRegion" class="top-select" aria-label="市場區域"><option value="all">全部市場</option><option value="台灣">台灣</option><option value="香港">香港</option><option value="澳門">澳門</option></select>
-        <button type="button" class="btn" id="refreshData" title="重新讀取最近一次採集的資料" aria-label="自動刷新">↻ <span>自動刷新</span></button>
         <button class="icon-btn" id="themeToggle" type="button" title="切換深色模式" aria-label="切換深色模式" aria-pressed="false">☾</button>
         <button class="icon-btn" id="topBackup" title="匯出資料備份" aria-label="匯出資料備份">⇩</button>
       </div>
@@ -632,12 +630,28 @@ html[data-theme="dark"] .intel-news-heat{background:#4e2e26;color:#ffb8a4}
   function setAllHandlers(){document.querySelectorAll('.nav-item[data-page]').forEach(b=>b.addEventListener('click',()=>renderPage(b.dataset.page)));document.getElementById('globalSearch').addEventListener('keydown',e=>{if(e.key==='Enter')globalSearchGo();});document.getElementById('globalRegion').addEventListener('change',e=>{if(currentPage==='overview'){renderOverview();bindOverview();const c=document.getElementById('ovCountry');if(['台灣','香港','澳門'].includes(e.target.value)){c.value=e.target.value;renderOverviewTable();}}else if(currentPage==='marketing'){renderMarketing();if(['台灣','香港','澳門'].includes(e.target.value)){document.getElementById('mkCountry').value=e.target.value;renderMarketingMatrix();}}else if(currentPage==='bookings'){renderBookings();if(['台灣','香港','澳門'].includes(e.target.value)){document.getElementById('bkCountry').value=e.target.value;renderBookingResults();}}else{renderNews();if(['台灣','香港','澳門'].includes(e.target.value)){document.getElementById('nwCountry').value=e.target.value;renderNewsResults();}}});document.getElementById('backupBtn').addEventListener('click',exportBackup);document.getElementById('topBackup').addEventListener('click',exportBackup);document.getElementById('restoreBtn').addEventListener('click',()=>document.getElementById('restoreFile').click());document.getElementById('restoreFile').addEventListener('change',e=>{if(e.target.files?.[0])restoreBackup(e.target.files[0]);e.target.value='';});document.getElementById('mobileMenu').addEventListener('click',()=>document.getElementById('sidebar').classList.toggle('open'));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});}
   window.__radar={closeModal,gameDetail,showPackage,openGameForm,saveGame,editGame,openBookingForm,promoteLive,confirmPromote,openMarketingForm,saveMarketing:updateMarketingIfEdit,showMarketingCell,editMarketing,addMarketingFor,openNewsForm,saveNews,editNews,toggleNewsSaved,toggleNewsImportant,newsNote,saveNewsNote,searchNewsTag,exportCSV,exportBackup,sort,overPage,compareSelected};
   // All demo figures are explicitly labelled as non-live sample data.
-  setAllHandlers();updateNavCounts();renderPage('overview');
+  setAllHandlers();
 })();
 </script>
 
 
 <style>
+.live-page-heading{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 16px;align-items:center;margin-bottom:18px}
+.live-wrap .live-page-heading h1,.live-page-heading .live-muted{margin:0}
+.live-page-heading .live-muted{grid-column:1}
+#refreshData{grid-column:2;grid-row:1/3;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:0 21px;min-width:148px;min-height:48px;background:#245ad5;color:#fff;font-size:16px;line-height:1.25;font-weight:700;white-space:nowrap;border:0;border-radius:11px;box-shadow:0 4px 12px rgba(36,90,213,.22)}
+#refreshData:hover:not(:disabled){background:#194abe}
+#refreshData:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+#refreshData:disabled{cursor:progress;opacity:.78}
+@keyframes radarReload{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:no-preference){#refreshData:disabled svg{animation:radarReload 1s linear infinite}}
+@media(max-width:650px){
+ .live-page-heading{gap:6px 8px;margin-bottom:14px}
+ .live-wrap .live-page-heading h1{font-size:clamp(17px,5.2vw,22px);text-wrap:balance}
+ .live-page-heading .live-muted{grid-column:1/-1}
+ #refreshData{grid-row:1;min-width:108px;min-height:44px;gap:6px;font-size:14px;padding:0 10px}
+ #refreshData svg{width:18px;height:18px}
+}
 .live-wrap{padding:25px 30px 42px;max-width:1600px;margin:auto}.live-wrap h1{font-size:24px;margin:0 0 8px}.live-muted{color:var(--muted);font-size:12px;line-height:1.7}.live-controls{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}.live-controls select,.live-controls input{padding:10px;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:9px}.live-card{border:1px solid var(--border);background:var(--surface);border-radius:13px;padding:19px;margin:16px 0}.live-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.live-stats strong{display:block;font-size:23px;margin-top:7px}.live-scroll{overflow:auto}.live-table{border-collapse:collapse;width:100%;font-size:12px}.live-table th,.live-table td{text-align:left;padding:12px;border-bottom:1px solid var(--border);vertical-align:middle}.live-table th{color:var(--muted);white-space:nowrap}.live-table img{width:46px;height:46px;border-radius:10px;object-fit:cover}.live-game{display:flex;align-items:center;gap:12px;min-width:210px}.live-game small{display:block;color:var(--muted);margin-top:5px}.live-empty{padding:28px;text-align:center;color:var(--muted)}.live-link{color:var(--brand);cursor:pointer}.live-tags{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.live-tags span{border:1px solid var(--border);border-radius:6px;padding:5px 8px;color:var(--muted);font-size:11px}.live-news{padding:16px 0;border-bottom:1px solid var(--border)}.live-news a{font-size:14px;font-weight:700}.live-news p{color:var(--muted);font-size:11px;margin:7px 0 0}.live-modal{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.86);overflow:auto;padding:30px}.live-modal-inner{max-width:1100px;margin:auto;background:var(--surface);padding:25px;border-radius:15px}.live-shots{display:flex;gap:12px;overflow:auto;padding:15px 0}.live-shots img{height:410px;border-radius:10px}.live-modal-close{float:right}@media(max-width:800px){.live-stats{grid-template-columns:1fr}.live-wrap{padding:15px}.live-table{min-width:850px}}
 .radar-alert-row{background:rgba(217,57,70,.10);box-shadow:inset 3px 0 #db4550}.radar-alert-tag{display:inline-block;background:rgba(220,60,70,.15);border:1px solid rgba(220,60,70,.45);color:#f07780;padding:3px 6px;border-radius:5px;font-size:10px;font-weight:750;margin:3px 3px 0 0}.radar-alert-panel{border-color:rgba(220,60,70,.4)}.radar-alert-list{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}.radar-alert-list a{color:#f07780;font-size:12px}
 .radar-focus-table td{vertical-align:top}.radar-shotstrip{display:flex;gap:5px;margin-bottom:8px}.radar-shotstrip img{height:100px;max-width:70px;object-fit:cover;border-radius:6px;border:1px solid var(--border)}.radar-score{font-size:10px;color:#c86b46;margin-top:5px}.radar-evidence{margin-top:7px;display:grid;gap:5px;font-size:11px}.radar-campaign-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px;margin:14px 0}.radar-campaign,.radar-booking{padding:18px;border:1px solid var(--border);border-radius:12px;background:var(--surface)}.radar-campaign h3,.radar-booking h3{font-size:16px;margin:8px 0}.radar-campaign p,.radar-booking p{font-size:13px;line-height:1.7}.radar-campaign-type{color:#e87979;font-weight:700;font-size:12px}.radar-campaign a,.radar-booking a{font-size:12px}.radar-campaign .live-tags span{font-size:10px}
@@ -678,9 +692,9 @@ html[data-theme="dark"] .intel-news-heat{background:#4e2e26;color:#ffb8a4}
 .intel-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}.intel-summary>div{padding:16px 18px;border:1px solid var(--border);border-radius:11px;background:var(--surface);display:flex;flex-direction:column;gap:6px}.intel-summary strong{font-size:23px;line-height:1.2}.intel-summary span{font-size:12px;color:var(--muted)}.intel-toolbar{display:flex;gap:9px;flex-wrap:wrap;margin:14px 0}.intel-toolbar input,.intel-toolbar select{border:1px solid var(--border);border-radius:8px;background:var(--surface);color:inherit;padding:10px 12px;min-width:0;font:inherit;font-size:12px}.intel-toolbar input{flex:1;min-width:220px}.intel-section-note{font-size:12px;color:var(--muted);line-height:1.7;margin:10px 0 16px;overflow-wrap:anywhere}.intel-booking-list{display:grid;gap:15px}.intel-booking{padding:19px 22px;border:1px solid var(--border);border-radius:13px;background:var(--surface);min-width:0}.intel-booking-lead{border-left:3px solid #c79c5a}.intel-booking-header{display:flex;gap:12px;align-items:center;padding-bottom:14px;border-bottom:1px solid var(--border)}.intel-booking-icon{width:50px;height:50px;min-width:50px;flex:0 0 50px;border-radius:10px;overflow:hidden;background:var(--surface-2);display:grid;place-items:center}.intel-booking-icon img{width:50px;height:50px;object-fit:cover}.intel-booking-icon span{font-size:10px;color:var(--muted)}.intel-booking-name{min-width:0}.intel-booking-name h3{font-size:16px;line-height:1.4;margin:3px 0;overflow-wrap:anywhere}.intel-booking-name p{margin:0;font-size:12px;color:var(--muted);overflow-wrap:anywhere}.intel-eyebrow{font-size:11px;color:#c8895a;font-weight:700}.intel-booking-body{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.8fr);gap:25px;padding-top:15px}.intel-booking-info,.intel-booking-media{min-width:0}.intel-field{margin-bottom:14px}.intel-field>span,.intel-date-grid span{display:block;font-size:11px;font-weight:650;color:var(--muted);margin-bottom:5px}.intel-field p{margin:0;font-size:13px;line-height:1.7;white-space:normal;overflow-wrap:anywhere}.intel-date-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 15px}.intel-date-grid>div{border:1px solid var(--border);border-radius:8px;padding:11px;min-width:0}.intel-date-grid strong{font-size:12px;line-height:1.5;overflow-wrap:anywhere}.intel-estimate{font-size:12px;line-height:1.6;color:var(--muted);margin:0 0 15px}.intel-estimate small{display:block;font-size:11px}.intel-tags{display:flex;flex-wrap:wrap;gap:5px}.intel-tags span{font-size:10px;padding:4px 7px;border:1px solid var(--border);border-radius:5px;color:var(--muted)}.intel-booking-shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.intel-booking-shots img{width:100%;height:155px;object-fit:contain;background:var(--surface-2);border-radius:6px}.intel-visual-empty{background:var(--surface-2);padding:35px 10px;text-align:center;border-radius:8px;font-size:12px;color:var(--muted)}.intel-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.intel-links a{font-size:11px;border:1px solid var(--border);padding:7px 9px;border-radius:6px}.intel-source{display:block;font-size:11px;color:var(--muted);margin-top:12px;overflow-wrap:anywhere}.intel-news-tabs{display:flex;gap:7px;flex-wrap:wrap;margin:16px 0 10px}.intel-news-tabs button{font:inherit;font-size:12px;color:var(--muted);border:1px solid var(--border);border-radius:7px;background:var(--surface);padding:8px 12px;cursor:pointer}.intel-news-tabs button.active{color:var(--text);background:var(--surface-2);border-color:var(--brand)}.intel-news-list{border:1px solid var(--border);border-radius:12px;background:var(--surface);overflow:hidden}.intel-news-week{margin:18px 0 24px;border:1px solid var(--border);border-radius:12px;overflow:hidden;background:var(--surface)}.intel-week-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid var(--border)}.intel-week-head h3{font-size:15px;margin:0;font-weight:750}.intel-week-head span{font-size:12px;color:var(--muted)}.intel-news-featured{background:rgba(98,118,255,.055);border-left:3px solid #7b82e8}.intel-news-flag{display:inline-block;border-radius:5px;padding:5px 8px;font-size:11px;font-weight:750;white-space:nowrap;background:#eee;color:#333}.intel-news-flag.ip{background:#e8ddff;color:#5a32a5}.intel-news-flag.ambassador{background:#ffe5d1;color:#9b480b}.intel-news-heat{font-weight:750;color:#bc442d;background:#fff0e9;border-radius:5px;padding:3px 7px;font-size:11px}.intel-news-flag.meme{background:#dcf5ef;color:#087c65}.intel-news-risk{font-size:11px;color:#956123;background:#fff2dd;padding:3px 7px;border-radius:5px}.intel-news-flag.celebrity{background:#fce0ed;color:#a22b65}.intel-news-flag.entertainment{background:#fff0c7;color:#805c0a}.intel-news-flag.trending{background:#ffe0dc;color:#ad3225}.intel-news-flag.priority{background:#dcefff;color:#155c99}#intelNewsWeek{min-width:170px}@media(max-width:600px){.intel-week-head{padding:12px}.intel-news-flag{white-space:normal}}.intel-news-item{display:grid;grid-template-columns:95px minmax(0,1fr);gap:18px;padding:17px 20px;border-bottom:1px solid var(--border);align-items:start}.intel-news-item:last-child{border-bottom:0}.intel-news-category{font-size:11px;color:var(--muted);padding-top:3px}.intel-news-content{min-width:0}.intel-news-content>a{font-size:14px;font-weight:650;line-height:1.6;display:block;overflow-wrap:anywhere;white-space:normal}.intel-news-meta{display:flex;gap:13px;flex-wrap:wrap;margin-top:7px;color:var(--muted);font-size:11px}.intel-more{display:block;margin:15px auto;border:1px solid var(--border);border-radius:8px;padding:10px 25px;background:var(--surface);color:inherit;cursor:pointer}.intel-empty{padding:36px 15px;text-align:center;color:var(--muted)}@media(max-width:900px){.intel-booking-body{grid-template-columns:minmax(0,1fr)}.intel-booking-shots img{height:160px}}@media(max-width:600px){.intel-summary{gap:7px}.intel-summary>div{padding:12px}.intel-summary strong{font-size:20px}.intel-booking{padding:14px}.intel-date-grid{grid-template-columns:1fr}.intel-news-item{grid-template-columns:1fr;gap:4px;padding:14px}.intel-toolbar input{min-width:100%;width:100%}}
 
 .intel-booking-body{grid-template-columns:minmax(0,.95fr) minmax(0,1.25fr);gap:18px}.intel-date-grid{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px}.intel-date-grid>div{flex:1 1 140px;padding:8px 10px}.intel-date-grid strong{font-size:12px}.intel-booking-shots{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.intel-shot-open{border:0;background:var(--surface-2);border-radius:6px;padding:0;cursor:zoom-in;min-width:0;overflow:hidden}.intel-shot-open img{display:block;width:100%;height:200px;object-fit:contain;transition:transform .15s}.intel-shot-open:hover img{transform:scale(1.04)}.intel-lightbox{position:fixed;inset:0;background:rgba(0,0,0,.91);z-index:99999;display:flex;align-items:center;justify-content:center;padding:50px 25px;cursor:zoom-out}.intel-lightbox img{max-width:96vw;max-height:88vh;object-fit:contain;cursor:default}.intel-lightbox-close{position:absolute;right:22px;top:16px;background:#333;color:white;border:1px solid #777;border-radius:7px;padding:9px 14px;cursor:pointer}.intel-news-insight{margin:8px 0 2px;font-size:12px;line-height:1.65;color:var(--muted);overflow-wrap:anywhere}.intel-reward-source{display:inline-block;font-size:11px;margin-top:5px}@media(max-width:1050px){.intel-booking-body{grid-template-columns:minmax(0,1fr)}.intel-shot-open img{height:180px}}@media(max-width:600px){.intel-shot-open img{height:145px}.intel-booking-shots{gap:3px}.intel-date-grid>div{flex:1 1 115px}}
-.intel-calendar{border:1px solid var(--border);border-radius:12px;background:var(--surface);overflow:hidden;margin-top:15px}.intel-calendar-top{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;padding:18px 20px}.intel-calendar-top h2{font-size:20px;margin:0}.intel-calendar-top p{font-size:12px;color:var(--muted);margin:6px 0 0}.intel-cal-actions{display:flex;gap:7px}.intel-cal-actions button,.intel-detail-nav button{background:var(--surface-2);border:1px solid var(--border);border-radius:7px;color:inherit;padding:7px 12px;cursor:pointer}.intel-cal-legend{display:flex;gap:16px;flex-wrap:wrap;padding:0 20px 13px;font-size:11px;color:var(--muted)}.intel-cal-legend span{display:flex;align-items:center;gap:6px}.intel-cal-legend i{display:block;width:16px;height:8px;border-radius:4px}.intel-cal-legend .preorder,.intel-cal-event.preorder{background:#cce9f3;color:#15435b}.intel-cal-legend .expected,.intel-cal-event.expected{background:#f3d7a6;color:#603d14}.intel-cal-legend .launch,.intel-cal-event.launch{background:#f4b9a9;color:#6a3022}.intel-cal-grid{min-width:0}.intel-cal-weekdays,.intel-cal-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}.intel-cal-weekdays{background:#285a61;color:white}.intel-cal-weekdays span{text-align:center;padding:10px 3px;font-size:11px;font-weight:700}.intel-cal-day{min-height:116px;border-right:1px solid var(--border);border-bottom:1px solid var(--border);padding:6px 5px;min-width:0}.intel-cal-day.outside{opacity:.4;background:var(--surface-2)}.intel-cal-day.today{box-shadow:inset 0 0 0 2px #4396a1}.intel-cal-date{font-size:11px;color:var(--muted);font-weight:700;margin-bottom:7px}.intel-cal-events{display:flex;flex-direction:column;gap:4px}.intel-cal-event{display:flex;align-items:center;gap:4px;border:0;border-radius:5px;padding:5px 4px;text-align:left;width:100%;cursor:pointer;font-size:10px;min-width:0}.intel-cal-event img,.intel-cal-icon{width:20px;height:20px;flex:0 0 20px;object-fit:cover;border-radius:4px}.intel-cal-event-name{flex:1;min-width:0;overflow-wrap:anywhere;line-height:1.3;font-weight:650}.intel-cal-event-tag{font-size:9px;white-space:nowrap}.intel-cal-undated{padding:16px 20px;margin:12px 0;border:1px solid var(--border);border-radius:10px}.intel-cal-undated>strong{font-size:12px}.intel-cal-undated>div{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.intel-cal-undated button{display:flex;align-items:center;gap:7px;max-width:100%;background:var(--surface);border:1px solid var(--border);color:inherit;padding:8px 10px;border-radius:7px;cursor:pointer;font-size:12px}.intel-cal-undated img{width:23px;height:23px;border-radius:5px}.intel-detail-nav{display:flex;align-items:center;gap:12px;margin:15px 0;font-size:12px;color:var(--muted)}.intel-detail-nav button{font-size:12px}.intel-detail-nav+article{margin-top:8px}@media(max-width:760px){.intel-cal-weekdays span{font-size:9px}.intel-cal-day{min-height:85px;padding:4px 2px}.intel-cal-event{flex-wrap:wrap;gap:2px;padding:4px 2px}.intel-cal-event img,.intel-cal-icon{width:16px;height:16px;flex-basis:16px}.intel-cal-event-name{flex:1 1 calc(100% - 19px);font-size:9px}.intel-cal-event-tag{display:none}.intel-calendar-top{padding:13px}.intel-cal-legend{padding:0 13px 10px}}
 .intel-publisher-watch{margin:20px 0;border:1px solid var(--border);border-radius:12px;padding:18px;background:var(--surface)}.intel-publisher-head{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:14px}.intel-publisher-head h2{font-size:17px;margin:0}.intel-publisher-head p{font-size:12px;color:var(--muted);margin:6px 0}.intel-publisher-head>span{font-size:11px;color:var(--muted)}.intel-publisher-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:10px}.intel-publisher-card{border:1px solid var(--border);border-radius:9px;padding:12px;min-width:0}.intel-publisher-title{display:flex;align-items:center;justify-content:space-between;gap:8px}.intel-publisher-title strong{font-size:13px}.intel-publisher-title small{font-size:10px;color:var(--muted)}.intel-publisher-entities{display:flex;flex-direction:column;gap:5px;margin-top:9px}.intel-publisher-entities a{font-size:11px;overflow-wrap:anywhere}.intel-publisher-entities a span{display:inline-block;border:1px solid var(--border);border-radius:4px;padding:1px 4px;margin-right:5px;color:var(--muted)}.intel-publisher-card p{font-size:11px;line-height:1.6;color:var(--muted);margin:9px 0 0}.intel-publisher-note{color:var(--text)!important}
 </style>
+<script src="/calendar.js"></script>
 <script>
 (function(){
 'use strict';
@@ -688,7 +702,7 @@ const view=document.getElementById('view');
 const nav=document.querySelector('.nav-menu');
 const oldReal=Array.from(nav.querySelectorAll('.nav-item')).find(x=>x.textContent.includes('真實 App Store 榜單'));
 if(oldReal)oldReal.remove();
-const state={data:null,page:'overview',region:'tw',kind:'free',platform:'ios',gpData:null,alertsData:null,intel:null,onlyAlerts:false,overviewFocus:'all',bookingRegion:'all',bookingType:'all',bookingStatus:'all',bookingSearch:'',bookingMonth:new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Taipei'}).slice(0,7),bookingSelected:null,newsCategory:'all',newsWeek:'',newsSource:'all',newsSearch:'',newsLimit:24,category:'all',search:'',loading:true,error:''};
+const state={data:null,page:'overview',region:'tw',kind:'free',platform:'ios',gpData:null,alertsData:null,intel:null,onlyAlerts:false,overviewFocus:'all',calendar:null,newsCategory:'all',newsWeek:'',newsSource:'all',newsSearch:'',newsLimit:24,category:'all',search:'',loading:true,error:''};
 const labels={overview:'數據總覽',marketing:'行銷追蹤',bookings:'預訂遊戲',news:'熱點資訊'};
 const escapeHtml=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const url=x=>/^https:\/\//i.test(x||'')?escapeHtml(x):'#';
@@ -697,7 +711,16 @@ const all=()=>((state.platform==='gp'?state.gpData:state.data)?.countries?.[stat
 const category=x=>{const gs=(x.genres||[]).join(' ').toLowerCase();const desc=(x.description||'').slice(0,450).toLowerCase();const txt=gs+' '+desc;const checks=[['MMORPG / MMO',/mmorpg|massively multiplayer|大型多人|大型多人的|多人線上角色扮演/],['SLG / 策略',/strategy|策略|戰略|塔防|tower defense/],['Roguelike',/roguelike|rogue-lite|肉鴿|隨機地牢/],['放置 / 掛機',/idle|放置|掛機/],['卡牌',/card|卡牌|deckbuilder|集換式/],['模擬 / 經營',/simulation|模擬|經營|tycoon/],['益智 / 解謎',/puzzle|益智|解謎/],['競速',/racing|競速|賽車/],['動作',/action|動作|格鬥/],['射擊',/shooter|shooting|射擊/],['角色扮演 RPG',/role playing|role-playing|角色扮演|rpg/],['休閒',/casual|休閒|arcade|街機/],['體育',/sports|運動|體育/]];return checks.find(([k,re])=>re.test(txt))?.[0]||'其他 / 待細分'};
 const list=()=>all().filter(x=>(state.category==='all'||category(x)===state.category)&&(x.title+' '+x.publisher+' '+(x.developer||'')+' '+(x.seller||'')).toLowerCase().includes(state.search.toLowerCase()));
 const date=()=>{const v=state.data?.fetched_at;return v?new Date(v).toLocaleString('zh-TW',{timeZone:'Asia/Taipei',hour12:false}):'尚未同步'};
-function header(title,subtitle){return '<h1>'+title+'</h1><p class="live-muted">'+subtitle+'</p>'}
+function header(title,subtitle){
+ return `<div class="live-page-heading">
+  <h1>${title}</h1>
+  <button type="button" id="refreshData" title="重新讀取最近一次採集的資料" aria-busy="${refreshing}" ${refreshing?'disabled':''}>
+   <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4v6h-6M3 20v-6h6M4 9a8.5 8.5 0 0 1 14-3l3 4M20 15a8.5 8.5 0 0 1-14 3l-3-4"/></svg>
+   <span>${refreshing?'刷新中…':'自動刷新'}</span>
+  </button>
+  <p class="live-muted">${subtitle}</p>
+ </div>`;
+}
 function controls(){return '<div class="live-controls"><select id="livePlatform"><option value="ios" '+(state.platform==='ios'?'selected':'')+'>iOS App Store</option><option value="gp" '+(state.platform==='gp'?'selected':'')+'>Google Play</option></select><select id="liveRegion">'+Object.entries(countries).map(([k,v])=>'<option value="'+k+'" '+(state.region===k?'selected':'')+'>'+v+'</option>').join('')+'</select><select id="liveKind"><option value="free" '+(state.kind==='free'?'selected':'')+'>免費遊戲榜</option><option value="grossing" '+(state.kind==='grossing'?'selected':'')+'>暢銷遊戲榜</option></select><input id="liveSearch" placeholder="搜尋遊戲或發行商" value="'+escapeHtml(state.search)+'"></div>'}
 const alertsFor=x=>(state.alertsData?.alerts||[]).filter(a=>a.platform===state.platform&&a.region===state.region&&a.kind===state.kind&&String(a.game_id)===String(x.id));
 function alertMark(x){const a=alertsFor(x);return a.length?'<div class="radar-alert-tags">'+a.map(v=>'<span class="radar-alert-tag">'+escapeHtml(v.keywords.join(' · ')+' · '+(v.launch_time_label||'上架時間待公布'))+'</span>').join('')+'</div>':''}
@@ -736,12 +759,49 @@ function overview(){
  +'</div><div class="radar-product-visual"><div class="radar-copy-label">商店視覺包裝</div>'+(shot.length?'<div class="radar-product-shots">'+shot.map(u=>'<img loading="lazy" src="'+url(u)+'" alt="商店宣傳截圖">').join('')+'</div>':'<div class="radar-no-shots">商店截圖待同步</div>')+(x.visual_source?'<small>跨平台 iOS 視覺參考，非 GP 商店圖</small>':'')+'<button class="btn" data-detail="'+escapeHtml(x.id)+'">查看完整商店圖與介紹</button></div></div></article>'
  }).join(''):'<div class="live-empty">目前條件下沒有符合的產品，可切換其他市場或點選「重點觀察」。</div>')+'</div>'
 }
+// Group reports, not games. A game can have several campaigns in one week.
+function marketingNews(items,validDate){
+ const normalize=s=>s.normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p{S}]/gu,'');
+ const reports=[];
+ for(const n of items){
+  if(!validDate(n.published_at)||!n.title||/蕃新聞|番新聞/.test(n.source)||/代理結束|硬體|鍵盤|顯示卡|PC單機|PS5|Steam/i.test(n.title))continue;
+  const suffix=' - '+n.source;
+  const title=n.title.endsWith(suffix)?n.title.slice(0,-suffix.length):n.title;
+  const relevant=/代言|品牌大使|聯動|聯名|IP合作|KOL|實況主|快閃|線下活動|演唱會|主題曲|廣告投放|大型改版/i.test(title);
+  const baha=/巴哈姆特|^巴哈$|\bGNN\b/i.test(n.source)||/^https?:\/\/gnn\.gamer\.com\.tw\//i.test(n.url);
+  if(!relevant&&!baha)continue;
+  const topic=title.match(/《([^》]+)》/);
+  // GNN often appends a translated game name. It is not an event identifier.
+  const detail=topic?title.replace(topic[0],'').replace(/《[A-Za-z][^》]*》\s*$/,''):title;
+  const body=normalize(detail.replace(/\d{1,4}\s*[年月日]|(?:首次|首度|即將|正式|全新)?(?:展開|推出|登場|開跑|宣布|聯名|聯動|合作|活動)|限定角色|限定周邊/g,' '));
+  reports.push({article:{...n,title},relevant,baha,topic:topic&&normalize(topic[1]),
+    headline:normalize(title),body,day:Date.parse(n.published_at)});
+ }
+ function sameEvent(a,b){
+  if((a.article.url&&a.article.url===b.article.url)||a.headline===b.headline)return true;
+  if(Math.abs(a.day-b.day)>7*86400000)return false;
+  if(!a.topic||a.topic!==b.topic)return false;
+  // A shared partner or version in the remaining text identifies rewrites.
+  for(let i=0;i<=a.body.length-6;i++){
+   if(b.body.includes(a.body.slice(i,i+6)))return true;
+  }
+  return false;
+ }
+ // Consider GNN before the display limit, even if it used a different headline.
+ const unique=[];
+ for(const r of reports.sort((a,b)=>b.baha-a.baha||b.day-a.day)){
+  const match=unique.find(old=>sameEvent(old,r));
+  if(match)match.relevant ||= r.relevant;
+  else unique.push(r);
+ }
+ return unique.filter(r=>r.relevant).sort((a,b)=>b.day-a.day).slice(0,30).map(r=>r.article);
+}
 function marketing(){
  const cutoff=new Date();cutoff.setMonth(cutoff.getMonth()-3);
  const cutoffISO=cutoff.toISOString().slice(0,10);
  const validDate=x=>/^\d{4}-\d{2}-\d{2}$/.test(String(x||''))&&x>=cutoffISO;
  const cases=(state.intel?.campaigns||[]).filter(c=>validDate(c.published_at)&&!(/蕃新聞|番新聞/i.test(c.source||''))).slice().sort((a,b)=>String(b.published_at).localeCompare(String(a.published_at)));
- const newsCases=(state.intel?.news||[]).filter(n=>validDate(n.published_at)&&!(/蕃新聞|番新聞/i.test(n.source||''))&&/代言|品牌大使|聯動|聯名|IP合作|KOL|實況主|快閃|線下活動|演唱會|主題曲|廣告投放|大型改版/.test(n.title||'')&&!/代理結束|硬體|鍵盤|顯示卡|PC單機|PS5|Steam/.test(n.title||'')).slice(0,30);
+ const newsCases=marketingNews(state.intel?.news||[],validDate);
  const catalog=[state.data,state.gpData].filter(Boolean).flatMap(ds=>Object.values(ds.countries||{}).flatMap(r=>[...(r.free||[]),...(r.grossing||[])]));
  const iconFor=c=>{const name=normalizeName(c.game);return catalog.find(g=>normalizeName(g.title)===name)?.icon||''};
  const costFor=c=>{const e=c.marketing_cost_estimate||{};const t=(c.type||'')+' '+(c.detail||'');const level=e.level||(/大巨蛋|大型線下|101光雕|演唱會|10位KOL|十大美女/.test(t)?'高':/代言|聯動|IP|KOL|快閃/.test(t)?'中高':'中');return level};
@@ -752,10 +812,9 @@ function marketing(){
  +'<p class="live-muted radar-explain">資料範圍：'+escapeHtml(cutoffISO)+' 至今。費用級別依公開活動形式、代言與 KOL 規模作定性評估，沒有可靠報價時不填寫金額；YouTube／FB 未確認官方素材時提供平台搜尋入口。</p>'
  +'<section id="marketingCases" class="radar-jump-section"><div class="radar-results-heading"><strong>已核實行銷案例 · '+cases.length+' 筆</strong><span>含活動規模估計及素材入口</span></div>'
  +'<div class="radar-campaign-grid">'+(cases.length?cases.map(c=>'<article class="live-card radar-campaign">'+creative(c)+'<div class="radar-campaign-header">'+(c.media?.image_url?'<img class="radar-campaign-icon" loading="lazy" src="'+url(c.media.image_url)+'" alt="活動素材">':iconFor(c)?'<img class="radar-campaign-icon" loading="lazy" src="'+url(iconFor(c))+'" alt="遊戲圖示">':'<span class="radar-campaign-icon radar-campaign-placeholder">✳</span>')+'<div><div class="radar-campaign-type">'+escapeHtml(c.type)+'</div><h3>'+escapeHtml(c.game)+'</h3><small class="live-muted">'+escapeHtml(c.publisher)+' · '+escapeHtml(c.published_at)+'</small></div></div><p>'+escapeHtml(c.detail)+'</p><div class="radar-cost"><strong>行銷費用估計：'+escapeHtml(costFor(c))+'規模</strong><small>依活動形式評估，可信度低；非實際支出或廣告買量費用</small></div><div class="live-tags">'+(c.signals||[]).map(t=>'<span>'+escapeHtml(t)+'</span>').join('')+'</div><div class="radar-campaign-links"><a href="'+url(c.url)+'" target="_blank" rel="noopener noreferrer">↗ 新聞查證</a>'+(c.media?.image_source_url?'<a href="'+url(c.media.image_source_url)+'" target="_blank" rel="noopener noreferrer">▧ 宣傳素材來源</a>':'')+(mediaLink(c,'youtube')?'<a href="'+url(mediaLink(c,'youtube'))+'" target="_blank" rel="noopener noreferrer">▶ '+escapeHtml(c.media.youtube_label||'YouTube 官方頻道')+'</a>':'')+(mediaLink(c,'facebook')?'<a href="'+url(mediaLink(c,'facebook'))+'" target="_blank" rel="noopener noreferrer">f '+escapeHtml(c.media.facebook_label||'Facebook 官方頁面')+'</a>':'')+'</div></article>').join(''):'<div class="live-empty">近三個月尚無符合條件的已核實行銷案例。</div>')+'</div></section>'
- +'<section id="marketingNews" class="live-card radar-jump-section"><h3>近期行銷新聞 · '+newsCases.length+' 筆</h3><p class="live-muted">近三個月，優先展示代言、聯動、KOL、快閃與大型行銷活動。新聞標題僅作情報線索，請點擊來源確認。</p>'+(newsCases.length?newsCases.map(n=>'<div class="live-news"><a href="'+url(n.url)+'" target="_blank" rel="noopener">'+escapeHtml(n.title)+' ↗</a><p>'+escapeHtml(n.source)+' · '+escapeHtml(n.published_at)+'</p></div>').join(''):'<div class="live-empty">目前沒有符合條件的近期行銷新聞。</div>')+'</section>'
+ +'<section id="marketingNews" class="live-card radar-jump-section"><h3>近期行銷新聞 · '+newsCases.length+' 筆</h3><p class="live-muted">近三個月的行銷活動，每場只列一篇報導。多家媒體報導同一活動時，優先保留巴哈姆特 GNN 原稿。</p>'+(newsCases.length?newsCases.map(n=>'<div class="live-news"><a href="'+url(n.url)+'" target="_blank" rel="noopener">'+escapeHtml(n.title)+' ↗</a><p>'+escapeHtml(n.source)+' · '+escapeHtml(n.published_at)+'</p></div>').join(''):'<div class="live-empty">目前沒有符合條件的近期行銷新聞。</div>')+'</section>'
 }
 
-const bookingStage=g=>/媒體預約線索|待複核/.test(g.status||'')?'lead':/預約/.test(g.status||'')?'booking':'pending';
 const newsType=n=>{
  if(n.category)return n.category;
  const t=String(n.title||''),tags=(n.tags||[]).join(' ');
@@ -772,78 +831,9 @@ const newsRelevant=n=>{
  const noise=/滑鼠|鍵盤|顯示卡|筆電|主機維修|Steam原版|車色|汽車售價|房地產|桌機|機殼|處理器|顯示器/i.test(t);
  return !noise&&(mobile||gaming)&&(!/主機|Steam|PS5|Switch|PC版/i.test(t)||mobile);
 };
-function bookingCard(g){
- const lead=bookingStage(g)==='lead',title=escapeHtml(g.game),hasIcon=!!g.icon,shots=(g.screenshots||[]).slice(0,5),links=[g.preorder_url&&{name:'前往預約',url:g.preorder_url},g.ios_url&&{name:'App Store',url:g.ios_url},g.gp_url&&{name:'Google Play',url:g.gp_url},g.fb_url&&{name:'官方 FB 社群',url:g.fb_url},g.official_url&&{name:'官方網站',url:g.official_url},g.teaser_url&&{name:'事前預熱頁',url:g.teaser_url},{name:'查看情報來源',url:g.url}].filter(Boolean);
- const expected=g.launch_date?'已於 '+escapeHtml(g.launch_date)+' 上線':g.expected_date?escapeHtml(g.expected_date)+(g.expected_date_source?'（'+escapeHtml(g.expected_date_source)+'，非官方確定）':'（預計）'):g.ios_expected_date?escapeHtml(g.ios_expected_date)+'（App Store 預計）':g.gp_expected_date?escapeHtml(g.gp_expected_date)+'（Google Play 預計）':g.expected_year?escapeHtml(g.expected_year)+' 年內（日期未定）':'日期未公告';
- return '<article class="intel-booking '+(lead?'intel-booking-lead':'')+'"><div class="intel-booking-header"><div class="intel-booking-icon">'+(hasIcon?'<img loading="lazy" src="'+url(g.icon)+'" alt="遊戲 Icon">':'<span>GAME</span>')+'</div><div class="intel-booking-name"><div class="intel-eyebrow">'+(g.focus?'★ 重點廠商 · ':'')+escapeHtml(g.status||'待查證')+'</div><h3>'+title+'</h3><p>'+escapeHtml(g.publisher||'發行商待確認')+' · '+escapeHtml(g.genre||'類型待確認')+'</p></div></div>'
- +'<div class="intel-booking-body"><div class="intel-booking-info"><div class="intel-field"><span>遊戲定位 / 核心玩法</span><p>'+escapeHtml(g.positioning||g.evidence||'待補充官方產品定位')+'</p></div><div class="intel-field"><span>Slogan / 宣傳語</span><p>'+escapeHtml(g.slogan||'尚未取得官方 Slogan')+'</p></div>'
- +'<div class="intel-date-grid"><div><span>事前預約開啟</span><strong>'+escapeHtml(g.registration_date||'待確認')+'</strong></div><div><span>預計上架日期</span><strong>'+expected+'</strong></div></div>'
- +(g.estimated_window?'<p class="intel-estimate">觀察窗口：'+escapeHtml(g.estimated_window)+'<small>低信心推估，並非官方上市日期</small></p>':'')
- +'<div class="intel-field"><span>預約獎勵 / 進度</span><p>'+escapeHtml(g.rewards||'獎勵內容待官方來源核實')+' · '+escapeHtml(g.reservation_count||'預約人數未核實')+'</p>'+(g.reward_source?'<a class="intel-reward-source" href="'+url(g.reward_source)+'" target="_blank" rel="noopener">獎勵公告來源 ↗</a>':'')+'</div>'
- +'<div class="intel-tags">'+(g.signals||[]).slice(0,5).map(t=>'<span>'+escapeHtml(t)+'</span>').join('')+'</div>'
- +'</div><div class="intel-booking-media"><div class="intel-field"><span>商店圖 / 官方視覺</span></div>'+(shots.length?'<div class="intel-booking-shots">'+shots.map((x,i)=>'<button type="button" class="intel-shot-open" data-shot="'+escapeHtml(x)+'" aria-label="放大商店圖 '+(i+1)+'"><img loading="lazy" src="'+url(x)+'" alt="商店圖 '+(i+1)+'"></button>').join('')+'</div>':'<div class="intel-visual-empty">尚未取得可核實的商店圖</div>')+'<div class="intel-links">'+links.map(l=>'<a href="'+url(l.url)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(l.name)+' ↗</a>').join('')+'</div><small class="intel-source">來源：'+escapeHtml(g.source||'待確認')+(g.registration_date?' · 預約日期依來源記錄':'')+'</small></div></div></article>';
-}
-
-function bookingEvents(g){
- const out=[];
- const reg=String(g.registration_date||'');
- if(/^\d{4}-\d{2}-\d{2}$/.test(reg))out.push({date:reg,type:'preorder',label:'開放預約'});
- const ios=String(g.ios_preorder_date||'');
- const gp=String(g.gp_preorder_date||'');
- if(/^\d{4}-\d{2}-\d{2}$/.test(ios)&&ios===gp)out.push({date:ios,type:'preorder',label:'iOS／GP 商店預約'});
- else {
-  if(/^\d{4}-\d{2}-\d{2}$/.test(ios))out.push({date:ios,type:'preorder',label:'iOS 商店預訂'});
-  if(/^\d{4}-\d{2}-\d{2}$/.test(gp))out.push({date:gp,type:'preorder',label:'GP 預先註冊'});
- }
- const iosExpected=String(g.ios_expected_date||'');
- const gpExpected=String(g.gp_expected_date||'');
- if(/^\d{4}-\d{2}-\d{2}$/.test(gpExpected)&&!g.launch_date&&gpExpected!==String(g.expected_date||'')&&gpExpected!==String(g.ios_expected_date||''))out.push({date:gpExpected,type:'expected',label:'GP 商店預計上架'});
- if(/^\d{4}-\d{2}-\d{2}$/.test(iosExpected)&&!g.launch_date&&iosExpected!==String(g.expected_date||''))out.push({date:iosExpected,type:'expected',label:'iOS 商店預計上架'});
- const launch=String(g.launch_date||'');
- const expected=String(g.expected_date||'');
- if(/^\d{4}-\d{2}-\d{2}$/.test(launch))out.push({date:launch,type:'launch',label:launch>new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Taipei'})?'即將上線':'已上線'});
- else if(g.expected_precision==='day'&&/^\d{4}-\d{2}-\d{2}$/.test(expected))out.push({date:expected,type:'expected',label:g.expected_date_source?'商店預計上架':'預計上線'});
- return out;
-}
-function bookingCalendar(games){
- const [year,month]=state.bookingMonth.split('-').map(Number);
- const first=new Date(Date.UTC(year,month-1,1)),offset=(first.getUTCDay()+6)%7,days=new Date(Date.UTC(year,month,0)).getUTCDate();
- const count=Math.ceil((offset+days)/7)*7;
- const prev=new Date(Date.UTC(year,month-2,1)).toISOString().slice(0,7),next=new Date(Date.UTC(year,month,1)).toISOString().slice(0,7);
- const today=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Taipei'});
- const events=games.flatMap((g,i)=>bookingEvents(g).map(e=>({g,i,e})));
- const dates=Array.from({length:count},(_,i)=>{
-  const date=new Date(Date.UTC(year,month-1,i-offset+1)).toISOString().slice(0,10);
-  const items=events.filter(x=>x.e.date===date);
-  return '<div class="intel-cal-day '+(date.slice(0,7)!==state.bookingMonth?'outside ':'')+(date===today?'today':'')+'"><div class="intel-cal-date">'+(date.slice(-2)==='01'?Number(date.slice(5,7))+'/':'')+Number(date.slice(-2))+'</div><div class="intel-cal-events">'+items.map(({g,i,e})=>'<button type="button" class="intel-cal-event '+e.type+'" data-booking-index="'+i+'" title="'+escapeHtml(g.game+' · '+e.label)+'">'+(g.icon?'<img src="'+url(g.icon)+'" alt="">':'<span class="intel-cal-icon">▣</span>')+'<span class="intel-cal-event-name">'+(g.focus?'★ ':'')+escapeHtml(g.game)+'</span><span class="intel-cal-event-tag">'+e.label+'</span></button>').join('')+'</div></div>';
- }).join('');
- const undated=games.map((g,i)=>({g,i})).filter(x=>!bookingEvents(x.g).length||x.g.expected_year&&!x.g.launch_date&&!x.g.expected_date);
- return '<div class="intel-calendar"><div class="intel-calendar-top"><div><h2>'+year+' 年 '+month+' 月</h2><p>點選遊戲 Icon 或名稱，查看完整預訂情報</p></div><div class="intel-cal-actions"><button type="button" data-booking-month="'+prev+'" aria-label="上個月">‹</button><button type="button" id="intelBookingToday">本月</button><button type="button" data-booking-month="'+next+'" aria-label="下個月">›</button></div></div><div class="intel-cal-legend"><span><i class="preorder"></i>開放預約</span><span><i class="expected"></i>預計上線</span><span><i class="launch"></i>已上線</span></div><div class="intel-cal-grid"><div class="intel-cal-weekdays">'+['一 MON','二 TUE','三 WED','四 THU','五 FRI','六 SAT','日 SUN'].map(d=>'<span>'+d+'</span>').join('')+'</div><div class="intel-cal-days">'+dates+'</div></div></div>'
- +(undated.length?'<div class="intel-cal-undated"><strong>尚無確切上市日期</strong><div>'+undated.map(({g,i})=>'<button type="button" data-booking-index="'+i+'">'+(g.icon?'<img src="'+url(g.icon)+'" alt="">':'')+escapeHtml(g.game)+'</button>').join('')+'</div></div>':'');
-}
-function bookingFiltered(){
- return (state.intel?.preorders||[]).filter(g=>{
-  const region=(g.regions||[]).some(r=>['tw','hk','mo'].includes(r))&&(state.bookingRegion==='all'||(g.regions||[]).includes(state.bookingRegion));
-  const type=state.bookingType==='all'||(g.genre||'').toLowerCase().includes(state.bookingType.toLowerCase());
-  const stage=state.bookingStatus==='focus'?g.focus:state.bookingStatus==='all'||bookingStage(g)===state.bookingStatus;
-  const term=state.bookingSearch.toLowerCase().trim();
-  return region&&type&&stage&&(!term||(g.game+' '+g.publisher+' '+g.genre+' '+(g.signals||[]).join(' ')).toLowerCase().includes(term));
- }).sort((a,b)=>String(bookingEvents(a)[0]?.date||'9999').localeCompare(String(bookingEvents(b)[0]?.date||'9999')));
-}
 function publisherWatch(){const list=state.intel?.publisher_watch||[];return '<section class="intel-publisher-watch"><div class="intel-publisher-head"><div><h2>重點發行商 · 跨主體追蹤</h2><p>比對既有產品、iOS / Google Play 發行帳號，追查新主體的新遊戲</p></div><span>'+list.length+' 家觀察廠商</span></div><div class="intel-publisher-grid">'+list.map(p=>'<div class="intel-publisher-card"><div class="intel-publisher-title"><strong>'+escapeHtml(p.brand)+'</strong><small>'+escapeHtml(p.status)+'</small></div><div class="intel-publisher-entities">'+(p.entities||[]).map(e=>'<a href="'+url(e.url)+'" target="_blank" rel="noopener noreferrer"><span>'+escapeHtml(e.platform)+'</span>'+escapeHtml(e.name)+' ↗</a>').join('')+'</div>'+(p.products?.length?'<p>歷史產品：'+escapeHtml(p.products.join('、'))+'</p>':'<p>商店主體待查證</p>')+(p.notes?'<p class="intel-publisher-note">'+escapeHtml(p.notes)+'</p>':'')+'</div>').join('')+'</div></section>'}
-function bookings(){
- const allGames=state.intel?.preorders||[],games=bookingFiltered();
- const regionNames={all:'全部地區',tw:'台灣',hk:'香港',mo:'澳門'};
- if(state.bookingSelected!==null){
-  const g=allGames.find(x=>x.game===state.bookingSelected);
-  if(g)return header('預訂遊戲 / 產品情報','商店視覺、發行資訊與官方社群連結')
-   +'<div class="intel-detail-nav"><button type="button" id="intelBookingBack">‹ 返回發行月曆</button><span>'+escapeHtml(g.game)+'</span></div>'+bookingCard(g);
- }
- return header('遊戲發行行事曆','台港澳遊戲事前預約、預計上市與正式上線時間軸')
- +'<div class="intel-summary"><div><strong>'+allGames.length+'</strong><span>追蹤產品</span></div><div><strong>'+allGames.filter(g=>bookingEvents(g).some(e=>e.type==='preorder')).length+'</strong><span>已記錄預約</span></div><div><strong>'+allGames.filter(g=>bookingEvents(g).some(e=>e.type!=='preorder')).length+'</strong><span>上線 / 預計上線</span></div></div>'
- +'<div class="intel-toolbar"><input id="intelBookingSearch" placeholder="搜尋遊戲、發行商、關鍵字" value="'+escapeHtml(state.bookingSearch)+'"><select id="intelBookingRegion">'+Object.entries(regionNames).map(([x,n])=>'<option value="'+x+'" '+(state.bookingRegion===x?'selected':'')+'>'+n+'</option>').join('')+'</select><select id="intelBookingType">'+[['all','全部類型'],['MMO','MMO'],['RPG','RPG'],['SLG','SLG / 策略'],['休閒','休閒']].map(([x,n])=>'<option value="'+x+'" '+(state.bookingType===x?'selected':'')+'>'+n+'</option>').join('')+'</select><select id="intelBookingStatus">'+[['all','全部狀態'],['focus','★ 重點廠商'],['booking','預約情報'],['lead','媒體線索'],['pending','其他待上架']].map(([x,n])=>'<option value="'+x+'" '+(state.bookingStatus===x?'selected':'')+'>'+n+'</option>').join('')+'</select></div>'
- +bookingCalendar(games)+publisherWatch()+'<p class="intel-section-note">僅顯示有來源的確切日期。預約與上線會分別標註；僅公布年份的產品不會隨意安排到某一天。</p>';
-}
+const releaseCalendar=createReleaseCalendar({state,view,render,header,escapeHtml,url,publisherWatch});
+function bookings(){return releaseCalendar.page()}
 function news(){
  const intel=state.intel?.news||[],old=state.data?.news||[],editorial=state.intel?.editorial_news||[];
  const topical=state.intel?.topical_news||[],memes=state.intel?.meme_trends||[];
@@ -899,19 +889,59 @@ function news(){
 }
 
 function details(id){const x=all().find(y=>y.id===id);if(!x)return;const modal=document.createElement('div');modal.className='live-modal';modal.innerHTML='<div class="live-modal-inner"><button class="btn live-modal-close">關閉 ✕</button><h2>'+escapeHtml(x.title)+'</h2><p class="live-muted">'+escapeHtml(x.publisher)+' · '+escapeHtml(x.genre||'')+' · '+escapeHtml(x.release_date||'')+'</p><div class="live-shots">'+(x.screenshots?.length?x.screenshots.map(u=>'<img loading="lazy" src="'+url(u)+'" alt="App Store 官方截圖">').join(''):'<p class="live-muted">Apple 暫未提供此地區截圖</p>')+'</div><p style="white-space:pre-wrap;line-height:1.7">'+escapeHtml((x.description||'').slice(0,3000))+'</p><a href="'+url(x.url)+'" target="_blank" rel="noopener noreferrer">前往官方 App Store ↗</a></div>';document.body.appendChild(modal);modal.querySelector('button').onclick=()=>modal.remove();modal.onclick=e=>{if(e.target===modal)modal.remove()}}
-function render(){document.querySelectorAll('.nav-item[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===state.page));document.getElementById('breadcrumbCurrent').textContent=labels[state.page];if(state.loading){view.innerHTML='<div class="live-wrap">正在載入官方資料…</div>';return}if(!state.data){view.innerHTML='<div class="live-wrap">'+header('資料載入失敗',escapeHtml(state.error))+'</div>';return}view.innerHTML='<div class="live-wrap">'+({overview,marketing,bookings,news}[state.page])()+'</div>';view.querySelectorAll('[data-detail]').forEach(b=>b.onclick=()=>details(b.dataset.detail));view.querySelectorAll('[data-news-stat]').forEach(b=>b.onclick=()=>{const mode=b.dataset.newsStat;if(mode==='weeks'){const target=view.querySelector('#intelNewsFilters');if(target){target.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});view.querySelector('#intelNewsWeek')?.focus({preventScroll:true})}return;}state.newsStatFocus=mode==='important'?'important':'all';state.newsCategory='all';state.newsWeek='all';state.newsSource='all';state.newsSearch='';state.newsLimit=24;render();view.querySelector('#intelNewsResults')?.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});});view.querySelectorAll('[data-marketing-jump]').forEach(b=>b.onclick=()=>{const target=view.querySelector('#'+b.dataset.marketingJump);if(target)target.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});});view.querySelectorAll('[data-overview-focus]').forEach(b=>b.onclick=()=>{state.overviewFocus=b.dataset.overviewFocus;render();const target=view.querySelector('#radarProductResults');if(target){target.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});}});const alertOnly=view.querySelector('#alertOnly');if(alertOnly)alertOnly.onchange=e=>{state.onlyAlerts=e.target.checked;render()};const reg=view.querySelector('#liveRegion'),kind=view.querySelector('#liveKind'),search=view.querySelector('#liveSearch'),platform=view.querySelector('#livePlatform'),cat=view.querySelector('#liveCategory');if(platform)platform.onchange=e=>{state.platform=e.target.value;render()};if(cat)cat.onchange=e=>{state.category=e.target.value;render()};if(reg)reg.onchange=e=>{state.region=e.target.value;state.category='all';render()};if(kind)kind.onchange=e=>{state.kind=e.target.value;state.category='all';render()};if(search)search.onchange=e=>{state.search=e.target.value;render()};const bs=view.querySelector('#intelBookingSearch'),br=view.querySelector('#intelBookingRegion'),bt=view.querySelector('#intelBookingType'),bst=view.querySelector('#intelBookingStatus');if(bs)bs.onchange=e=>{state.bookingSearch=e.target.value;render()};if(br)br.onchange=e=>{state.bookingRegion=e.target.value;render()};if(bt)bt.onchange=e=>{state.bookingType=e.target.value;render()};if(bst)bst.onchange=e=>{state.bookingStatus=e.target.value;render()};view.querySelectorAll('[data-shot]').forEach(b=>b.onclick=()=>{const img=b.dataset.shot;if(!/^https:\/\//.test(img))return;const overlay=document.createElement('div');overlay.className='intel-lightbox';overlay.innerHTML='<button type="button" class="intel-lightbox-close" aria-label="關閉大圖">✕</button><img src="'+url(img)+'" alt="商店五圖大圖">';document.body.appendChild(overlay);overlay.onclick=()=>overlay.remove();overlay.querySelector('img').onclick=e=>e.stopPropagation()});view.querySelectorAll('[data-news-tab]').forEach(b=>b.onclick=()=>{state.newsCategory=b.dataset.newsTab;state.newsWeek=state.newsCategory==='all'?'all':'all';state.newsSource='all';state.newsSearch='';state.newsLimit=24;render()});const ns=view.querySelector('#intelNewsSearch'),nsource=view.querySelector('#intelNewsSource'),nweek=view.querySelector('#intelNewsWeek'),more=view.querySelector('#intelNewsMore');if(ns)ns.onchange=e=>{state.newsSearch=e.target.value;state.newsLimit=24;render()};if(nsource)nsource.onchange=e=>{state.newsSource=e.target.value;state.newsLimit=24;render()};if(nweek)nweek.onchange=e=>{state.newsWeek=e.target.value;state.newsLimit=24;render()};if(more)more.onclick=()=>{state.newsLimit+=24;render()};view.querySelectorAll('[data-booking-month]').forEach(b=>b.onclick=()=>{state.bookingMonth=b.dataset.bookingMonth;render()});const bm=view.querySelector('#intelBookingToday');if(bm)bm.onclick=()=>{state.bookingMonth=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Taipei'}).slice(0,7);render()};view.querySelectorAll('[data-booking-index]').forEach(b=>b.onclick=()=>{state.bookingSelected=bookingFiltered()[Number(b.dataset.bookingIndex)]?.game||null;render()});const back=view.querySelector('#intelBookingBack');if(back)back.onclick=()=>{state.bookingSelected=null;render()}}
-document.querySelectorAll('.nav-item[data-page]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();e.stopImmediatePropagation();state.page=b.dataset.page;state.search='';render()},true));
-const searchBox=document.querySelector('.global-search input');if(searchBox)searchBox.addEventListener('keydown',e=>{if(e.key==='Enter'){state.search=e.target.value;state.page='overview';render()}},true);
-const refreshButton=document.getElementById('refreshData');
-let noticeTimer;
+function render(){
+ globalMarket.hidden=!['overview','bookings'].includes(state.page);
+ globalMarket.value=countries[state.page==='bookings'?releaseCalendar.market():state.region]||'all';
+ document.querySelectorAll('.nav-item[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===state.page));document.getElementById('breadcrumbCurrent').textContent=labels[state.page];if(state.loading){view.innerHTML='<div class="live-wrap">'+header(labels[state.page],'正在載入官方資料…')+'</div>';return}if(!state.data){view.innerHTML='<div class="live-wrap">'+header('資料載入失敗',escapeHtml(state.error))+'</div>';return}view.innerHTML='<div class="live-wrap">'+({overview,marketing,bookings,news}[state.page])()+'</div>';view.querySelectorAll('[data-detail]').forEach(b=>b.onclick=()=>details(b.dataset.detail));view.querySelectorAll('[data-news-stat]').forEach(b=>b.onclick=()=>{const mode=b.dataset.newsStat;if(mode==='weeks'){const target=view.querySelector('#intelNewsFilters');if(target){target.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});view.querySelector('#intelNewsWeek')?.focus({preventScroll:true})}return;}state.newsStatFocus=mode==='important'?'important':'all';state.newsCategory='all';state.newsWeek='all';state.newsSource='all';state.newsSearch='';state.newsLimit=24;render();view.querySelector('#intelNewsResults')?.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});});view.querySelectorAll('[data-marketing-jump]').forEach(b=>b.onclick=()=>{const target=view.querySelector('#'+b.dataset.marketingJump);if(target)target.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});});view.querySelectorAll('[data-overview-focus]').forEach(b=>b.onclick=()=>{state.overviewFocus=b.dataset.overviewFocus;render();const target=view.querySelector('#radarProductResults');if(target){target.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});}});const alertOnly=view.querySelector('#alertOnly');if(alertOnly)alertOnly.onchange=e=>{state.onlyAlerts=e.target.checked;render()};const reg=view.querySelector('#liveRegion'),kind=view.querySelector('#liveKind'),search=view.querySelector('#liveSearch'),platform=view.querySelector('#livePlatform'),cat=view.querySelector('#liveCategory');if(platform)platform.onchange=e=>{state.platform=e.target.value;render()};if(cat)cat.onchange=e=>{state.category=e.target.value;render()};if(reg)reg.onchange=e=>{state.region=e.target.value;state.category='all';render()};if(kind)kind.onchange=e=>{state.kind=e.target.value;state.category='all';render()};if(search)search.onchange=e=>{state.search=e.target.value;render()};view.querySelectorAll('[data-news-tab]').forEach(b=>b.onclick=()=>{state.newsCategory=b.dataset.newsTab;state.newsWeek=state.newsCategory==='all'?'all':'all';state.newsSource='all';state.newsSearch='';state.newsLimit=24;render()});const ns=view.querySelector('#intelNewsSearch'),nsource=view.querySelector('#intelNewsSource'),nweek=view.querySelector('#intelNewsWeek'),more=view.querySelector('#intelNewsMore');if(ns)ns.onchange=e=>{state.newsSearch=e.target.value;state.newsLimit=24;render()};if(nsource)nsource.onchange=e=>{state.newsSource=e.target.value;state.newsLimit=24;render()};if(nweek)nweek.onchange=e=>{state.newsWeek=e.target.value;state.newsLimit=24;render()};if(more)more.onclick=()=>{state.newsLimit+=24;render()};}
+
+const initialPage=()=>Object.hasOwn(labels,location.hash.slice(1).split('/')[0])?location.hash.slice(1).split('/')[0]:'overview';
+state.page=initialPage();
+function navigate(){
+ state.page=initialPage();
+ state.search='';
+ if(state.page==='bookings')releaseCalendar.route();
+ document.getElementById('sidebar').classList.remove('open');
+ render();
+ window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',navigate);
+document.querySelectorAll('.nav-item[data-page]').forEach(b=>b.addEventListener('click',e=>{
+ e.preventDefault();e.stopImmediatePropagation();
+ if(location.hash==='#'+b.dataset.page)navigate();
+ else location.hash=b.dataset.page;
+},true));
+const searchBox=document.querySelector('.global-search input');
+searchBox.addEventListener('keydown',e=>{
+ if(e.key!=='Enter'||e.isComposing)return;
+ e.stopImmediatePropagation();
+ if(state.page==='bookings'){releaseCalendar.search(e.target.value);return}
+ history.pushState(null,'','#overview');
+ state.search=e.target.value;state.page='overview';render();
+},true);
+const globalMarket=document.getElementById('globalRegion');
+globalMarket.addEventListener('change',e=>{
+ e.stopImmediatePropagation();
+ const code=Object.keys(countries).find(k=>countries[k]===e.target.value);
+ if(state.page==='bookings')releaseCalendar.setMarket(code||'all');
+ else if(state.page==='overview'){state.region=code||'tw';state.category='all';render()}
+},true);
+let noticeTimer, refreshing=false;
+function setRefreshBusy(busy){
+ refreshing=busy;
+ const button=view.querySelector('#refreshData');
+ if(!button)return;
+ button.disabled=busy;
+ button.setAttribute('aria-busy',String(busy));
+ button.querySelector('span').textContent=busy?'刷新中…':'自動刷新';
+}
 async function refreshData(manual=false){
- if(refreshButton.disabled)return;
- refreshButton.disabled=true;
- refreshButton.querySelector('span').textContent='刷新中…';
+ if(refreshing)return;
+ setRefreshBusy(true);
  const stamp=Date.now();
  const sources=[
   ['appstore','data',d=>Array.isArray(d.countries?.tw?.free)],
   ['intelligence','intel',d=>Array.isArray(d.preorders)&&Array.isArray(d.news)],
+  ['calendar','calendar',d=>Array.isArray(d.games)&&d.games.length>0],
   ['alerts','alertsData',d=>Array.isArray(d.alerts)],
   ['googleplay','gpData',d=>!!d.countries?.tw]
  ];
@@ -929,11 +959,13 @@ async function refreshData(manual=false){
   state.loading=false;
   state.error='無法讀取資料，請點右上角刷新重試';
   const counts={navLiveCount:state.data?.countries.tw.free.length,navNewsCount:state.intel?.news.length,
-   navBookingCount:state.intel?.preorders.length,radarAlertCount:state.alertsData?.alerts.filter(a=>a.level==='high').length};
+   navBookingCount:releaseCalendar.count(),radarAlertCount:state.alertsData?.alerts.filter(a=>a.level==='high').length};
   for(const [id,n] of Object.entries(counts)){
    const el=document.getElementById(id);
    if(el)el.textContent=n??'—';
   }
+  document.getElementById('snapshotNote').textContent=state.calendar?
+   '發行行事曆 '+state.calendar.sync_date+' · 七麥預訂 '+state.calendar.qimai_observed:'部分資料尚未同步';
   if(!keep)render();
   if(manual||failed){
    const toast=document.getElementById('toast');
@@ -943,11 +975,13 @@ async function refreshData(manual=false){
    noticeTimer=setTimeout(()=>toast.classList.remove('show'),3200);
   }
  }finally{
-  refreshButton.disabled=false;
-  refreshButton.querySelector('span').textContent='自動刷新';
+  setRefreshBusy(false);
  }
 }
-refreshButton.onclick=()=>refreshData(true);
+// The heading is replaced on every page and filter change.
+view.addEventListener('click',event=>{
+ if(event.target.closest('#refreshData'))refreshData(true);
+});
 refreshData();
 render();
 })();

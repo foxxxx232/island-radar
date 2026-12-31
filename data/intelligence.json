@@ -65,11 +65,8 @@
     {
       "game": "噠噠戰機",
       "publisher": "GORILLA ENTERTAINMENT PTE. LTD.",
-      "status": "App Store 預計上架，實際上線待確認",
+      "status": "iOS 已上架",
       "registration_date": "2026-10-20",
-      "expected_date": "2026-10-23",
-      "expected_precision": "day",
-      "expected_date_source": "App Store 預計日期",
       "genre": "Roguelike 射擊",
       "regions": [
         "tw",
@@ -83,7 +80,6 @@
       "source": "App Store",
       "ios_url": "https://apps.apple.com/tw/app/%E5%99%A0%E5%99%A0%E6%88%B0%E6%A9%9F/id6789467258?uo=4",
       "url": "https://apps.apple.com/tw/app/id6789467258",
-      "expected_note": "商店預計日期，非官方確定上市日",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/e7/52/4ce75255-7f22-b360-77d6-f602880eebcd/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/59/e2/3659e29f-a6db-3168-5cd8-5f474a530a81/1206x2622_U5546_U5e97_U56fe1_U7e41_U4f53.png/320x480bb.jpg",
@@ -93,18 +89,18 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/de/3c/9fde3c39-f91f-3fd2-c098-fc4abd7daf53/1206x2622_U5546_U5e97_U56fe5_U7e41_U4f53.png/320x480bb.jpg"
       ],
       "store_visual_source": "Apple iTunes Search, exact-title verified",
-      "focus": true
+      "focus": true,
+      "ios_release_date": "2026-10-23",
+      "ios_release_date_source": "https://apps.apple.com/tw/app/%E5%99%A0%E5%99%A0%E6%88%B0%E6%A9%9F/id6789467258?uo=4",
+      "evidence": "台灣 App Store 已上架，尚無獨立開服日期。"
     },
     {
       "game": "裝備仔：OVERGEARED",
       "publisher": "NEXON",
-      "status": "iOS／GP 雙平台預約中",
+      "status": "已正式上線",
       "registration_date": "2026-10-01",
-      "expected_date": "2026-12-31",
-      "expected_precision": "day",
-      "estimate": "尚未公布上市日期",
-      "evidence": "官方宣布 10/1 開放預約，尚未公布上市日",
-      "source": "遊戲基地",
+      "evidence": "10 月 1 日開放預約，11 月 20 日 iOS 上架，11 月 26 日正式上市。",
+      "source": "巴哈姆特 GNN／遊戲基地／App Store",
       "url": "https://news.gamebase.com.tw/news/detail/99441603",
       "genre": "MMORPG",
       "signals": [
@@ -135,26 +131,21 @@
       "preorder_url": "https://tw.nexon.com/overgeared/zh/pre-register",
       "teaser_url": "https://tw.nexon.com/overgeared/zh/teaser",
       "slogan_source": "https://tw.nexon.com/overgeared/zh/pre-register",
-      "expected_year": "2026",
-      "expected_note": "正式上市日未公布；iOS 商店暫列 2026-12-31",
       "ios_preorder_date": "2026-10-06",
       "gp_preorder_date": "2026-10-06",
-      "ios_preorder_status": "開放預訂",
-      "gp_preorder_status": "開放預先註冊（官方公告）",
-      "ios_expected_date": "2026-12-31",
-      "ios_expected_note": "App Store 顯示預計日期，非官方確定上市日",
       "store_preorder_source": "https://tw.nexon.com/overgeared/zh/news/notice/3555495",
-      "expected_date_source": "App Store 商店預計上架日期",
-      "expected_date_url": "https://apps.apple.com/tw/app/id6673894896"
+      "ios_release_date": "2026-11-20",
+      "ios_release_date_source": "https://apps.apple.com/tw/app/id6673894896",
+      "registration_date_source": "https://news.gamebase.com.tw/news/detail/99441603",
+      "launch_date": "2026-11-26",
+      "launch_date_source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MQnlLLTFlRU9LdWFZajZVTGpwTmdURXNXX3dMcFQ5dkwwQVhXQVN1bTFwczkyN3I2cFNxQ2JiQ3F2dHhhTE1aZllNRVNmYUdVM0NwYlhFUTQ?oc=5"
     },
     {
       "game": "締造者：放逐之境",
       "publisher": "DRIMAGE",
       "status": "已正式上線",
       "registration_date": "2026-08-19",
-      "expected_date": null,
-      "estimate": "未查到官方確定上市日",
-      "evidence": "港台及亞洲八地預約公告；狀態需持續複核",
+      "evidence": "港台及亞洲八地預約公告，9 月 16 日正式上線。",
       "source": "4Gamers",
       "url": "https://www.4gamers.com.tw/news/detail/81476/architect-land-of-exiles-global--reserve",
       "genre": "MMORPG",
@@ -184,25 +175,23 @@
       "launch_date": "2026-09-16",
       "launch_date_source": "https://architectgb.drimage.com/zh-tw/news/notice/6294",
       "fb_url": "https://www.facebook.com/ARCHITECT.TAIWAN/",
-      "official_url": "https://architectgb.drimage.com/zh-tw"
+      "official_url": "https://architectgb.drimage.com/zh-tw",
+      "ios_release_date": "2026-09-13",
+      "ios_release_date_source": "https://apps.apple.com/tw/app/%E7%B7%A0%E9%80%A0%E8%80%85-%E6%94%BE%E9%80%90%E4%B9%8B%E5%A2%83/id6698862298?uo=4"
     },
     {
       "game": "RO仙境傳說：口袋戰記",
       "publisher": "Nuverse Games",
-      "status": "即將正式上線",
+      "status": "已正式上線",
       "registration_date": "2026-09-02",
-      "expected_date": null,
-      "estimate": "未查到官方確定上市日",
-      "evidence": "第三方媒體預約報導，尚未確認雙平台狀態",
-      "source": "GameApps.hk",
+      "evidence": "10 月 22 日開放預下載，10 月 23 日正式上市。",
+      "source": "巴哈姆特 GNN／App Store",
       "url": "https://gnn.gamer.com.tw/detail.php?sn=310886",
       "genre": "RPG",
       "signals": [
         "RO IP",
         "城市獵人IP聯動"
       ],
-      "estimated_window": "2026-10-16 ～ 2026-12-15",
-      "estimated_method": "僅依預約開啟日推算 30–90 天觀察窗，低信心、非官方預測",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/ac/8d/b5ac8d9d-7495-c272-98c8-b0190808e76f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/c6/cd/16c6cd30-1205-9d6c-abf0-ea9e4a66d3e9/_U9884_U7ea6_U5546_U5e97_U9996_U56fekv-_U7e41_U4e2d-2778X1284.jpg/320x480bb.jpg",
@@ -217,9 +206,6 @@
       "preorder_url": "https://rosenki.gnjoy.com.tw/reservation",
       "official_url": "https://rosenki.gnjoy.com.tw",
       "gp_url": "https://play.google.com/store/apps/details?id=com.rojourney.and",
-      "expected_precision": null,
-      "expected_source": "https://apps.apple.com/tw/app/id6762712984",
-      "expected_note": "App Store 顯示的預計推出日期，可能變動",
       "positioning": "Q萌手繪拼貼風無負擔多元策略RO MMORPG",
       "slogan": "把RO裝進口袋！",
       "slogan_source": "https://apps.apple.com/tw/app/id6762712984",
@@ -232,7 +218,9 @@
         "hk",
         "mo"
       ],
-      "focus": true
+      "focus": true,
+      "ios_release_date": "2026-10-22",
+      "ios_release_date_source": "https://apps.apple.com/tw/app/id6762712984"
     },
     {
       "game": "天上碑 K",
@@ -359,17 +347,15 @@
     {
       "game": "無職轉生 ～到了異世界就拿出真本事～ 迴響編年史",
       "publisher": "紅心辣椒／Cayenne",
-      "status": "事前預約中",
+      "status": "已正式上線",
       "registration_date": "2026-10-14",
       "detected_at": "2026-10-15",
-      "expected_date": "2026-12-08",
-      "estimate": "上市時間未公布",
-      "evidence": "新聞標題提及預約，未確認官方預約頁或上市日期",
-      "source": "遊戲基地／App Store",
+      "evidence": "11 月 23 日 iOS 上架，11 月 24 日正式上市。",
+      "source": "巴哈姆特 GNN／遊戲基地／App Store",
       "url": "https://news.gamebase.com.tw/news/detail/99441696",
       "genre": "3D 戰鬥 RPG",
       "signals": [
-        "媒體預約線索"
+        "上市報導"
       ],
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2d/49/cc/2d49cc1a-90b6-c485-ccb3-020d843b38f3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "screenshots": [
@@ -382,9 +368,6 @@
       "ios_url": "https://apps.apple.com/hk/app/id6791902676",
       "store_visual_source": "Apple iTunes Search, exact-title verified",
       "registration_date_source": "https://news.gamebase.com.tw/news/detail/99441696",
-      "expected_precision": "day",
-      "expected_source": "https://apps.apple.com/hk/app/id6791902676",
-      "expected_note": "官方僅公布 2026 年內，12/08 為 iOS 商店預計日期",
       "regions": [
         "tw",
         "hk",
@@ -394,20 +377,19 @@
       "official_url": "https://mtr.wasabii.com.tw/",
       "slogan": "在這個世界，再次拿出真本事（App Store 文案）",
       "slogan_source": "https://apps.apple.com/hk/app/id6791902676",
-      "expected_date_source": "App Store 商店預計上架日期",
-      "expected_date_url": "https://apps.apple.com/hk/app/id6791902676"
+      "ios_release_date": "2026-11-23",
+      "ios_release_date_source": "https://apps.apple.com/hk/app/id6791902676",
+      "launch_date": "2026-11-24",
+      "launch_date_source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RekF3aEl6TjZFdkxBYkQ4Vl95ZXhtbFp3Ym94RVM1N3hoc1lqN2t2OHIzdHhNeEt2aE5aS2RJbS0zYlktWl9BYk1FVDljNFU3UnNlSGZGM2Y?oc=5"
     },
     {
       "game": "SSS冒險家",
       "publisher": "露珠 SPGame（iOS 供應商 SPGame Co., Limited）",
       "genre": "日系奇幻放置冒險 RPG",
-      "status": "已正式上線",
+      "status": "iOS 已上架",
       "regions": [
         "tw"
       ],
-      "expected_date": null,
-      "expected_precision": null,
-      "expected_note": "App Store 曾標示預計推出日；非已上線證明",
       "ios_url": "https://apps.apple.com/tw/app/sss%E5%86%92%E9%9A%AA%E5%AE%B6/id6810494758?uo=4",
       "gp_url": "https://play.google.com/store/apps/details?id=com.lmyx.gptw",
       "fb_url": "https://www.facebook.com/profile.php?id=61591529416403",
@@ -429,10 +411,10 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/ee/03/deee0354-ec55-b08e-9d86-e11726ae9ce5/_U526f_U56fe4.jpg/320x480bb.jpg"
       ],
       "store_visual_source": "Apple iTunes Search, exact-title verified",
-      "launch_date": "2026-10-09",
-      "launch_date_source": "https://apps.apple.com/tw/app/sss%E5%86%92%E9%9A%AA%E5%AE%B6/id6810494758",
-      "launch_date_note": "依 App Store 原定日期記錄；目前商店已可下載，實際首發日待複核",
-      "focus": true
+      "focus": true,
+      "ios_release_date": "2026-10-08",
+      "ios_release_date_source": "https://apps.apple.com/tw/app/sss%E5%86%92%E9%9A%AA%E5%AE%B6/id6810494758?uo=4",
+      "evidence": "台灣 App Store 於 10 月 8 日上架，實際開服日期待確認。"
     },
     {
       "game": "BanG Dream! 交織的樂章",
@@ -465,7 +447,9 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/8b/85/b08b8535-4648-5a43-0b85-7e4bc9e31b38/_U56fe4-_U7e41.jpg/320x480bb.jpg"
       ],
       "store_visual_source": "Apple iTunes Search, exact-title verified",
-      "focus": true
+      "focus": true,
+      "ios_release_date": "2026-09-21",
+      "ios_release_date_source": "https://apps.apple.com/tw/app/bang-dream-%E4%BA%A4%E7%B9%94%E7%9A%84%E6%A8%82%E7%AB%A0/id6757695187?uo=4"
     },
     {
       "game": "三國群英傳：策定九州",
@@ -498,7 +482,9 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/4d/a3/774da3e5-43da-d24a-a0a0-520967702877/01_2796x1290.jpg/320x480bb.jpg"
       ],
       "store_visual_source": "Apple iTunes Search, exact-title verified",
-      "focus": true
+      "focus": true,
+      "ios_release_date": "2026-08-12",
+      "ios_release_date_source": "https://apps.apple.com/tw/app/%E4%B8%89%E5%9C%8B%E7%BE%A4%E8%8B%B1%E5%82%B3-%E7%AD%96%E5%AE%9A%E4%B9%9D%E5%B7%9E/id6742777315?uo=4"
     },
     {
       "game": "RO仙境傳說：曙光",
@@ -531,9 +517,6 @@
       "launch_date": "2025-07-03",
       "launch_date_source": "https://www.nasdaq.com/press-release/ragnarok-twilight-official-launching-taiwan-hong-kong-and-macau-july-3-2025-2025-07",
       "official_url": "https://rotwilight.gnjoy.hk/",
-      "expected_date": null,
-      "expected_precision": null,
-      "estimate": null,
       "focus": true
     },
     {
@@ -570,23 +553,32 @@
       "launch_date_source": "https://gnn.gamer.com.tw/detail.php?sn=310840",
       "fb_url": "https://www.facebook.com/wildwaterworldTW/",
       "official_url": "https://flotshelter.eworldgame.com/",
-      "focus": true
+      "focus": true,
+      "ios_release_date": "2026-09-01",
+      "ios_release_date_source": "https://apps.apple.com/tw/app/%E7%98%8B%E7%8B%82%E6%B0%B4%E4%B8%96%E7%95%8C/id6780387121?uo=4"
     },
     {
-      "game": "天城降神",
-      "publisher": "待核實",
-      "status": "媒體預約線索（待複核）",
+      "game": "天城降神：放置養成RPG",
+      "publisher": "Startrail Games Limited",
+      "status": "台灣 iOS 預訂",
       "registration_date": null,
       "detected_at": "2026-12-29",
       "expected_date": null,
       "estimate": "上市時間未公布",
-      "evidence": "新聞標題提及預約，未確認官方預約頁或上市日期",
+      "evidence": "巴哈姆特 12 月 29 日報導已啟動事前預約。商店顯示的預計日期可能調整。",
       "source": "GNN 新聞網",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4za1JBZ1U5Ung0YU1RdlBKUXpUeURCYWVLNkMtWmNyQjEyTV9idFBFWEVRbHFQOUVSaWJEeUZZblFzOWlYeHE1LWpnV3RBcElHRlp5cTI5VHc?oc=5",
-      "genre": "待確認",
+      "genre": "放置 RPG",
       "signals": [
-        "媒體預約線索"
-      ]
+        "iOS 預訂"
+      ],
+      "aliases": [
+        "天城降神"
+      ],
+      "regions": [
+        "tw"
+      ],
+      "ios_url": "https://apps.apple.com/tw/app/id6841493968"
     },
     {
       "game": "百鬼夜：天師出山",
@@ -607,17 +599,16 @@
     {
       "game": "RO 仙境傳說：放置冒險記",
       "publisher": "Gravity Game Vision Limited",
-      "status": "媒體預約線索（待複核）",
+      "status": "台港澳事前預約",
       "registration_date": null,
-      "detected_at": "2026-12-25",
-      "expected_date": null,
-      "estimate": "上市時間未公布",
-      "evidence": "新聞標題提及預約，未確認官方預約頁或上市日期",
-      "source": "Ludens Media",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8ycUR6cTkwXzUzZmFJZDZGMlN6OGtDWER4VF9Ba1p2TkwtVlktZGJVUURCQURKdVR1NnpuMHhwdncwRDBTbjg3Z0s4d1NLUUhBTmNBZmxwcnJvUEVaRmRTelRSUWlsMURqcWo0Sw?oc=5",
-      "genre": "Games",
+      "detected_at": "2026-12-24",
+      "evidence": "巴哈姆特 12 月 24 日報導台港澳已開放事前預約，預定 2027 年 1 月上線，確切日期待公布。",
+      "source": "巴哈姆特 GNN／App Store",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5nbTE1UXRNRnVLZXcxLW5tVS1MMG1oWHlRRWhBMEZpaU82NHIyN0Znd0hzaE9NRG9Xbk9DZmVfU09YSVdHZkVxVTVnN1FFU2J4NEV4U2V5Vk0?oc=5",
+      "genre": "放置 RPG",
       "signals": [
-        "媒體預約線索"
+        "RO IP",
+        "台港澳預約"
       ],
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/de/aa/afdeaa9e-ef91-3e98-30e5-b18c4b918d24/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "screenshots": [
@@ -629,6 +620,209 @@
       ],
       "ios_url": "https://apps.apple.com/tw/app/ro%E4%BB%99%E5%A2%83%E5%82%B3%E8%AA%AA-%E6%94%BE%E7%BD%AE%E5%86%92%E9%9A%AA%E8%A8%98/id6804958931?uo=4",
       "store_visual_source": "Apple iTunes Search, exact-title verified",
+      "focus": true,
+      "regions": [
+        "tw",
+        "hk",
+        "mo"
+      ],
+      "expected_date_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5nbTE1UXRNRnVLZXcxLW5tVS1MMG1oWHlRRWhBMEZpaU82NHIyN0Znd0hzaE9NRG9Xbk9DZmVfU09YSVdHZkVxVTVnN1FFU2J4NEV4U2V5Vk0?oc=5",
+      "expected_month": "2027-01",
+      "expected_precision": "month",
+      "expected_date_source": "巴哈姆特 GNN"
+    },
+    {
+      "game": "奧丁 Q：女武神的呼喚",
+      "publisher": "Kakao Games Corp.",
+      "genre": "MMORPG",
+      "regions": [
+        "tw"
+      ],
+      "status": "台灣搶先預約",
+      "source": "巴哈姆特 GNN／遊戲基地／Ludens Media",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnLXpGM1ZWS3hSaXMwYzY2VEZJWk9EQ2tqV1Zyc05NVlpOU1FHSDJOTC1NQnhzZ1J2cnYzZkMwX2VVLVZBbVBNNlFaa0d0dG0yTk1fM1JVcjQ?oc=5",
+      "registration_date": "2026-12-29",
+      "registration_date_source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvZDBPbXY3OHV6Qk03VHd4WWlrdkNfNXByZHFiTWx4ZWlQbk56U2FQUEtxMjlUdnVuSE5ZOEljM2t5QzJoXzVpZjJlNmNzRzljR3Y2WWp3dWI?oc=5",
+      "expected_date": "2027-01-26",
+      "expected_date_source": "遊戲基地／Ludens Media",
+      "expected_date_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nWTJ4TjNHOG9ZYTM5dWxqWEhGWFctcHJYN2d3VlJ2elhYR291TnBnSGZJdjNnUTB4SHdPTXcwUDIxTXlRQVZ4NmpSYzQ5Q3Q0MXFMeHNzRzBjZnZqS3c?oc=5",
+      "expected_precision": "day",
+      "signals": [
+        "ODIN Q: VALKYRIE’S CALL",
+        "奧丁 IP"
+      ],
+      "evidence": "台灣、韓國與日本同步開放搶先預約。媒體預告三地預計於 2027 年 1 月 26 日上市。",
+      "ios_url": "https://apps.apple.com/tw/app/id6759413398",
+      "aliases": [
+        "奧丁 Q",
+        "ODIN Q: VALKYRIE’S CALL"
+      ]
+    },
+    {
+      "game": "創世紀戰：放置RPG",
+      "publisher": "LINE Games",
+      "status": "iOS 預訂",
+      "registration_date": null,
+      "detected_at": "2026-12-18",
+      "evidence": "巴哈姆特 12 月 18 日報導全球事前預約已開放，預計 2027 年 1 月上市。七麥列出的日期仍可能調整。",
+      "source": "巴哈姆特 GNN／七麥",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HQTJLMXhYNHYxUmxVLTFxakxWb0NzU0hhTlF3SDkxSDhtMUlWdHNFcl8tT29rMkFfUjkxYi1xWGtORkwwM1FEWmZ5QlRmc0hRY0pNM3M2Ym8?oc=5",
+      "genre": "放置 RPG",
+      "signals": [
+        "全球預約",
+        "iOS 預訂"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/d7/8c/1dd78c5e-1e09-cfde-5633-aa10e761f16c/GGAppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/ea/fc/43eafc89-6ca5-a727-e18c-a4ec459f3bb2/2611_gmi_kv_2556x1179.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/80/94/a180943e-712c-7acb-207d-99b67fe1fa2a/gmi_ss_tw_01_2556x1179.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/7d/a2/877da2e0-1ee0-c837-77bc-15a7ce7eb2e3/gmi_ss_tw_02_2556x1179.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/32/9d/d0329d3d-c99c-b91d-0f3f-581aefddf181/gmi_ss_tw_03_2556x1179.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/49/06/2a490679-4d3e-2848-21ef-e192f7015523/gmi_ss_tw_04_2556x1179.png/320x480bb.jpg"
+      ],
+      "ios_url": "https://apps.apple.com/tw/app/%E5%89%B5%E4%B8%96%E7%B4%80%E6%88%B0-%E6%94%BE%E7%BD%AErpg/id6805117419?uo=4",
+      "store_visual_source": "Apple iTunes Search, exact-title verified",
+      "regions": [
+        "tw"
+      ],
+      "expected_date": "2027-01-20",
+      "expected_precision": "day",
+      "expected_date_source": "七麥台灣 iOS 預訂監控",
+      "expected_date_url": "https://www.qimai.cn/rank/preOrder/genre/6014/country/tw/order/1/status/3"
+    },
+    {
+      "game": "魔素英雄：勇者刀刀爆",
+      "publisher": "NEWTON TECHNOLOGY LIMITED",
+      "status": "港台事前預約公告",
+      "registration_date": "2026-12-15",
+      "detected_at": "2026-12-16",
+      "evidence": "港台於 12 月 15 日開放事前預約，尚未確認開服日期。",
+      "source": "巴哈姆特 GNN／LIFE 生活網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13RGY2SThEeXJoM2x5R1RNMFNNa21CbmFKYzhVb2REMC1rV3l6X0hueWhUeU5hVkZxMDdJN3NRa3RYcWEwR2pFb2QzYnBmaVdjVkVEQ1ktcWI?oc=5",
+      "genre": "放置 RPG",
+      "signals": [
+        "Pixel Slayer Saga",
+        "港台預約"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4e/73/79/4e7379ad-9548-cc52-b623-545225aa35f7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/91/35/e5913537-3ee1-a0ec-f0f6-c348443f31c7/1206x2622.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/20/68/ca206834-7431-dbd5-5b06-e03c311b184f/_U6b21_U56fe01.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/2c/2f/af2c2f60-8c2f-8021-8ea6-5d3b05c857ab/_U6b21_U56fe02.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/f5/9a/62f59a78-4669-d893-2009-cf12d15e0342/_U6b21_U56fe03.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/25/4a/2e254a3b-ef9b-9dcf-f293-e5948067aeb5/_U6b21_U56fe04.jpg/320x480bb.jpg"
+      ],
+      "ios_url": "https://apps.apple.com/tw/app/%E9%AD%94%E7%B4%A0%E8%8B%B1%E9%9B%84-%E5%8B%87%E8%80%85%E5%88%80%E5%88%80%E7%88%86/id6820426309?uo=4",
+      "store_visual_source": "Apple iTunes Search, exact-title verified",
+      "regions": [
+        "tw",
+        "hk"
+      ],
+      "registration_date_source": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQbFJTOVB0SjctN1pTSHNodkNiY01KMGtEdjAzN3dPc2hiT3BQNUZKSXVfel81Z29YcHd0Vi1NU2JRV2s4Z1ZBcFlUallZUHE5bnlkUzUyRUVNN0hjWG9xY0FDcC1faUtCRndWM0pORXgwTS0zSlFlOE44SzNVbW9wNGI5VWdmSi1hR01KZWxwbDdZdXgwMVlxUE5IZDVObE9JbVVieEhuUVZId0M1TG1VUF9mcEtpN1VVUjlTb0JwbFNGbE5GUmNyUDJOTTZUNWlEUjIxWWdCOE1VTW4yMW4zWS13V0tNLXU3NnZGeHJqOUR5SVVkeFFnSDN1RnFSaE9hNE1zQUsxakYtTWstSWRaTHJJRDh5N0l0NEhWMkNTS09wX0pvQ2dsSWlIYWhnM3kyX0R5Q3Y0UE5YRUhySlU0YjhxbUpNdFN1aDgxVDdXckNTS2RDNVg0aWpDTWZld19FWG5ibA?oc=5"
+    },
+    {
+      "game": "雷霆戰機：集結",
+      "publisher": "HongKong Dreamgame Limited",
+      "genre": "飛行射擊",
+      "regions": [
+        "tw"
+      ],
+      "status": "已正式上線",
+      "source": "巴哈姆特 GNN／App Store",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PeWM5LUhwZVd4VGRnOGc2NkxtYTR4UFVDb2hrZzBCNTR3clBLc3RQX3IxXzU1bURtOWVBLTdIWDlPYmlZYXZDRVF3d2g5bHlTam5vNUtVbXU?oc=5",
+      "launch_date": "2026-12-28",
+      "launch_date_source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PeWM5LUhwZVd4VGRnOGc2NkxtYTR4UFVDb2hrZzBCNTR3clBLc3RQX3IxXzU1bURtOWVBLTdIWDlPYmlZYXZDRVF3d2g5bHlTam5vNUtVbXU?oc=5",
+      "ios_release_date": "2026-12-27",
+      "ios_release_date_source": "https://apps.apple.com/tw/app/%E9%9B%B7%E9%9C%86%E6%88%B0%E6%A9%9F-%E9%9B%86%E7%B5%90/id6799903239?uo=4",
+      "ios_url": "https://apps.apple.com/tw/app/%E9%9B%B7%E9%9C%86%E6%88%B0%E6%A9%9F-%E9%9B%86%E7%B5%90/id6799903239?uo=4",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/f1/6c/e1f16c14-399c-a836-6764-1a99eec440bb/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/512x512bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/18/05/421805ed-e501-9804-ca6d-e83bd8d509df/_U753b_U677f_0.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8f/3e/7c/8f3e7c2a-a0fb-df7d-3b8b-ddb2ec31418d/_U753b_U677f_6.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/68/ff/1c68ff29-b4ae-6126-c1cb-d7969451120d/_U753b_U677f_7.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/ec/d2/83ecd2fc-96e5-2081-3d5f-2e40f361030d/_U753b_U677f_1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/b7/63/4fb7636c-8e0a-6259-43c4-0308e7e6718f/_U753b_U677f_5.png/320x480bb.jpg"
+      ],
+      "positioning": "經典飛行射擊手遊，12 月 15 日開放預約，12 月 28 日雙平台上線。",
+      "signals": [
+        "飛行射擊"
+      ],
+      "registration_date": "2026-12-15",
+      "registration_date_source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KZGt3blU5MkxuZjBiSFNyc25UWlBzUGlhQzRtU21aSUIwQ0MzVW5Zb2xHVUZPNUN1dnVtaTN2S0xaa01oTFVsaElUNmxxbGpDNTlXcVRHY1A?oc=5"
+    },
+    {
+      "game": "泡泡餐廳營業中",
+      "publisher": "PoseidonGames",
+      "genre": "休閒經營",
+      "regions": [
+        "tw",
+        "hk",
+        "mo"
+      ],
+      "status": "已正式上線",
+      "source": "巴哈姆特 GNN／App Store",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vZ0VKbVl2WE1jRXhFVEJNQVFHMlhOSjZ6TlpDWkYzSmlJTG0zd3pNWjJCa0laNFlMQnd2OEw5NmJYZGh6UjdqbGQ3MEYyTGk1V0VVYkV4Y08?oc=5",
+      "launch_date": "2026-12-16",
+      "launch_date_source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vZ0VKbVl2WE1jRXhFVEJNQVFHMlhOSjZ6TlpDWkYzSmlJTG0zd3pNWjJCa0laNFlMQnd2OEw5NmJYZGh6UjdqbGQ3MEYyTGk1V0VVYkV4Y08?oc=5",
+      "ios_release_date": "2026-12-15",
+      "ios_release_date_source": "https://apps.apple.com/tw/app/%E6%B3%A1%E6%B3%A1%E9%A4%90%E5%BB%B3%E7%87%9F%E6%A5%AD%E4%B8%AD/id6817713550?uo=4",
+      "ios_url": "https://apps.apple.com/tw/app/%E6%B3%A1%E6%B3%A1%E9%A4%90%E5%BB%B3%E7%87%9F%E6%A5%AD%E4%B8%AD/id6817713550?uo=4",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/d5/0b/fed50b92-da9a-95e0-ebd8-57bfd4f89538/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/2c/bf/c92cbf65-9234-89d0-88c3-26709a004a2f/01_1290x2796.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/69/b0/c969b025-0254-7bf8-06be-871dfb127220/02_1290x2796.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/11/d7/4311d7e2-f551-7e70-dc07-f817d486c269/03_1290x2796.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/ed/00/14ed00e3-77e5-7983-40b9-3cfa8840e4b2/04_1290x2796.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/b1/d1/9fb1d1e7-b584-547b-2752-784e92205b26/05_1290x2796.jpg/320x480bb.jpg"
+      ],
+      "positioning": "台港澳餐廳經營養成手遊，雙平台上市首季推出夜市主題傢俱與造型。",
+      "signals": [
+        "休閒經營"
+      ],
+      "registration_date": "2026-12-02",
+      "registration_date_source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tZWpCZm9fZk8xUGN5VmpTR1ZUSkdaSmNlNXhpZnpIb0ZUNjk4U0NHVHpJdTlBLTNjQUxnYmhRbHVpeVJHX3k1SXRmSnBQQkVFT0NrQ24xbDc?oc=5"
+    },
+    {
+      "game": "白銀之城",
+      "publisher": "ELEMENTA GAMES PTE. LTD.",
+      "genre": "開放世界 ARPG",
+      "regions": [
+        "tw"
+      ],
+      "status": "已開放公測",
+      "source": "巴哈姆特 GNN／App Store",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41ajJlYjlRUVdESVBvZlp6S3lnNXFpUllKWkoxbVJrakZac2RDd3JpUk4wenN5WjlvZ0MzU0MyQWdDOXFyMGh6MGVsUGNGeG85LW9IZ2oyN3k?oc=5",
+      "launch_date": "2026-12-14",
+      "launch_date_source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41ajJlYjlRUVdESVBvZlp6S3lnNXFpUllKWkoxbVJrakZac2RDd3JpUk4wenN5WjlvZ0MzU0MyQWdDOXFyMGh6MGVsUGNGeG85LW9IZ2oyN3k?oc=5",
+      "ios_release_date": "2026-12-10",
+      "ios_release_date_source": "https://apps.apple.com/tw/app/%E7%99%BD%E9%8A%80%E4%B9%8B%E5%9F%8E/id6758292278?uo=4",
+      "ios_url": "https://apps.apple.com/tw/app/%E7%99%BD%E9%8A%80%E4%B9%8B%E5%9F%8E/id6758292278?uo=4",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/56/cd/b756cdad-34c7-ae0d-bd26-682cc5c60663/shot_2622.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/45/ea/ed45ea00-2016-fffd-ecb3-9d7a7785720b/1.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ce/8d/59/ce8d5932-f52f-5d0f-9160-5327590256f9/2.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/d6/ca/ecd6caca-3bbf-d62c-bbae-180fc070cc7c/3.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/67/9a/fc679a1e-eab1-8c46-56d2-da9665b6eb29/4.jpg/320x480bb.jpg"
+      ],
+      "positioning": "大世界偵探 ARPG，12 月 14 日展開全球公測。",
+      "signals": [
+        "開放世界 ARPG"
+      ]
+    },
+    {
+      "game": "贅婿：婿勢待發",
+      "publisher": "U-LIKE ENTERTAINMENT LIMITED",
+      "genre": "遊戲",
+      "regions": [
+        "tw"
+      ],
+      "status": "iOS 預計上架",
+      "source": "Apple 台灣商店",
+      "ios_expected_date": "2027-01-06",
+      "url": "https://apps.apple.com/tw/developer/u-like-entertainment-limited/id1304085689",
+      "ios_url": "https://apps.apple.com/tw/app/id6805020515",
+      "evidence": "與觀察名單中的《時光大爆炸》共用同一 App Store 開發者帳號 U-LIKE ENTERTAINMENT LIMITED，僅供追蹤，不代表已核實集團關係。",
       "focus": true
     }
   ],
@@ -2200,6 +2394,11 @@
           "platform": "App Store",
           "name": "SPGame Co., Limited",
           "url": "https://apps.apple.com/tw/app/id6810494758"
+        },
+        {
+          "platform": "App Store 開發者",
+          "name": "sp_games（SSS冒險家）",
+          "url": "https://apps.apple.com/tw/developer/sp-games/id1629172529"
         }
       ],
       "products": [
@@ -2222,6 +2421,11 @@
           "platform": "官方",
           "name": "JoyStarGame",
           "url": "https://www.joystargame.com/"
+        },
+        {
+          "platform": "App Store 開發者",
+          "name": "JOYSTAR GAME INFORMATION TECHNOLOGY CO.,LIMITED（青丘世界：黄泉契-孫淑媚傾情代言）",
+          "url": "https://apps.apple.com/tw/developer/joystar-game-information-technology-co-limited/id1818294274"
         }
       ],
       "products": [
@@ -2268,6 +2472,11 @@
           "platform": "Google Play",
           "name": "三七相關發行帳號（顯示名稱待核實）",
           "url": "https://play.google.com/store/apps/dev?id=7734083285346131529&hl=zh_TW"
+        },
+        {
+          "platform": "App Store 開發者",
+          "name": "U-LIKE ENTERTAINMENT LIMITED（時光大爆炸）",
+          "url": "https://apps.apple.com/tw/developer/u-like-entertainment-limited/id1304085689"
         }
       ],
       "products": [
@@ -2299,6 +2508,11 @@
           "platform": "App Store（中國區）",
           "name": "益世界网络科技(上海)有限公司",
           "url": "https://apps.apple.com/cn/developer/id1679513448"
+        },
+        {
+          "platform": "App Store 開發者",
+          "name": "Hong Kong Just Game Technology Limited（瘋狂水世界）",
+          "url": "https://apps.apple.com/tw/developer/hong-kong-just-game-technology-limited/id1478407605"
         }
       ],
       "products": [
@@ -2341,6 +2555,11 @@
           "platform": "第三方資料",
           "name": "點點數據 Lilith iOS 開發者",
           "url": "https://app.diandian.com/developer/01e2dfb3baa5cd99534e5c3976d142bc/ios-app"
+        },
+        {
+          "platform": "App Store 開發者",
+          "name": "Farlight Games（塔塔冒險隊）",
+          "url": "https://apps.apple.com/tw/developer/farlight-games/id1605558679"
         }
       ],
       "products": [
@@ -2365,6 +2584,11 @@
           "platform": "App Store",
           "name": "BILIBILI HK LIMITED（BanG Dream! 交織的樂章）",
           "url": "https://apps.apple.com/tw/app/id6757695187"
+        },
+        {
+          "platform": "App Store 開發者",
+          "name": "BILIBILI HK LIMITED（BanG Dream! 交織的樂章）",
+          "url": "https://apps.apple.com/tw/developer/bilibili-hk-limited/id1382536367"
         }
       ],
       "products": [
@@ -2404,6 +2628,16 @@
           "platform": "App Store",
           "name": "Userjoy Technology Co., Ltd.（策定九州）",
           "url": "https://apps.apple.com/tw/app/id6742777315"
+        },
+        {
+          "platform": "App Store 開發者",
+          "name": "Gravity Game Vision Limited（RO仙境傳說：放置冒險記）",
+          "url": "https://apps.apple.com/tw/developer/gravity-game-vision-limited/id1618358914"
+        },
+        {
+          "platform": "App Store 開發者",
+          "name": "Userjoy Technology Co., Ltd.（三國群英傳：策定九州）",
+          "url": "https://apps.apple.com/tw/developer/userjoy-technology-co-ltd/id444680159"
         }
       ],
       "products": [
@@ -2435,6 +2669,11 @@
           "platform": "官方",
           "name": "靈犀互娛",
           "url": "https://www.lingxigames.com/"
+        },
+        {
+          "platform": "App Store 開發者",
+          "name": "Sialia Games Inc.（三國志·戰棋版）",
+          "url": "https://apps.apple.com/tw/developer/sialia-games-inc/id1530758359"
         }
       ],
       "products": [
@@ -2459,6 +2698,11 @@
           "platform": "官方網站",
           "name": "Gorilla Studio",
           "url": "https://www.gorillajoy.com/"
+        },
+        {
+          "platform": "App Store 開發者",
+          "name": "Gorilla Games（噠噠戰機）",
+          "url": "https://apps.apple.com/tw/developer/gorilla-games/id6789467260"
         }
       ],
       "products": [
@@ -2529,6 +2773,11 @@
           "platform": "官方網站",
           "name": "HABBY PTE. LTD.",
           "url": "https://www.habby.com/"
+        },
+        {
+          "platform": "App Store 開發者",
+          "name": "HABBY（怪物必須死）",
+          "url": "https://apps.apple.com/tw/developer/habby/id1422308796"
         }
       ],
       "products": [
@@ -2616,6 +2865,11 @@
           "platform": "發行品牌",
           "name": "Nuverse Games",
           "url": "https://www.nuversemobile.com/"
+        },
+        {
+          "platform": "App Store 開發者",
+          "name": "Nuverse Games（RO仙境傳說：口袋戰記）",
+          "url": "https://apps.apple.com/tw/developer/nuverse-games/id1580509304"
         }
       ],
       "products": [],
