@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:19:31.252014+00:00",
+  "generated_at": "2026-12-31T09:21:02.630404+00:00",
   "has_baseline": true,
   "watchlist": [
     "露珠",
@@ -14,32 +14,6 @@
     "字節"
   ],
   "alerts": [
-    {
-      "id": "ios:tw:grossing:1530758357",
-      "platform": "ios",
-      "region": "tw",
-      "kind": "grossing",
-      "title": "三國志・戰略版",
-      "publisher": "Sialia Games Inc.",
-      "rank": 7,
-      "game_id": "1530758357",
-      "url": "https://apps.apple.com/tw/app/%E4%B8%89%E5%9C%8B%E5%BF%97-%E6%88%B0%E7%95%A5%E7%89%88/id1530758357?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）",
-        "TOP10 重點關注"
-      ],
-      "level": "high",
-      "release_date": "2021-01-06",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2021-01-06",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
     {
       "id": "ios:mo:grossing:6742404452",
       "platform": "ios",
@@ -64,7 +38,7 @@
       "launch_time_label": "已上架：2026-12-17",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:mo:free:6742404452",
@@ -90,7 +64,7 @@
       "launch_time_label": "已上架：2026-12-17",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:tw:free:6742404452",
@@ -116,59 +90,7 @@
       "launch_time_label": "已上架：2026-12-17",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:hk:grossing:1572788053",
-      "platform": "ios",
-      "region": "hk",
-      "kind": "grossing",
-      "title": "一念逍遙：涅槃重生",
-      "publisher": "LTGAMES GLOBAL",
-      "rank": 65,
-      "game_id": "1572788053",
-      "url": "https://apps.apple.com/hk/app/%E4%B8%80%E5%BF%B5%E9%80%8D%E9%81%99-%E6%B6%85%E6%A7%83%E9%87%8D%E7%94%9F/id1572788053?uo=4",
-      "brand": "雷霆",
-      "matched_publisher": "LTGAMES GLOBAL",
-      "keywords": [
-        "重點廠商：雷霆",
-        "新進榜（不等於新上線）"
-      ],
-      "level": "high",
-      "release_date": "2021-10-17",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2021-10-17",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:hk:grossing:6757785541",
-      "platform": "ios",
-      "region": "hk",
-      "kind": "grossing",
-      "title": "果燃很派",
-      "publisher": "Nuverse Games",
-      "rank": 70,
-      "game_id": "6757785541",
-      "url": "https://apps.apple.com/hk/app/%E6%9E%9C%E7%87%83%E5%BE%88%E6%B4%BE/id6757785541?uo=4",
-      "brand": "字節",
-      "matched_publisher": "Nuverse Games",
-      "keywords": [
-        "重點廠商：字節",
-        "新進榜（不等於新上線）"
-      ],
-      "level": "high",
-      "release_date": "2026-08-26",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2026-08-26",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:tw:grossing:6742404452",
@@ -194,7 +116,7 @@
       "launch_time_label": "已上架：2026-12-17",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:tw:free:6799903239",
@@ -219,7 +141,7 @@
       "launch_time_label": "已上架：2026-12-27",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:mo:free:6757350661",
@@ -244,7 +166,7 @@
       "launch_time_label": "已上架：2026-12-18",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:tw:free:6757350661",
@@ -269,7 +191,7 @@
       "launch_time_label": "已上架：2026-12-18",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:tw:free:6850826004",
@@ -294,7 +216,7 @@
       "launch_time_label": "已上架：2026-12-24",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:tw:grossing:6799903239",
@@ -319,7 +241,7 @@
       "launch_time_label": "已上架：2026-12-27",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:mo:free:6771696060",
@@ -344,7 +266,7 @@
       "launch_time_label": "已上架：2026-12-21",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:tw:free:6849626148",
@@ -369,7 +291,7 @@
       "launch_time_label": "已上架：2026-12-24",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:mo:free:6849626148",
@@ -394,7 +316,7 @@
       "launch_time_label": "已上架：2026-12-24",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:tw:free:6849721084",
@@ -419,7 +341,7 @@
       "launch_time_label": "已上架：2026-12-21",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:hk:free:6757350661",
@@ -444,7 +366,7 @@
       "launch_time_label": "已上架：2026-12-18",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:mo:free:6799903239",
@@ -469,7 +391,7 @@
       "launch_time_label": "已上架：2026-12-27",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:mo:grossing:6596787726",
@@ -494,7 +416,7 @@
       "launch_time_label": "商店上架日期：2024-10-22",
       "evidence": "發行商名稱符合關注名單",
       "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:tw:free:6771696060",
@@ -519,7 +441,7 @@
       "launch_time_label": "已上架：2026-12-21",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:mo:free:6851872679",
@@ -544,7 +466,7 @@
       "launch_time_label": "已上架：2026-12-26",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:mo:grossing:6789467258",
@@ -569,7 +491,7 @@
       "launch_time_label": "商店上架日期：2026-10-23",
       "evidence": "發行商名稱符合關注名單",
       "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:mo:free:6849721084",
@@ -594,7 +516,7 @@
       "launch_time_label": "已上架：2026-12-21",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:hk:free:6850826004",
@@ -619,7 +541,7 @@
       "launch_time_label": "已上架：2026-12-24",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:mo:free:6848676204",
@@ -644,57 +566,7 @@
       "launch_time_label": "已上架：2026-12-19",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:grossing:6760277702",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "grossing",
-      "title": "MonMon Masters",
-      "publisher": "PLAYHARD",
-      "rank": 36,
-      "game_id": "6760277702",
-      "url": "https://apps.apple.com/mo/app/monmon-masters/id6760277702?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2026-04-01",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2026-04-01",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:grossing:575980917",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "grossing",
-      "title": "Jackpot Party Casino Slots",
-      "publisher": "Phantom EFX, Inc.",
-      "rank": 37,
-      "game_id": "575980917",
-      "url": "https://apps.apple.com/mo/app/jackpot-party-casino-slots/id575980917?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2012-12-12",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2012-12-12",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:tw:free:6839865847",
@@ -719,7 +591,7 @@
       "launch_time_label": "已上架：2026-12-19",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:hk:grossing:6504542886",
@@ -744,7 +616,7 @@
       "launch_time_label": "商店上架日期：2025-07-14",
       "evidence": "發行商名稱符合關注名單",
       "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:mo:free:6818143682",
@@ -769,7 +641,7 @@
       "launch_time_label": "已上架：2026-12-17",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:mo:grossing:6504542886",
@@ -794,7 +666,7 @@
       "launch_time_label": "商店上架日期：2025-07-14",
       "evidence": "發行商名稱符合關注名單",
       "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:tw:free:6849607346",
@@ -819,7 +691,7 @@
       "launch_time_label": "已上架：2026-12-23",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:hk:free:6771696060",
@@ -844,7 +716,7 @@
       "launch_time_label": "已上架：2026-12-21",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:hk:free:6849626148",
@@ -869,7 +741,7 @@
       "launch_time_label": "已上架：2026-12-24",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:mo:grossing:6740966864",
@@ -894,7 +766,7 @@
       "launch_time_label": "商店上架日期：2026-04-21",
       "evidence": "發行商名稱符合關注名單",
       "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:mo:free:6850826004",
@@ -919,32 +791,7 @@
       "launch_time_label": "已上架：2026-12-24",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:hk:grossing:6760813873",
-      "platform": "ios",
-      "region": "hk",
-      "kind": "grossing",
-      "title": "世界之外",
-      "publisher": "Envoy Interactive Entertainment Co.Ltd.",
-      "rank": 49,
-      "game_id": "6760813873",
-      "url": "https://apps.apple.com/hk/app/%E4%B8%96%E7%95%8C%E4%B9%8B%E5%A4%96/id6760813873?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2026-07-06",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2026-07-06",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:tw:grossing:6504542886",
@@ -969,57 +816,7 @@
       "launch_time_label": "商店上架日期：2025-07-14",
       "evidence": "發行商名稱符合關注名單",
       "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:free:1635929354",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "free",
-      "title": "地鐵跑酷-Subway Surfers",
-      "publisher": "iDreamSky Technology Limited",
-      "rank": 51,
-      "game_id": "1635929354",
-      "url": "https://apps.apple.com/mo/app/%E5%9C%B0%E9%90%B5%E8%B7%91%E9%85%B7-subway-surfers/id1635929354?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2022-12-21",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2022-12-21",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:grossing:654671575",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "grossing",
-      "title": "Pirate Kings™",
-      "publisher": "Playtika LTD",
-      "rank": 51,
-      "game_id": "654671575",
-      "url": "https://apps.apple.com/mo/app/pirate-kings/id654671575?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2013-11-14",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2013-11-14",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:tw:grossing:1572788053",
@@ -1044,7 +841,7 @@
       "launch_time_label": "商店上架日期：2021-10-17",
       "evidence": "發行商名稱符合關注名單",
       "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:tw:free:6818143682",
@@ -1069,7 +866,7 @@
       "launch_time_label": "已上架：2026-12-17",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:hk:free:6849721084",
@@ -1094,32 +891,7 @@
       "launch_time_label": "已上架：2026-12-21",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:grossing:1094930513",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "grossing",
-      "title": "EA SPORTS FC™ 足球 Mobile 27",
-      "publisher": "Electronic Arts",
-      "rank": 58,
-      "game_id": "1094930513",
-      "url": "https://apps.apple.com/mo/app/ea-sports-fc-%E8%B6%B3%E7%90%83-mobile-27/id1094930513?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2016-10-11",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2016-10-11",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:tw:grossing:6757350661",
@@ -1144,7 +916,7 @@
       "launch_time_label": "已上架：2026-12-18",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:tw:grossing:6789467258",
@@ -1169,7 +941,7 @@
       "launch_time_label": "商店上架日期：2026-10-23",
       "evidence": "發行商名稱符合關注名單",
       "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:hk:free:6799903239",
@@ -1194,7 +966,7 @@
       "launch_time_label": "已上架：2026-12-27",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:mo:free:6839865847",
@@ -1219,32 +991,7 @@
       "launch_time_label": "已上架：2026-12-19",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:tw:grossing:6760813873",
-      "platform": "ios",
-      "region": "tw",
-      "kind": "grossing",
-      "title": "世界之外",
-      "publisher": "Envoy Interactive Entertainment Co.Ltd.",
-      "rank": 63,
-      "game_id": "6760813873",
-      "url": "https://apps.apple.com/tw/app/%E4%B8%96%E7%95%8C%E4%B9%8B%E5%A4%96/id6760813873?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2026-07-06",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2026-07-06",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:hk:grossing:6771696060",
@@ -1269,7 +1016,7 @@
       "launch_time_label": "已上架：2026-12-21",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:tw:grossing:6771696060",
@@ -1294,207 +1041,57 @@
       "launch_time_label": "已上架：2026-12-21",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
-      "id": "ios:hk:grossing:6499011827",
+      "id": "ios:hk:grossing:1572788053",
       "platform": "ios",
       "region": "hk",
       "kind": "grossing",
-      "title": "少女前線2：追放",
-      "publisher": "HaoPlay Limited",
-      "rank": 64,
-      "game_id": "6499011827",
-      "url": "https://apps.apple.com/hk/app/%E5%B0%91%E5%A5%B3%E5%89%8D%E7%B7%9A2-%E8%BF%BD%E6%94%BE/id6499011827?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2024-12-02",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2024-12-02",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:grossing:1559873812",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "grossing",
-      "title": "煙雨江湖 - 武林大會開啟！",
-      "publisher": "NovaStar",
-      "rank": 64,
-      "game_id": "1559873812",
-      "url": "https://apps.apple.com/mo/app/%E7%85%99%E9%9B%A8%E6%B1%9F%E6%B9%96-%E6%AD%A6%E6%9E%97%E5%A4%A7%E6%9C%83%E9%96%8B%E5%95%9F/id1559873812?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2021-07-13",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2021-07-13",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:free:6740463410",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "free",
-      "title": "在哪裡？尋找隱藏物品",
-      "publisher": "UNICO GAMES BILISIM LIMITED SIRKETI",
+      "title": "一念逍遙：涅槃重生",
+      "publisher": "LTGAMES GLOBAL",
       "rank": 65,
-      "game_id": "6740463410",
-      "url": "https://apps.apple.com/mo/app/%E5%9C%A8%E5%93%AA%E8%A3%A1-%E5%B0%8B%E6%89%BE%E9%9A%B1%E8%97%8F%E7%89%A9%E5%93%81/id6740463410?uo=4",
-      "brand": null,
-      "matched_publisher": null,
+      "game_id": "1572788053",
+      "url": "https://apps.apple.com/hk/app/%E4%B8%80%E5%BF%B5%E9%80%8D%E9%81%99-%E6%B6%85%E6%A7%83%E9%87%8D%E7%94%9F/id1572788053?uo=4",
+      "brand": "雷霆",
+      "matched_publisher": "LTGAMES GLOBAL",
       "keywords": [
-        "新進榜（不等於新上線）"
+        "重點廠商：雷霆"
       ],
       "level": "watch",
-      "release_date": "2025-05-02",
+      "release_date": "2021-10-17",
       "expected_release_date": null,
       "expected_date_precision": null,
       "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2025-05-02",
-      "evidence": "本期新進榜",
+      "launch_time_label": "商店上架日期：2021-10-17",
+      "evidence": "發行商名稱符合關注名單",
       "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
-      "id": "ios:mo:grossing:1665015711",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "grossing",
-      "title": "王牌銀行長 - 模擬經營養成遊戲",
-      "publisher": "HONG KONG SHINECITY INTERNATIONAL LIMITED",
-      "rank": 66,
-      "game_id": "1665015711",
-      "url": "https://apps.apple.com/mo/app/%E7%8E%8B%E7%89%8C%E9%8A%80%E8%A1%8C%E9%95%B7-%E6%A8%A1%E6%93%AC%E7%B6%93%E7%87%9F%E9%A4%8A%E6%88%90%E9%81%8A%E6%88%B2/id1665015711?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2023-02-13",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2023-02-13",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:hk:grossing:6480157820",
+      "id": "ios:hk:grossing:6757785541",
       "platform": "ios",
       "region": "hk",
       "kind": "grossing",
-      "title": "救世者之樹：新世界（港澳版）",
-      "publisher": "Qookka Entertainment Limited",
-      "rank": 67,
-      "game_id": "6480157820",
-      "url": "https://apps.apple.com/hk/app/%E6%95%91%E4%B8%96%E8%80%85%E4%B9%8B%E6%A8%B9-%E6%96%B0%E4%B8%96%E7%95%8C-%E6%B8%AF%E6%BE%B3%E7%89%88/id6480157820?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2024-10-10",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2024-10-10",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:hk:grossing:6742777315",
-      "platform": "ios",
-      "region": "hk",
-      "kind": "grossing",
-      "title": "三國群英傳：策定九州",
-      "publisher": "Userjoy Technology Co., Ltd.",
-      "rank": 68,
-      "game_id": "6742777315",
-      "url": "https://apps.apple.com/hk/app/%E4%B8%89%E5%9C%8B%E7%BE%A4%E8%8B%B1%E5%82%B3-%E7%AD%96%E5%AE%9A%E4%B9%9D%E5%B7%9E/id6742777315?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2026-08-12",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2026-08-12",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:grossing:1635361634",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "grossing",
-      "title": "裁決：墮天使-靈蛇特別篇[郭書瑤傾情代言]",
-      "publisher": "Doki Studio",
-      "rank": 68,
-      "game_id": "1635361634",
-      "url": "https://apps.apple.com/mo/app/%E8%A3%81%E6%B1%BA-%E5%A2%AE%E5%A4%A9%E4%BD%BF-%E9%9D%88%E8%9B%87%E7%89%B9%E5%88%A5%E7%AF%87-%E9%83%AD%E6%9B%B8%E7%91%A4%E5%82%BE%E6%83%85%E4%BB%A3%E8%A8%80/id1635361634?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2022-12-28",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2022-12-28",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:grossing:6747883964",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "grossing",
-      "title": "AION2",
-      "publisher": "NC Taiwan Co.,Ltd.",
+      "title": "果燃很派",
+      "publisher": "Nuverse Games",
       "rank": 70,
-      "game_id": "6747883964",
-      "url": "https://apps.apple.com/mo/app/aion2/id6747883964?uo=4",
-      "brand": null,
-      "matched_publisher": null,
+      "game_id": "6757785541",
+      "url": "https://apps.apple.com/hk/app/%E6%9E%9C%E7%87%83%E5%BE%88%E6%B4%BE/id6757785541?uo=4",
+      "brand": "字節",
+      "matched_publisher": "Nuverse Games",
       "keywords": [
-        "新進榜（不等於新上線）"
+        "重點廠商：字節"
       ],
       "level": "watch",
-      "release_date": "2025-11-16",
+      "release_date": "2026-08-26",
       "expected_release_date": null,
       "expected_date_precision": null,
       "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2025-11-16",
-      "evidence": "本期新進榜",
+      "launch_time_label": "商店上架日期：2026-08-26",
+      "evidence": "發行商名稱符合關注名單",
       "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:tw:free:6812676361",
@@ -1519,57 +1116,7 @@
       "launch_time_label": "已上架：2026-12-28",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:grossing:1201054588",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "grossing",
-      "title": "Club Vegas Slots - VIP Casino",
-      "publisher": "Bagelcode, Inc.",
-      "rank": 71,
-      "game_id": "1201054588",
-      "url": "https://apps.apple.com/mo/app/club-vegas-slots-vip-casino/id1201054588?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2017-06-29",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2017-06-29",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:grossing:6760406772",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "grossing",
-      "title": "Last Shelter: War Z",
-      "publisher": "LAST ORIGIN STUDIO LIMITED",
-      "rank": 73,
-      "game_id": "6760406772",
-      "url": "https://apps.apple.com/mo/app/last-shelter-war-z/id6760406772?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2026-08-19",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2026-08-19",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:tw:free:6848676204",
@@ -1584,8 +1131,7 @@
       "brand": null,
       "matched_publisher": null,
       "keywords": [
-        "近期上架（商店日期）",
-        "新進榜（不等於新上線）"
+        "近期上架（商店日期）"
       ],
       "level": "watch",
       "release_date": "2026-12-19",
@@ -1595,157 +1141,7 @@
       "launch_time_label": "已上架：2026-12-19",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:free:1389111413",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "free",
-      "title": "Hole.io - Original Hole Game",
-      "publisher": "Voodoo",
-      "rank": 74,
-      "game_id": "1389111413",
-      "url": "https://apps.apple.com/mo/app/hole-io-original-hole-game/id1389111413?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2018-06-24",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2018-06-24",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:grossing:6758292278",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "grossing",
-      "title": "白銀之城",
-      "publisher": "ELEMENTA GAMES PTE. LTD.",
-      "rank": 74,
-      "game_id": "6758292278",
-      "url": "https://apps.apple.com/mo/app/%E7%99%BD%E9%8A%80%E4%B9%8B%E5%9F%8E/id6758292278?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2026-12-10",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2026-12-10",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:tw:grossing:1582983486",
-      "platform": "ios",
-      "region": "tw",
-      "kind": "grossing",
-      "title": "奧丁：神叛",
-      "publisher": "Kakao Games Corp.",
-      "rank": 75,
-      "game_id": "1582983486",
-      "url": "https://apps.apple.com/tw/app/%E5%A5%A7%E4%B8%81-%E7%A5%9E%E5%8F%9B/id1582983486?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2022-03-27",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2022-03-27",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:hk:grossing:370339723",
-      "platform": "ios",
-      "region": "hk",
-      "kind": "grossing",
-      "title": "德州撲克 - Pokerist",
-      "publisher": "WISE WAVE CORPORATION LIMITED",
-      "rank": 75,
-      "game_id": "370339723",
-      "url": "https://apps.apple.com/hk/app/%E5%BE%B7%E5%B7%9E%E6%92%B2%E5%85%8B-pokerist/id370339723?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2010-05-29",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2010-05-29",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:free:896112560",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "free",
-      "title": "MARVEL: 超級爭霸戰",
-      "publisher": "Kabam Games, Inc.",
-      "rank": 75,
-      "game_id": "896112560",
-      "url": "https://apps.apple.com/mo/app/marvel-%E8%B6%85%E7%B4%9A%E7%88%AD%E9%9C%B8%E6%88%B0/id896112560?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2014-12-10",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2014-12-10",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:hk:grossing:6749109328",
-      "platform": "ios",
-      "region": "hk",
-      "kind": "grossing",
-      "title": "超能戰爭",
-      "publisher": "9z Games(HK)",
-      "rank": 78,
-      "game_id": "6749109328",
-      "url": "https://apps.apple.com/hk/app/%E8%B6%85%E8%83%BD%E6%88%B0%E7%88%AD/id6749109328?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2025-10-13",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2025-10-13",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:tw:free:6821214063",
@@ -1770,7 +1166,7 @@
       "launch_time_label": "已上架：2026-12-24",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:tw:grossing:6502820653",
@@ -1795,82 +1191,7 @@
       "launch_time_label": "商店上架日期：2024-11-19",
       "evidence": "發行商名稱符合關注名單",
       "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:hk:grossing:6445880165",
-      "platform": "ios",
-      "region": "hk",
-      "kind": "grossing",
-      "title": "暗影英雄：突襲",
-      "publisher": "BINGCHUAN NETWORK (HONG KONG) COMPANY LIMITED",
-      "rank": 79,
-      "game_id": "6445880165",
-      "url": "https://apps.apple.com/hk/app/%E6%9A%97%E5%BD%B1%E8%8B%B1%E9%9B%84-%E7%AA%81%E8%A5%B2/id6445880165?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2023-06-08",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2023-06-08",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:free:1556357398",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "free",
-      "title": "Pikmin Bloom",
-      "publisher": "Scopely Explore, Inc.",
-      "rank": 79,
-      "game_id": "1556357398",
-      "url": "https://apps.apple.com/mo/app/pikmin-bloom/id1556357398?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2021-11-01",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2021-11-01",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:grossing:1229016807",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "grossing",
-      "title": "《荒野亂鬥》",
-      "publisher": "Supercell",
-      "rank": 81,
-      "game_id": "1229016807",
-      "url": "https://apps.apple.com/mo/app/%E8%8D%92%E9%87%8E%E4%BA%82%E9%AC%A5/id1229016807?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2018-07-01",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2018-07-01",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:hk:grossing:6789467258",
@@ -1895,82 +1216,7 @@
       "launch_time_label": "商店上架日期：2026-10-23",
       "evidence": "發行商名稱符合關注名單",
       "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:free:6737874398",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "free",
-      "title": "合併时尚 (Merge Fashion) - 換裝戀愛日記",
-      "publisher": "Wind's Choice Tech Limited",
-      "rank": 83,
-      "game_id": "6737874398",
-      "url": "https://apps.apple.com/mo/app/%E5%90%88%E4%BD%B5%E6%97%B6%E5%B0%9A-merge-fashion-%E6%8F%9B%E8%A3%9D%E6%88%80%E6%84%9B%E6%97%A5%E8%A8%98/id6737874398?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2024-11-08",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2024-11-08",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:grossing:6670441558",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "grossing",
-      "title": "Dark War:Survival",
-      "publisher": "Omnilojo Pte Ltd",
-      "rank": 83,
-      "game_id": "6670441558",
-      "url": "https://apps.apple.com/mo/app/dark-war-survival/id6670441558?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2024-10-23",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2024-10-23",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:free:6756872991",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "free",
-      "title": "最後的迴響",
-      "publisher": "9z Games(HK)",
-      "rank": 85,
-      "game_id": "6756872991",
-      "url": "https://apps.apple.com/mo/app/%E6%9C%80%E5%BE%8C%E7%9A%84%E8%BF%B4%E9%9F%BF/id6756872991?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2026-03-11",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2026-03-11",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:hk:grossing:6502820653",
@@ -1995,57 +1241,7 @@
       "launch_time_label": "商店上架日期：2024-11-19",
       "evidence": "發行商名稱符合關注名單",
       "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:tw:grossing:1094930513",
-      "platform": "ios",
-      "region": "tw",
-      "kind": "grossing",
-      "title": "EA SPORTS FC™ 足球 Mobile 27",
-      "publisher": "Electronic Arts",
-      "rank": 88,
-      "game_id": "1094930513",
-      "url": "https://apps.apple.com/tw/app/ea-sports-fc-%E8%B6%B3%E7%90%83-mobile-27/id1094930513?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2016-10-11",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2016-10-11",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:tw:free:6590876141",
-      "platform": "ios",
-      "region": "tw",
-      "kind": "free",
-      "title": "Color Slide - Hexa Puzzle",
-      "publisher": "SayGames LTD",
-      "rank": 89,
-      "game_id": "6590876141",
-      "url": "https://apps.apple.com/tw/app/color-slide-hexa-puzzle/id6590876141?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2024-09-18",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2024-09-18",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:hk:free:6818143682",
@@ -2070,57 +1266,7 @@
       "launch_time_label": "已上架：2026-12-17",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:grossing:1487911239",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "grossing",
-      "title": "Bingo Frenzy™-Live Bingo Games",
-      "publisher": "VERTEX GAMES PTE. LTD.",
-      "rank": 90,
-      "game_id": "1487911239",
-      "url": "https://apps.apple.com/mo/app/bingo-frenzy-live-bingo-games/id1487911239?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2020-03-15",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2020-03-15",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:hk:free:6836779550",
-      "platform": "ios",
-      "region": "hk",
-      "kind": "free",
-      "title": "Skyscraper Simulator",
-      "publisher": "SayGames LTD",
-      "rank": 91,
-      "game_id": "6836779550",
-      "url": "https://apps.apple.com/hk/app/skyscraper-simulator/id6836779550?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2026-12-08",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2026-12-08",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:hk:free:6742404452",
@@ -2145,7 +1291,7 @@
       "launch_time_label": "商店上架日期：2026-10-25",
       "evidence": "發行商名稱符合關注名單",
       "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:mo:free:6852325507",
@@ -2160,8 +1306,7 @@
       "brand": null,
       "matched_publisher": null,
       "keywords": [
-        "近期上架（商店日期）",
-        "新進榜（不等於新上線）"
+        "近期上架（商店日期）"
       ],
       "level": "watch",
       "release_date": "2026-12-27",
@@ -2171,82 +1316,7 @@
       "launch_time_label": "已上架：2026-12-27",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:tw:grossing:6670441558",
-      "platform": "ios",
-      "region": "tw",
-      "kind": "grossing",
-      "title": "Dark War:Survival",
-      "publisher": "Omnilojo Pte Ltd",
-      "rank": 93,
-      "game_id": "6670441558",
-      "url": "https://apps.apple.com/tw/app/dark-war-survival/id6670441558?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2024-10-23",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2024-10-23",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:hk:grossing:1461450282",
-      "platform": "ios",
-      "region": "hk",
-      "kind": "grossing",
-      "title": "北斗之拳 傳承者再臨",
-      "publisher": "SEGA CORPORATION",
-      "rank": 93,
-      "game_id": "1461450282",
-      "url": "https://apps.apple.com/hk/app/%E5%8C%97%E6%96%97%E4%B9%8B%E6%8B%B3-%E5%82%B3%E6%89%BF%E8%80%85%E5%86%8D%E8%87%A8/id1461450282?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2019-09-05",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2019-09-05",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:tw:free:6736896540",
-      "platform": "ios",
-      "region": "tw",
-      "kind": "free",
-      "title": "Hello Kitty My Dream Store",
-      "publisher": "ACTGames Co., Ltd.",
-      "rank": 95,
-      "game_id": "6736896540",
-      "url": "https://apps.apple.com/tw/app/hello-kitty-my-dream-store/id6736896540?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2025-02-28",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2025-02-28",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:hk:grossing:6757350661",
@@ -2261,8 +1331,7 @@
       "brand": null,
       "matched_publisher": null,
       "keywords": [
-        "近期上架（商店日期）",
-        "新進榜（不等於新上線）"
+        "近期上架（商店日期）"
       ],
       "level": "watch",
       "release_date": "2026-12-18",
@@ -2272,7 +1341,7 @@
       "launch_time_label": "已上架：2026-12-18",
       "evidence": "商店上架日期",
       "is_confirmed_launch": true,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:tw:free:6789467258",
@@ -2297,307 +1366,7 @@
       "launch_time_label": "商店上架日期：2026-10-23",
       "evidence": "發行商名稱符合關注名單",
       "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:tw:grossing:6817135263",
-      "platform": "ios",
-      "region": "tw",
-      "kind": "grossing",
-      "title": "StepHaven：計步器小鎮・療癒走路遊戲",
-      "publisher": "Brody Richmond",
-      "rank": 96,
-      "game_id": "6817135263",
-      "url": "https://apps.apple.com/tw/app/stephaven-%E8%A8%88%E6%AD%A5%E5%99%A8%E5%B0%8F%E9%8E%AE-%E7%99%82%E7%99%92%E8%B5%B0%E8%B7%AF%E9%81%8A%E6%88%B2/id6817135263?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2026-10-27",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2026-10-27",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:hk:grossing:6752369665",
-      "platform": "ios",
-      "region": "hk",
-      "kind": "grossing",
-      "title": "誰來救救我",
-      "publisher": "WhaleJoy Game Limited",
-      "rank": 96,
-      "game_id": "6752369665",
-      "url": "https://apps.apple.com/hk/app/%E8%AA%B0%E4%BE%86%E6%95%91%E6%95%91%E6%88%91/id6752369665?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2025-12-10",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2025-12-10",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:free:6752672568",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "free",
-      "title": "Block Out! - Color Sort Puzzle",
-      "publisher": "Grand Games A.Ş.",
-      "rank": 96,
-      "game_id": "6752672568",
-      "url": "https://apps.apple.com/mo/app/block-out-color-sort-puzzle/id6752672568?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2026-03-30",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2026-03-30",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:grossing:6760998152",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "grossing",
-      "title": "Family Farm Merge",
-      "publisher": "Century Games Innovation Pte. Ltd.",
-      "rank": 96,
-      "game_id": "6760998152",
-      "url": "https://apps.apple.com/mo/app/family-farm-merge/id6760998152?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2026-05-09",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2026-05-09",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:free:6736896540",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "free",
-      "title": "Hello Kitty My Dream Store",
-      "publisher": "ACTGames Co., Ltd.",
-      "rank": 97,
-      "game_id": "6736896540",
-      "url": "https://apps.apple.com/mo/app/hello-kitty-my-dream-store/id6736896540?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2025-02-28",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2025-02-28",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:grossing:6785822422",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "grossing",
-      "title": "癲狂三國：少年無雙",
-      "publisher": "JOYSTAR GAME INFORMATION TECHNOLOGY CO.,LIMITED",
-      "rank": 97,
-      "game_id": "6785822422",
-      "url": "https://apps.apple.com/mo/app/%E7%99%B2%E7%8B%82%E4%B8%89%E5%9C%8B-%E5%B0%91%E5%B9%B4%E7%84%A1%E9%9B%99/id6785822422?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2026-09-23",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2026-09-23",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:tw:free:455902495",
-      "platform": "ios",
-      "region": "tw",
-      "kind": "free",
-      "title": "麻將 神來也麻將－台灣16張、麻雀",
-      "publisher": "Gamesofa Inc.",
-      "rank": 98,
-      "game_id": "455902495",
-      "url": "https://apps.apple.com/tw/app/%E9%BA%BB%E5%B0%87-%E7%A5%9E%E4%BE%86%E4%B9%9F%E9%BA%BB%E5%B0%87-%E5%8F%B0%E7%81%A316%E5%BC%B5-%E9%BA%BB%E9%9B%80/id455902495?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2011-09-30",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2011-09-30",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:hk:free:6747033069",
-      "platform": "ios",
-      "region": "hk",
-      "kind": "free",
-      "title": "Shoot & Hide",
-      "publisher": "Crazy Labs",
-      "rank": 98,
-      "game_id": "6747033069",
-      "url": "https://apps.apple.com/hk/app/shoot-hide/id6747033069?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2025-12-02",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2025-12-02",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:free:6767091927",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "free",
-      "title": "拼圖疊疊樂",
-      "publisher": "Runyou Game",
-      "rank": 98,
-      "game_id": "6767091927",
-      "url": "https://apps.apple.com/mo/app/%E6%8B%BC%E5%9C%96%E7%96%8A%E7%96%8A%E6%A8%82/id6767091927?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2026-05-11",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2026-05-11",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:grossing:1483058899",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "grossing",
-      "title": "Project Makeover",
-      "publisher": "Magic Tavern, Inc.",
-      "rank": 98,
-      "game_id": "1483058899",
-      "url": "https://apps.apple.com/mo/app/project-makeover/id1483058899?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2020-11-15",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2020-11-15",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:free:6755585789",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "free",
-      "title": "靠裝勇者：背包合成RPG",
-      "publisher": "5minlab Co., Ltd.",
-      "rank": 99,
-      "game_id": "6755585789",
-      "url": "https://apps.apple.com/mo/app/%E9%9D%A0%E8%A3%9D%E5%8B%87%E8%80%85-%E8%83%8C%E5%8C%85%E5%90%88%E6%88%90rpg/id6755585789?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2026-05-25",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2026-05-25",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:hk:free:6812166638",
-      "platform": "ios",
-      "region": "hk",
-      "kind": "free",
-      "title": "Sort Streak：色彩分類益智",
-      "publisher": "Oakever Games",
-      "rank": 100,
-      "game_id": "6812166638",
-      "url": "https://apps.apple.com/hk/app/sort-streak-%E8%89%B2%E5%BD%A9%E5%88%86%E9%A1%9E%E7%9B%8A%E6%99%BA/id6812166638?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2026-10-29",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2026-10-29",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     },
     {
       "id": "ios:hk:grossing:6742404452",
@@ -2622,32 +1391,7 @@
       "launch_time_label": "商店上架日期：2026-10-25",
       "evidence": "發行商名稱符合關注名單",
       "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
-    },
-    {
-      "id": "ios:mo:grossing:1432579280",
-      "platform": "ios",
-      "region": "mo",
-      "kind": "grossing",
-      "title": "Angry Birds Dream Blast - 憤怒鳥",
-      "publisher": "Rovio Entertainment Oyj",
-      "rank": 100,
-      "game_id": "1432579280",
-      "url": "https://apps.apple.com/mo/app/angry-birds-dream-blast-%E6%86%A4%E6%80%92%E9%B3%A5/id1432579280?uo=4",
-      "brand": null,
-      "matched_publisher": null,
-      "keywords": [
-        "新進榜（不等於新上線）"
-      ],
-      "level": "watch",
-      "release_date": "2019-01-24",
-      "expected_release_date": null,
-      "expected_date_precision": null,
-      "expected_release_source": null,
-      "launch_time_label": "商店上架日期：2019-01-24",
-      "evidence": "本期新進榜",
-      "is_confirmed_launch": false,
-      "observed_at": "2026-12-31T07:19:31.252014+00:00"
+      "observed_at": "2026-12-31T09:21:02.630404+00:00"
     }
   ]
 }

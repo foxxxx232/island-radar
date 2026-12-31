@@ -1,6 +1,6 @@
 {
   "source": "Apple iTunes public RSS",
-  "fetched_at": "2026-12-31T07:18:48.828567+00:00",
+  "fetched_at": "2026-12-31T09:20:12.930890+00:00",
   "data_type": "public_chart_snapshot",
   "countries": {
     "tw": {
@@ -53,7 +53,7 @@
           "release_date": "2026-12-27T08:00:00Z",
           "version": "2.0.11",
           "rating": 3.87209,
-          "rating_count": 172
+          "rating_count": 47
         },
         {
           "id": "6829605223",
@@ -154,7 +154,7 @@
           "slogan_source": "https://apps.apple.com/tw/app/%E9%AC%A5%E9%99%A3%E6%B4%BE%E5%87%BA%E6%89%80-%E8%AD%A6%E8%AD%A6%E6%9C%89%E6%A2%9D/id6757350661?uo=2",
           "release_date": "2026-12-18T08:00:00Z",
           "version": "0.1.288",
-          "rating": 4.91653,
+          "rating": 4.91945,
           "rating_count": 3654
         },
         {
@@ -308,7 +308,7 @@
           "slogan_source": "https://apps.apple.com/tw/app/%E6%9C%80%E5%BC%B7%E9%A0%98%E4%B8%BB/id6767834940?uo=2",
           "release_date": "2026-06-01T07:00:00Z",
           "version": "1.0.54",
-          "rating": 4.91235,
+          "rating": 4.91211,
           "rating_count": 7644
         },
         {
@@ -354,8 +354,8 @@
           "slogan_source": "https://apps.apple.com/tw/app/yarn-sort-craze/id6838203800?uo=2",
           "release_date": "2026-12-01T08:00:00Z",
           "version": "2.0",
-          "rating": 4.61392,
-          "rating_count": 385
+          "rating": 4.61299,
+          "rating_count": 316
         },
         {
           "id": "6849626148",
@@ -403,7 +403,7 @@
           "release_date": "2026-12-24T08:00:00Z",
           "version": "1.0.6",
           "rating": 4.05,
-          "rating_count": 15
+          "rating_count": 20
         },
         {
           "id": "6757791740",
@@ -449,7 +449,7 @@
           "release_date": "2026-01-30T08:00:00Z",
           "version": "1.2.3",
           "rating": 1.94,
-          "rating_count": 50
+          "rating_count": 48
         },
         {
           "id": "6849721084",
@@ -505,7 +505,7 @@
           "release_date": "2026-12-21T08:00:00Z",
           "version": "1.6",
           "rating": 4.47886,
-          "rating_count": 71
+          "rating_count": 40
         },
         {
           "id": "6741567125",
@@ -602,7 +602,7 @@
           "slogan_source": "https://apps.apple.com/tw/app/block-out-color-sort-puzzle/id6752672568?uo=2",
           "release_date": "2026-03-30T07:00:00Z",
           "version": "1622",
-          "rating": 4.66104,
+          "rating": 4.66262,
           "rating_count": 10482
         },
         {
@@ -648,7 +648,7 @@
           "release_date": "2026-10-27T07:00:00Z",
           "version": "1.1.5",
           "rating": 4.93682,
-          "rating_count": 1108
+          "rating_count": 844
         },
         {
           "id": "6471904321",
@@ -700,7 +700,7 @@
           "rank": 15,
           "title": "Jelly Busters: 方塊大作戰",
           "publisher": "Moon Active",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/c9/df/acc9dfaa-e0ba-8d4c-3605-a2bb55f80d6b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/52/15/55521536-e8bf-df0d-a129-bfe45b6f99d2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
           "url": "https://apps.apple.com/tw/app/jelly-busters-%E6%96%B9%E5%A1%8A%E5%A4%A7%E4%BD%9C%E6%88%B0/id6756058501?uo=4",
           "screenshots": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/49/e5/5749e539-a71e-54cc-7107-796068335266/06_JLB00110_CharactersScreenshots.Localized_VER_v2_1242_2688_LNG_TW.png/320x480bb.jpg",
@@ -742,8 +742,8 @@
           "slogan_status": "unverified",
           "positioning_source": "https://apps.apple.com/tw/app/jelly-busters-%E6%96%B9%E5%A1%8A%E5%A4%A7%E4%BD%9C%E6%88%B0/id6756058501?uo=2",
           "release_date": "2026-01-26T08:00:00Z",
-          "version": "220000.1.250",
-          "rating": 4.76511,
+          "version": "220000.1.261",
+          "rating": 4.76631,
           "rating_count": 860
         },
         {
@@ -840,7 +840,7 @@
           "release_date": "2026-09-07T07:00:00Z",
           "version": "2.1.8",
           "rating": 4.72962,
-          "rating_count": 1509
+          "rating_count": 1291
         },
         {
           "id": "431946152",
@@ -892,7 +892,7 @@
           "release_date": "2011-05-26T20:51:47Z",
           "version": "2.751.1608",
           "rating": 4.47346,
-          "rating_count": 374377
+          "rating_count": 374140
         },
         {
           "id": "6471045672",
@@ -943,8 +943,8 @@
           "slogan_source": "https://apps.apple.com/tw/app/%E9%A3%9F%E5%85%89%E6%97%85%E8%A1%8C/id6471045672?uo=2",
           "release_date": "2024-07-29T07:00:00Z",
           "version": "71.0",
-          "rating": 4.75125,
-          "rating_count": 8814
+          "rating": 4.75028,
+          "rating_count": 8768
         },
         {
           "id": "6771696060",
@@ -1092,7 +1092,7 @@
           "slogan_source": "https://apps.apple.com/tw/app/badminton-27-%E7%BE%BD%E7%90%83%E9%81%8A%E6%88%B2/id6846850233?uo=2",
           "release_date": "2026-12-15T08:00:00Z",
           "version": "1.2.1",
-          "rating": 4.52778,
+          "rating": 4.60784,
           "rating_count": 51
         },
         {
@@ -1142,7 +1142,7 @@
           "slogan_source": "https://apps.apple.com/tw/app/tricky-puzzle-2-%E8%85%A6%E5%8A%9B%E6%B8%AC%E9%A9%97/id6761100469?uo=2",
           "release_date": "2026-03-25T07:00:00Z",
           "version": "1.3.6",
-          "rating": 4.62452,
+          "rating": 4.62861,
           "rating_count": 1349
         },
         {
@@ -1341,7 +1341,7 @@
           "release_date": "2026-06-29T07:00:00Z",
           "version": "1.0.11",
           "rating": 4.5621,
-          "rating_count": 8719
+          "rating_count": 8608
         },
         {
           "id": "6468921495",
@@ -1537,7 +1537,7 @@
           "release_date": "2026-11-24T08:00:00Z",
           "version": "2.3",
           "rating": 4.69173,
-          "rating_count": 4302
+          "rating_count": 4376
         },
         {
           "id": "6764201639",
@@ -1784,7 +1784,7 @@
           "release_date": "2024-06-26T07:00:00Z",
           "version": "37.42",
           "rating": 4.66708,
-          "rating_count": 11255
+          "rating_count": 11309
         },
         {
           "id": "6755455500",
@@ -1841,7 +1841,7 @@
           "slogan_source": "https://apps.apple.com/tw/app/%E5%A5%BD%E8%90%8A%E5%A1%A2%E5%90%88%E6%88%90-%E6%98%9F%E5%A4%A2%E9%80%86%E8%A5%B2/id6755455500?uo=2",
           "release_date": "2026-04-03T07:00:00Z",
           "version": "0.0.1058",
-          "rating": 4.80291,
+          "rating": 4.80314,
           "rating_count": 10107
         },
         {
@@ -1942,7 +1942,7 @@
           "release_date": "2023-12-01T08:00:00Z",
           "version": "1.5.0",
           "rating": 4.83228,
-          "rating_count": 7881
+          "rating_count": 7906
         },
         {
           "id": "6831317859",
@@ -1989,7 +1989,7 @@
           "slogan_source": "https://apps.apple.com/tw/app/tidy-room/id6831317859?uo=2",
           "release_date": "2026-11-18T08:00:00Z",
           "version": "1.4",
-          "rating": 4.64025,
+          "rating": 4.63856,
           "rating_count": 2360
         },
         {
@@ -4051,27 +4051,29 @@
         {
           "id": "6752377341",
           "rank": 83,
-          "title": "半夜別修仙 - 少年歌行聯動",
+          "title": "半夜別修仙 - 倩女幽魂聯動",
           "publisher": "Evolens Games",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/9b/e0/349be00e-893c-534a-60fc-5c0617364c0d/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
-          "url": "https://apps.apple.com/tw/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%B0%91%E5%B9%B4%E6%AD%8C%E8%A1%8C%E8%81%AF%E5%8B%95/id6752377341?uo=4",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/91/98/b791986f-5298-35e7-93e6-68b80450583b/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+          "url": "https://apps.apple.com/tw/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%80%A9%E5%A5%B3%E5%B9%BD%E9%AD%82%E8%81%AF%E5%8B%95/id6752377341?uo=4",
           "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/57/10/c2571012-3132-fa23-11ae-0120192fce68/_U9996_U56fe.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/2c/b5/592cb5c7-38c1-8c02-81d3-58502ee9c860/01.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/d0/f2/24d0f249-4ba1-b858-7c21-0187de638d14/02.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/19/6f/73196f58-94ea-2929-2dcc-a9951c0dfd12/03.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/f9/38/9df938bb-05b9-e01a-499a-1502c07d5156/04.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/62/86/be6286d4-7699-dd27-80cc-467f6b178fc6/05.png/320x480bb.jpg"
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/0f/40/9e0f4019-e33c-7c80-4299-b1e19003682a/_U9996_U56fe.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/d6/7e/bbd67e35-4c0c-625b-f267-11c1d175935b/1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/04/10/f8041092-d1d1-18c7-bcb5-891605cc6568/_U526f_U56fe1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/c2/2f/fec22fad-ae12-9373-859e-18c1d620f575/_U526f_U56fe2.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/6f/6d/3f6f6d9c-7d23-2805-6f4d-ebe34e6cc06f/_U526f_U56fe-3.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/c1/e6/b6c1e6ac-2dce-e078-31c2-2ae47311b8eb/_U526f_U56fe4.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/89/4c/a8/894ca86b-373b-c208-6542-2ee588f04f5e/_U526f_U56fe5.png/320x480bb.jpg"
           ],
           "ipad_screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/93/05/7d93059c-c952-6584-0c27-5af6718c5f36/_U9996_U56fe.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/e8/fc/82e8fc69-3845-6e1f-56bd-e91a81db3453/_U526f_U5716a.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/39/ba/0539babd-2223-9c67-8b0a-b11c8683f04a/_U526f_U5716b.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/c2/98/12c2987b-9898-4763-7dc6-3845e75cf3f6/_U526f_U5716c.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/61/39/296139fa-9cf6-3f6c-6a8f-47f010d6ccf6/_U526f_U5716d.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/81/14/5c8114cd-e4cc-c892-0903-a57c3119daba/_U526f_U5716e.png/360x480bb.jpg"
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/85/61/418561b3-ed91-9842-b17f-bf7a58aa2016/_U9996_U56fe.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/f8/02/faf80234-da83-f140-56cd-b51d2561da6f/_U9996_U56fe_U6b63_U7248.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/89/4e/45894e9e-fc51-c363-957e-d41d9d217c2f/_U526f_U56fe1.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/b7/ac/16b7ac87-c92e-a8d4-6735-43937400c302/_U526f_U56fe2.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/41/6d/24416d13-1408-d63e-bfeb-64b5aabaf0c2/_U526f_U56fe-3.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/67/33/a7673385-a814-c994-79b6-790fe6534a5e/_U526f_U56fe4.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/97/21/6f97219e-45c2-66ec-c7c0-7a54f4602014/_U526f_U56fe5.png/360x480bb.jpg"
           ],
-          "description": "【少年新裝，隆重登場】\n一襲新裝，少年意氣上身！蕭瑟、司空千落聯動時裝登場，讓你的修仙造型更添俠氣。\n半夜撞鬼免驚，換裝闖蕩詭域，秀出你的江湖排場，神裝秘籍全歸你！\n\n\n【江湖入夢，詭域交鋒】\n當意氣風發的江湖少年邂逅午夜怪談，會擦出怎樣的火花？\n踏入全新聯動場景，挑戰專屬聯動精英怪，在陰陽交界之地，開啟一場奇遇與詭事交織的修仙冒險！\n\n【開局就送限定撞鬼套裝】\n時裝・撞鬼道袍： 人穿顯鬼氣，鬼見稱兄弟！直接打入鬼怪內部，鬼王見到都敬畏你！\n坐騎・半夜妖雞： 半夜雞雞一叫，鬼怪全部跑掉！\n神兵・暗劍難防： 專教你怎麼在背後捅鬼王一劍的夜戰利器！\n限定稱號・屍兄駕到： 全服鬼怪默認你為不好惹的狠角色，半夜逛秘境自帶超派氣場！\n\n【策略逆襲，越夜越爽的多維養成】\n修仙哪有固定套路？\n裝備打造、邪門功法感悟、經脈反向打通…… 超高自由度的養成系統。\n策略搭配你的撞鬼陣容，在午夜修仙界越級反殺。\n\n半夜怪事多，越夜越刺激！\n今晚，你還敢修仙嗎？\n\n※本遊戲依遊戲軟體分級管理辦法分類為：「輔 12 級」 十二歲以上之人始得使用。\n根據遊戲軟體分級管理辦法，遊戲部分情節涉及暴力、恐怖，應列為輔導十二歲級。\n※請注意遊戲時間，避免沉迷於遊戲。\n※本遊戲為免費遊戲，但遊戲內另提供購買虛擬遊戲幣、物品等付費服務，請依個人興趣及能力進行適度消費。\n※《半夜別修仙》由 EVOLENS TECHNOLOGY LIMITED. 研發由悦格科技有限公司代理。",
+          "description": "【半夜遇小倩，心動還是逃命？】\n《半夜別修仙》攜手經典電影《倩女幽魂》，展開限時聯動！聶小倩、寧采臣等經典人物齊聚怪談修仙界！\n當白衣倩影現身，書生與女鬼能否再續前緣？當神劍遇上枯藤，昔日對手又能否攜手迎敵？午夜鐘聲響起，這場人鬼奇遇等你親自揭曉！\n\n【四大聯動時裝，攜手共戰妖魔】\n四大聯動時裝上線！聶小倩「月下勾魂」、寧采臣「書生意氣」、樹妖姥姥「枯藤鎖魂」、燕赤霞「神劍伏魔」\n每套時裝都有專屬的技能，倆倆搭配還能激活雙倍技能效果！快來搭配限定時裝，在午夜修仙界展現你的最強實力！\n\n【蘭若寺夜行，經典場景再現】\n本次聯動特別打造《倩女幽魂》主題地圖與蘭若寺戰鬥場景，讓玩家親身踏入充滿怪談氣息的冒險世界。\n夜色越深，妖魔越是蠢蠢欲動。沿途擊敗怪物、累積修為，逐步深入蘭若寺，尋找聶小倩的身影。究竟這趟夜行會遇上什麼故事？\n\n【開局就送限定撞鬼套裝】\n時裝・撞鬼道袍： 人穿顯鬼氣，鬼見稱兄弟！直接打入鬼怪內部，鬼王見到都敬畏你！\n坐騎・半夜妖雞： 半夜雞雞一叫，鬼怪全部跑掉！\n神兵・暗劍難防： 專教你怎麼在背後捅鬼王一劍的夜戰利器！\n限定稱號・屍兄駕到： 全服鬼怪默認你為不好惹的狠角色，半夜逛秘境自帶超派氣場！\n\n※本遊戲依遊戲軟體分級管理辦法分類為：「輔 12 級」 十二歲以上之人始得使用。\n根據遊戲軟體分級管理辦法，遊戲部分情節涉及暴力、恐怖，應列為輔導十三歲級。\n※請注意遊戲時間，避免沉迷於遊戲。\n※本遊戲為免費遊戲，但遊戲內另提供購買虛擬遊戲幣、物品等付費服務，請依個人興趣及能力進行適度消費。\n※《半夜別修仙》由 EVOLENS TECHNOLOGY LIMITED. 研發由悦格科技有限公司代理。",
           "genre": "Games",
           "genres": [
             "遊戲",
@@ -4087,16 +4089,16 @@
           ],
           "developer": "Evolens Games",
           "seller": "EVOLENS TECHNOLOGY LIMITED",
-          "positioning": "一襲新裝，少年意氣上身！蕭瑟、司空千落聯動時裝登場，讓你的修仙造型更添俠氣。",
-          "slogan": "少年新裝，隆重登場",
+          "positioning": "半夜遇小倩，心動還是逃命？】",
+          "slogan": "半夜遇小倩，心動還是逃命？",
           "positioning_status": "store_description_excerpt",
           "slogan_status": "store_copy_excerpt_not_official",
-          "positioning_source": "https://apps.apple.com/tw/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%B0%91%E5%B9%B4%E6%AD%8C%E8%A1%8C%E8%81%AF%E5%8B%95/id6752377341?uo=2",
-          "slogan_source": "https://apps.apple.com/tw/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%B0%91%E5%B9%B4%E6%AD%8C%E8%A1%8C%E8%81%AF%E5%8B%95/id6752377341?uo=2",
+          "positioning_source": "https://apps.apple.com/tw/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%80%A9%E5%A5%B3%E5%B9%BD%E9%AD%82%E8%81%AF%E5%8B%95/id6752377341?uo=2",
+          "slogan_source": "https://apps.apple.com/tw/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%80%A9%E5%A5%B3%E5%B9%BD%E9%AD%82%E8%81%AF%E5%8B%95/id6752377341?uo=2",
           "release_date": "2026-09-21T07:00:00Z",
-          "version": "1.0.6",
+          "version": "1.0.7",
           "rating": 4.66058,
-          "rating_count": 28469
+          "rating_count": 28408
         },
         {
           "id": "6779167923",
@@ -4583,7 +4585,7 @@
           "release_date": "2025-08-08T07:00:00Z",
           "version": "0.19.0",
           "rating": 4.86595,
-          "rating_count": 9362
+          "rating_count": 9342
         },
         {
           "id": "6791394610",
@@ -4779,7 +4781,7 @@
           "slogan_source": "https://apps.apple.com/tw/app/arrowcube-3dpuzzle/id6760325543?uo=2",
           "release_date": "2026-03-13T07:00:00Z",
           "version": "1.8.0",
-          "rating": 4.69699,
+          "rating": 4.69678,
           "rating_count": 6716
         },
         {
@@ -4893,8 +4895,8 @@
           "slogan_source": "https://apps.apple.com/tw/app/%E8%B1%AA%E7%A5%9E%E5%A8%9B%E6%A8%82%E5%9F%8E/id1441199787?uo=2",
           "release_date": "2019-04-15T06:35:56Z",
           "version": "5.75",
-          "rating": 3.86642,
-          "rating_count": 8332
+          "rating": 3.86671,
+          "rating_count": 8328
         },
         {
           "id": "553834731",
@@ -5007,7 +5009,7 @@
           "release_date": "2016-10-13T05:05:35Z",
           "version": "1.64.1.14",
           "rating": 4.39347,
-          "rating_count": 773216
+          "rating_count": 773286
         },
         {
           "id": "6692615881",
@@ -5162,7 +5164,7 @@
           "slogan_source": "https://apps.apple.com/tw/app/%E5%AF%92%E9%9C%9C%E5%95%9F%E7%A4%BA%E9%8C%84/id6443575749?uo=2",
           "release_date": "2023-02-12T08:00:00Z",
           "version": "1.35.50",
-          "rating": 4.72537,
+          "rating": 4.72536,
           "rating_count": 109515
         },
         {
@@ -5170,31 +5172,31 @@
           "rank": 5,
           "title": "星城 - 老虎機、捕魚機、百家樂、推幣機",
           "publisher": "Wanin International Co. Ltd.",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/0d/aa/7b0daafb-37c1-0628-df57-473b4bfd719a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/32/9a/c7/329ac7e8-d071-5578-4f7e-711b3ba7228f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
           "url": "https://apps.apple.com/tw/app/%E6%98%9F%E5%9F%8E-%E8%80%81%E8%99%8E%E6%A9%9F-%E6%8D%95%E9%AD%9A%E6%A9%9F-%E7%99%BE%E5%AE%B6%E6%A8%82-%E6%8E%A8%E5%B9%A3%E6%A9%9F/id919043762?uo=4",
           "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/28/df/a228df54-caad-dd93-145a-a9504a72b438/ios_1290x2796.jpg/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/52/42/1e52429f-f38a-cef9-2ef1-3b7657ae8fba/iOS_1290x2796.jpg/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/63/37/1e63376c-1933-5329-9c0a-11f04a77608e/ios_1290x2796.jpg/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/97/7a/b7/977ab7fc-72d8-87ff-dd9c-297c66529cd7/ios_1290x2796.jpg/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/44/21/a4442105-fc0f-5549-8f8d-21f7a4e09d57/ios_1290x2796.jpg/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/9e/d7/089ed7e9-f385-97d7-a12f-82f55c4510ff/iOS_1290x2796.jpg/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/77/28/467728d0-cff0-47b4-11a9-601d3b0a8207/ios_1290x2796.jpg/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/ef/a6/b8efa6e7-7677-1482-d1fc-92ce2aa403d9/iOS_1290x2796.jpg/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/73/b1/dc73b176-dcf9-b561-a066-e9ea94a17aaa/ios_1290x2796.jpg/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/4a/00/274a004d-cb24-523f-2328-3fba8d5b5c26/_U963f_U5c3c_U746aios_1290x2796.jpg/320x480bb.jpg"
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/10/1d/ba101dfd-2e24-7657-629f-27d26f66fa54/ios_1290x2796.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/a4/a3/40a4a3b1-5dea-ac7d-ec2b-93184a1124f6/iOS_1290x2796.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/37/2e/f7/372ef754-725c-25c4-6945-0d83da8d093f/ios_1290x2796.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/3a/72/e83a72af-442c-7483-e148-2f044835074d/ios_1290x2796.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/d1/ee/49d1eebd-612b-38e5-0d90-eac63c524d76/ios_1290x2796.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/55/cb/ba55cb1f-3b37-50a4-44e8-27f0d8ffe1af/iOS_1290x2796.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/0c/64/c20c64f6-631d-74e0-ac68-6518faa4fdae/ios_1290x2796.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/ae/77/55ae77b6-0f0f-8a4b-4c37-82fdd48f3651/iOS_1290x2796.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/97/0c/24970c6f-88da-d19e-333d-f568b70ddfb4/ios_1290x2796.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/42/34/cd423422-abde-3e79-57bf-a5683f24b8a1/_U963f_U5c3c_U746aios_1290x2796.jpg/320x480bb.jpg"
           ],
           "ipad_screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/5a/b7/455ab7d3-9bed-335a-6409-ae189f0896e5/ios_2732x2048.jpg/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/4d/93/504d93d3-431b-b341-2f89-2f61aadf2357/ios_2732x2048.jpg/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9b/3a/ea/9b3aea39-abb9-3831-c7c1-9fa0a3d4ae3a/ios_2732x2048.jpg/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/5f/f2/9b5ff236-c997-6303-8ec2-b8aa1a99ff9e/iOS_2732x2048.jpg/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/dc/d7/b6dcd7a9-2b6e-5412-3e75-525a31091e0e/ios_2732x2048.jpg/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/ec/5d/33ec5d7c-3993-f615-8475-94251d4c20f9/iOS_2732x2048.jpg/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/4e/a4/234ea447-de56-a1a5-e8fc-f1489159dce6/ios_2732x2048.jpg/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/13/4e/f2134e3f-ff63-ae89-4091-dad14f272589/iOS_2732x2048.jpg/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/4e/e3/f84ee352-ee10-4470-43c1-46de367f4272/iOS_2732x2048.jpg/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/f5/56/6cf5560d-3524-50ec-a3b1-7145e96aa507/_U963f_U5c3c_U746aios_2732x2048.jpg/360x480bb.jpg"
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/41/ce/6041ce8d-0448-869b-24bd-835dddf5de90/ios_2732x2048.jpg/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/4a/62/674a623e-9736-3c8d-2d2b-2aeb6a026214/ios_2732x2048.jpg/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/d0/26/ded02648-18d9-8b18-4dd5-33f08ffd84b2/ios_2732x2048.jpg/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/03/90/a70390bd-521b-4487-dba1-d35b1df6aa8a/iOS_2732x2048.jpg/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/bd/c4/05bdc415-50e3-d751-a2fd-38b8b1742bc8/ios_2732x2048.jpg/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/3c/fa/cd3cfa82-5e5a-a563-7d8e-96b84bbb9380/iOS_2732x2048.jpg/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6d/63/ad/6d63ad14-75b6-302d-646e-8c6e48bde166/ios_2732x2048.jpg/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/cb/64/bbcb64fb-01d9-f6fc-f96b-83c0abcc6c03/iOS_2732x2048.jpg/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/cd/98/f8cd98dd-61ef-b63c-6cc9-6061a4fc072a/iOS_2732x2048.jpg/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/58/24/47582401-1f27-cae7-88c8-e818abf6eeef/_U963f_U5c3c_U746aios_2732x2048.jpg/360x480bb.jpg"
           ],
           "description": "● 超過百款老虎機，主題多樣任選\n神話、歷史、冒險、財寶等多樣主題，電影級華麗視覺動畫，帶你身歷其境，享受最震撼的遊戲體驗！\n\n●多元玩法，一站滿足\n多人捕魚機、幸運賓果、經典棋牌、好運刮卡、熱血格鬥等，隨時隨地想玩就玩，再短的空閒時間也能秒速上手、輕鬆解壓。\n\n● 百萬玩家的共同選擇\n高標準遊戲技術保障，數據公開透明，值得信賴玩得安心！\n\n立即下載星城，好玩好運現在就開始！\n\n-本軟體依《遊戲軟體分級管理辦法》分級為「限制級」,限18歲以上使用者使用。\n-本遊戲以成年人為主要訴求對象。\n-本遊戲不涉及現金交易賭博,亦不提供贏得現金或實體獎品的機會,僅供使用者娛樂之用。\n-使用者在本遊戲中的練習表現或成就,並不代表日後從事現金交易賭博也能獲得相同成果。\n\n※長時間連續遊玩可能導致沉迷,進而影響身心健康,請適度休息、合理安排遊戲時間。\n※遊戲內建商城,部分內容須另行購買遊戲點數方可使用;遊戲點數一經購買並兌換為遊戲幣後,不得以任何理由要求退換現金,請於購買前確認。\n※本遊戲內容涉及棋牌益智娛樂,性質純屬休閒娛樂,並非現金交易賭博,請勿於遊戲外進行任何非法遊戲幣交易。\n※活動獎項屬機率型贈品,消費者購買商品或參與活動,並不保證即可獲得特定獎項。",
           "genre": "Games",
@@ -5219,7 +5221,7 @@
           "positioning_source": "https://apps.apple.com/tw/app/%E6%98%9F%E5%9F%8E-%E8%80%81%E8%99%8E%E6%A9%9F-%E6%8D%95%E9%AD%9A%E6%A9%9F-%E7%99%BE%E5%AE%B6%E6%A8%82-%E6%8E%A8%E5%B9%A3%E6%A9%9F/id919043762?uo=2",
           "slogan_source": "https://apps.apple.com/tw/app/%E6%98%9F%E5%9F%8E-%E8%80%81%E8%99%8E%E6%A9%9F-%E6%8D%95%E9%AD%9A%E6%A9%9F-%E7%99%BE%E5%AE%B6%E6%A8%82-%E6%8E%A8%E5%B9%A3%E6%A9%9F/id919043762?uo=2",
           "release_date": "2015-03-10T02:37:42Z",
-          "version": "7.10",
+          "version": "7.11",
           "rating": 3.92619,
           "rating_count": 13833
         },
@@ -5270,7 +5272,7 @@
           "slogan_source": "https://apps.apple.com/tw/app/%E9%9B%B7%E9%9C%86%E6%88%B0%E6%A9%9F-%E9%9B%86%E7%B5%90/id6799903239?uo=2",
           "release_date": "2026-12-27T08:00:00Z",
           "version": "2.0.11",
-          "rating": 4.23404,
+          "rating": 3.87209,
           "rating_count": 172
         },
         {
@@ -5325,7 +5327,7 @@
           "release_date": "2021-01-06T08:00:00Z",
           "version": "2.0.10058",
           "rating": 4.31066,
-          "rating_count": 22212
+          "rating_count": 22217
         },
         {
           "id": "1623318294",
@@ -5625,7 +5627,7 @@
           "release_date": "2016-10-13T02:45:40Z",
           "version": "11.1.3",
           "rating": 4.13237,
-          "rating_count": 17471
+          "rating_count": 17474
         },
         {
           "id": "6503702666",
@@ -5830,7 +5832,7 @@
           "release_date": "2019-04-15T06:35:56Z",
           "version": "5.75",
           "rating": 3.86642,
-          "rating_count": 8328
+          "rating_count": 8332
         },
         {
           "id": "1339550728",
@@ -5995,7 +5997,7 @@
           "slogan_source": "https://apps.apple.com/tw/app/%E5%9A%A6%E5%92%95%E9%BA%BB%E5%B0%87-%E6%88%B0%E7%A5%9E%E8%B3%BD%E7%89%B9-%E6%9C%88%E5%85%94-%E9%9B%B7%E7%A5%9E%E4%B9%8B%E9%8C%98-%E9%BA%BB%E5%B0%87-%E9%AD%9A%E6%A9%9F-%E8%80%81%E8%99%8E%E6%A9%9F/id6449517782?uo=2",
           "release_date": "2023-07-28T07:00:00Z",
           "version": "2.07",
-          "rating": 3.90898,
+          "rating": 3.91142,
           "rating_count": 5690
         },
         {
@@ -6279,27 +6281,29 @@
         {
           "id": "6752377341",
           "rank": 27,
-          "title": "半夜別修仙 - 少年歌行聯動",
+          "title": "半夜別修仙 - 倩女幽魂聯動",
           "publisher": "Evolens Games",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/9b/e0/349be00e-893c-534a-60fc-5c0617364c0d/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
-          "url": "https://apps.apple.com/tw/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%B0%91%E5%B9%B4%E6%AD%8C%E8%A1%8C%E8%81%AF%E5%8B%95/id6752377341?uo=4",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/91/98/b791986f-5298-35e7-93e6-68b80450583b/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+          "url": "https://apps.apple.com/tw/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%80%A9%E5%A5%B3%E5%B9%BD%E9%AD%82%E8%81%AF%E5%8B%95/id6752377341?uo=4",
           "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/57/10/c2571012-3132-fa23-11ae-0120192fce68/_U9996_U56fe.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/2c/b5/592cb5c7-38c1-8c02-81d3-58502ee9c860/01.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/d0/f2/24d0f249-4ba1-b858-7c21-0187de638d14/02.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/19/6f/73196f58-94ea-2929-2dcc-a9951c0dfd12/03.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/f9/38/9df938bb-05b9-e01a-499a-1502c07d5156/04.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/62/86/be6286d4-7699-dd27-80cc-467f6b178fc6/05.png/320x480bb.jpg"
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/0f/40/9e0f4019-e33c-7c80-4299-b1e19003682a/_U9996_U56fe.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/d6/7e/bbd67e35-4c0c-625b-f267-11c1d175935b/1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/04/10/f8041092-d1d1-18c7-bcb5-891605cc6568/_U526f_U56fe1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/c2/2f/fec22fad-ae12-9373-859e-18c1d620f575/_U526f_U56fe2.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/6f/6d/3f6f6d9c-7d23-2805-6f4d-ebe34e6cc06f/_U526f_U56fe-3.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/c1/e6/b6c1e6ac-2dce-e078-31c2-2ae47311b8eb/_U526f_U56fe4.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/89/4c/a8/894ca86b-373b-c208-6542-2ee588f04f5e/_U526f_U56fe5.png/320x480bb.jpg"
           ],
           "ipad_screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/93/05/7d93059c-c952-6584-0c27-5af6718c5f36/_U9996_U56fe.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/e8/fc/82e8fc69-3845-6e1f-56bd-e91a81db3453/_U526f_U5716a.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/39/ba/0539babd-2223-9c67-8b0a-b11c8683f04a/_U526f_U5716b.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/c2/98/12c2987b-9898-4763-7dc6-3845e75cf3f6/_U526f_U5716c.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/61/39/296139fa-9cf6-3f6c-6a8f-47f010d6ccf6/_U526f_U5716d.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/81/14/5c8114cd-e4cc-c892-0903-a57c3119daba/_U526f_U5716e.png/360x480bb.jpg"
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/85/61/418561b3-ed91-9842-b17f-bf7a58aa2016/_U9996_U56fe.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/f8/02/faf80234-da83-f140-56cd-b51d2561da6f/_U9996_U56fe_U6b63_U7248.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/89/4e/45894e9e-fc51-c363-957e-d41d9d217c2f/_U526f_U56fe1.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/b7/ac/16b7ac87-c92e-a8d4-6735-43937400c302/_U526f_U56fe2.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/41/6d/24416d13-1408-d63e-bfeb-64b5aabaf0c2/_U526f_U56fe-3.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/67/33/a7673385-a814-c994-79b6-790fe6534a5e/_U526f_U56fe4.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/97/21/6f97219e-45c2-66ec-c7c0-7a54f4602014/_U526f_U56fe5.png/360x480bb.jpg"
           ],
-          "description": "【少年新裝，隆重登場】\n一襲新裝，少年意氣上身！蕭瑟、司空千落聯動時裝登場，讓你的修仙造型更添俠氣。\n半夜撞鬼免驚，換裝闖蕩詭域，秀出你的江湖排場，神裝秘籍全歸你！\n\n\n【江湖入夢，詭域交鋒】\n當意氣風發的江湖少年邂逅午夜怪談，會擦出怎樣的火花？\n踏入全新聯動場景，挑戰專屬聯動精英怪，在陰陽交界之地，開啟一場奇遇與詭事交織的修仙冒險！\n\n【開局就送限定撞鬼套裝】\n時裝・撞鬼道袍： 人穿顯鬼氣，鬼見稱兄弟！直接打入鬼怪內部，鬼王見到都敬畏你！\n坐騎・半夜妖雞： 半夜雞雞一叫，鬼怪全部跑掉！\n神兵・暗劍難防： 專教你怎麼在背後捅鬼王一劍的夜戰利器！\n限定稱號・屍兄駕到： 全服鬼怪默認你為不好惹的狠角色，半夜逛秘境自帶超派氣場！\n\n【策略逆襲，越夜越爽的多維養成】\n修仙哪有固定套路？\n裝備打造、邪門功法感悟、經脈反向打通…… 超高自由度的養成系統。\n策略搭配你的撞鬼陣容，在午夜修仙界越級反殺。\n\n半夜怪事多，越夜越刺激！\n今晚，你還敢修仙嗎？\n\n※本遊戲依遊戲軟體分級管理辦法分類為：「輔 12 級」 十二歲以上之人始得使用。\n根據遊戲軟體分級管理辦法，遊戲部分情節涉及暴力、恐怖，應列為輔導十二歲級。\n※請注意遊戲時間，避免沉迷於遊戲。\n※本遊戲為免費遊戲，但遊戲內另提供購買虛擬遊戲幣、物品等付費服務，請依個人興趣及能力進行適度消費。\n※《半夜別修仙》由 EVOLENS TECHNOLOGY LIMITED. 研發由悦格科技有限公司代理。",
+          "description": "【半夜遇小倩，心動還是逃命？】\n《半夜別修仙》攜手經典電影《倩女幽魂》，展開限時聯動！聶小倩、寧采臣等經典人物齊聚怪談修仙界！\n當白衣倩影現身，書生與女鬼能否再續前緣？當神劍遇上枯藤，昔日對手又能否攜手迎敵？午夜鐘聲響起，這場人鬼奇遇等你親自揭曉！\n\n【四大聯動時裝，攜手共戰妖魔】\n四大聯動時裝上線！聶小倩「月下勾魂」、寧采臣「書生意氣」、樹妖姥姥「枯藤鎖魂」、燕赤霞「神劍伏魔」\n每套時裝都有專屬的技能，倆倆搭配還能激活雙倍技能效果！快來搭配限定時裝，在午夜修仙界展現你的最強實力！\n\n【蘭若寺夜行，經典場景再現】\n本次聯動特別打造《倩女幽魂》主題地圖與蘭若寺戰鬥場景，讓玩家親身踏入充滿怪談氣息的冒險世界。\n夜色越深，妖魔越是蠢蠢欲動。沿途擊敗怪物、累積修為，逐步深入蘭若寺，尋找聶小倩的身影。究竟這趟夜行會遇上什麼故事？\n\n【開局就送限定撞鬼套裝】\n時裝・撞鬼道袍： 人穿顯鬼氣，鬼見稱兄弟！直接打入鬼怪內部，鬼王見到都敬畏你！\n坐騎・半夜妖雞： 半夜雞雞一叫，鬼怪全部跑掉！\n神兵・暗劍難防： 專教你怎麼在背後捅鬼王一劍的夜戰利器！\n限定稱號・屍兄駕到： 全服鬼怪默認你為不好惹的狠角色，半夜逛秘境自帶超派氣場！\n\n※本遊戲依遊戲軟體分級管理辦法分類為：「輔 12 級」 十二歲以上之人始得使用。\n根據遊戲軟體分級管理辦法，遊戲部分情節涉及暴力、恐怖，應列為輔導十三歲級。\n※請注意遊戲時間，避免沉迷於遊戲。\n※本遊戲為免費遊戲，但遊戲內另提供購買虛擬遊戲幣、物品等付費服務，請依個人興趣及能力進行適度消費。\n※《半夜別修仙》由 EVOLENS TECHNOLOGY LIMITED. 研發由悦格科技有限公司代理。",
           "genre": "Games",
           "genres": [
             "遊戲",
@@ -6315,14 +6319,14 @@
           ],
           "developer": "Evolens Games",
           "seller": "EVOLENS TECHNOLOGY LIMITED",
-          "positioning": "一襲新裝，少年意氣上身！蕭瑟、司空千落聯動時裝登場，讓你的修仙造型更添俠氣。",
-          "slogan": "少年新裝，隆重登場",
+          "positioning": "半夜遇小倩，心動還是逃命？】",
+          "slogan": "半夜遇小倩，心動還是逃命？",
           "positioning_status": "store_description_excerpt",
           "slogan_status": "store_copy_excerpt_not_official",
-          "positioning_source": "https://apps.apple.com/tw/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%B0%91%E5%B9%B4%E6%AD%8C%E8%A1%8C%E8%81%AF%E5%8B%95/id6752377341?uo=2",
-          "slogan_source": "https://apps.apple.com/tw/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%B0%91%E5%B9%B4%E6%AD%8C%E8%A1%8C%E8%81%AF%E5%8B%95/id6752377341?uo=2",
+          "positioning_source": "https://apps.apple.com/tw/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%80%A9%E5%A5%B3%E5%B9%BD%E9%AD%82%E8%81%AF%E5%8B%95/id6752377341?uo=2",
+          "slogan_source": "https://apps.apple.com/tw/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%80%A9%E5%A5%B3%E5%B9%BD%E9%AD%82%E8%81%AF%E5%8B%95/id6752377341?uo=2",
           "release_date": "2026-09-21T07:00:00Z",
-          "version": "1.0.6",
+          "version": "1.0.7",
           "rating": 4.66058,
           "rating_count": 28469
         },
@@ -6983,7 +6987,7 @@
           "slogan_source": "https://apps.apple.com/tw/app/royal-match/id1482155847?uo=2",
           "release_date": "2021-02-25T08:00:00Z",
           "version": "41841",
-          "rating": 4.75756,
+          "rating": 4.75731,
           "rating_count": 91439
         },
         {
@@ -7251,7 +7255,7 @@
           "release_date": "2016-02-27T09:03:20Z",
           "version": "1.1.278",
           "rating": 4.6435,
-          "rating_count": 26746
+          "rating_count": 26741
         },
         {
           "id": "6503272652",
@@ -7349,7 +7353,7 @@
           "release_date": "2015-01-17T01:29:21Z",
           "version": "3.149",
           "rating": 4.56182,
-          "rating_count": 19221
+          "rating_count": 19208
         },
         {
           "id": "6795829020",
@@ -7452,7 +7456,7 @@
           "slogan_source": "https://apps.apple.com/tw/app/pubg-mobile-%E7%B5%95%E5%9C%B0%E6%B1%82%E7%94%9Fm/id1453363650?uo=2",
           "release_date": "2019-05-01T07:00:00Z",
           "version": "4.7.0",
-          "rating": 4.18201,
+          "rating": 4.18199,
           "rating_count": 89841
         },
         {
@@ -7597,7 +7601,7 @@
           "release_date": "2026-09-21T07:00:00Z",
           "version": "1.4.0",
           "rating": 4.21081,
-          "rating_count": 1129
+          "rating_count": 1117
         },
         {
           "id": "6805286477",
@@ -7833,7 +7837,7 @@
           "slogan_source": "https://apps.apple.com/tw/app/%E5%8E%9F%E7%A5%9E/id1517783697?uo=2",
           "release_date": "2020-09-26T07:00:00Z",
           "version": "7.3.0",
-          "rating": 4.44122,
+          "rating": 4.44132,
           "rating_count": 81552
         },
         {
@@ -8110,7 +8114,7 @@
           "slogan_source": "https://apps.apple.com/tw/app/%E4%B8%96%E7%95%8C%E4%B9%8B%E5%A4%96/id6760813873?uo=2",
           "release_date": "2026-07-06T07:00:00Z",
           "version": "1.3.4",
-          "rating": 4.11728,
+          "rating": 4.11765,
           "rating_count": 324
         },
         {
@@ -8496,7 +8500,7 @@
           "release_date": "2020-12-06T08:00:00Z",
           "version": "2813",
           "rating": 3.46805,
-          "rating_count": 44008
+          "rating_count": 44006
         },
         {
           "id": "1229016807",
@@ -8646,7 +8650,7 @@
           "release_date": "2018-08-01T15:53:17Z",
           "version": "2.470.5857",
           "rating": 4.46047,
-          "rating_count": 97511
+          "rating_count": 97508
         },
         {
           "id": "1582983486",
@@ -8694,7 +8698,7 @@
           "slogan_source": "https://apps.apple.com/tw/app/%E5%A5%A7%E4%B8%81-%E7%A5%9E%E5%8F%9B/id1582983486?uo=2",
           "release_date": "2022-03-27T07:00:00Z",
           "version": "1.52.1",
-          "rating": 4.19479,
+          "rating": 4.19482,
           "rating_count": 19185
         },
         {
@@ -8796,7 +8800,7 @@
           "slogan_source": "https://apps.apple.com/tw/app/%E5%8B%9D%E5%88%A9%E5%A5%B3%E7%A5%9E-%E5%A6%AE%E5%A7%AC/id1630883882?uo=2",
           "release_date": "2022-11-02T07:00:00Z",
           "version": "155.6(11)",
-          "rating": 4.60442,
+          "rating": 4.60426,
           "rating_count": 34413
         },
         {
@@ -9198,7 +9202,7 @@
           "release_date": "2026-11-16T08:00:00Z",
           "version": "1.00.03",
           "rating": 4.60161,
-          "rating_count": 4955
+          "rating_count": 4932
         },
         {
           "id": "850251209",
@@ -9443,7 +9447,7 @@
           "release_date": "2024-04-09T07:00:00Z",
           "version": "1.0.19",
           "rating": 4.72666,
-          "rating_count": 48891
+          "rating_count": 48867
         },
         {
           "id": "6790720778",
@@ -9583,7 +9587,7 @@
           "slogan_source": "https://apps.apple.com/tw/app/dark-war-survival/id6670441558?uo=2",
           "release_date": "2024-10-23T07:00:00Z",
           "version": "1.250.677",
-          "rating": 4.72832,
+          "rating": 4.72822,
           "rating_count": 20654
         },
         {
@@ -9635,7 +9639,7 @@
           "slogan_source": "https://apps.apple.com/tw/app/%E6%B1%BA%E5%8B%9D%E6%99%82%E5%88%BB-mobile-garena/id1465688043?uo=2",
           "release_date": "2019-09-29T07:00:00Z",
           "version": "1.6.59",
-          "rating": 4.14104,
+          "rating": 4.14097,
           "rating_count": 66095
         },
         {
@@ -9681,7 +9685,7 @@
           "slogan_source": "https://apps.apple.com/tw/app/mlb-%E5%88%B6%E5%8B%9D%E6%99%82%E5%88%BB-27/id6462846417?uo=2",
           "release_date": "2024-06-12T07:00:00Z",
           "version": "3.0.700",
-          "rating": 4.80021,
+          "rating": 4.80002,
           "rating_count": 5831
         },
         {
@@ -11005,27 +11009,29 @@
         {
           "id": "6752377341",
           "rank": 22,
-          "title": "半夜別修仙 - 少年歌行聯動",
+          "title": "半夜別修仙 - 倩女幽魂聯動",
           "publisher": "Evolens Games",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/9b/e0/349be00e-893c-534a-60fc-5c0617364c0d/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
-          "url": "https://apps.apple.com/hk/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%B0%91%E5%B9%B4%E6%AD%8C%E8%A1%8C%E8%81%AF%E5%8B%95/id6752377341?uo=4",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/91/98/b791986f-5298-35e7-93e6-68b80450583b/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+          "url": "https://apps.apple.com/hk/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%80%A9%E5%A5%B3%E5%B9%BD%E9%AD%82%E8%81%AF%E5%8B%95/id6752377341?uo=4",
           "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/57/10/c2571012-3132-fa23-11ae-0120192fce68/_U9996_U56fe.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/2c/b5/592cb5c7-38c1-8c02-81d3-58502ee9c860/01.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/d0/f2/24d0f249-4ba1-b858-7c21-0187de638d14/02.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/19/6f/73196f58-94ea-2929-2dcc-a9951c0dfd12/03.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/f9/38/9df938bb-05b9-e01a-499a-1502c07d5156/04.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/62/86/be6286d4-7699-dd27-80cc-467f6b178fc6/05.png/320x480bb.jpg"
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/0f/40/9e0f4019-e33c-7c80-4299-b1e19003682a/_U9996_U56fe.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/d6/7e/bbd67e35-4c0c-625b-f267-11c1d175935b/1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/04/10/f8041092-d1d1-18c7-bcb5-891605cc6568/_U526f_U56fe1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/c2/2f/fec22fad-ae12-9373-859e-18c1d620f575/_U526f_U56fe2.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/6f/6d/3f6f6d9c-7d23-2805-6f4d-ebe34e6cc06f/_U526f_U56fe-3.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/c1/e6/b6c1e6ac-2dce-e078-31c2-2ae47311b8eb/_U526f_U56fe4.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/89/4c/a8/894ca86b-373b-c208-6542-2ee588f04f5e/_U526f_U56fe5.png/320x480bb.jpg"
           ],
           "ipad_screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/93/05/7d93059c-c952-6584-0c27-5af6718c5f36/_U9996_U56fe.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/e8/fc/82e8fc69-3845-6e1f-56bd-e91a81db3453/_U526f_U5716a.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/39/ba/0539babd-2223-9c67-8b0a-b11c8683f04a/_U526f_U5716b.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/c2/98/12c2987b-9898-4763-7dc6-3845e75cf3f6/_U526f_U5716c.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/61/39/296139fa-9cf6-3f6c-6a8f-47f010d6ccf6/_U526f_U5716d.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/81/14/5c8114cd-e4cc-c892-0903-a57c3119daba/_U526f_U5716e.png/360x480bb.jpg"
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/85/61/418561b3-ed91-9842-b17f-bf7a58aa2016/_U9996_U56fe.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/f8/02/faf80234-da83-f140-56cd-b51d2561da6f/_U9996_U56fe_U6b63_U7248.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/89/4e/45894e9e-fc51-c363-957e-d41d9d217c2f/_U526f_U56fe1.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/b7/ac/16b7ac87-c92e-a8d4-6735-43937400c302/_U526f_U56fe2.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/41/6d/24416d13-1408-d63e-bfeb-64b5aabaf0c2/_U526f_U56fe-3.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/67/33/a7673385-a814-c994-79b6-790fe6534a5e/_U526f_U56fe4.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/97/21/6f97219e-45c2-66ec-c7c0-7a54f4602014/_U526f_U56fe5.png/360x480bb.jpg"
           ],
-          "description": "【少年新裝，隆重登場】\n一襲新裝，少年意氣上身！蕭瑟、司空千落聯動時裝登場，讓你的修仙造型更添俠氣。\n半夜撞鬼免驚，換裝闖蕩詭域，秀出你的江湖排場，神裝秘籍全歸你！\n\n\n【江湖入夢，詭域交鋒】\n當意氣風發的江湖少年邂逅午夜怪談，會擦出怎樣的火花？\n踏入全新聯動場景，挑戰專屬聯動精英怪，在陰陽交界之地，開啟一場奇遇與詭事交織的修仙冒險！\n\n【開局就送限定撞鬼套裝】\n時裝・撞鬼道袍： 人穿顯鬼氣，鬼見稱兄弟！直接打入鬼怪內部，鬼王見到都敬畏你！\n坐騎・半夜妖雞： 半夜雞雞一叫，鬼怪全部跑掉！\n神兵・暗劍難防： 專教你怎麼在背後捅鬼王一劍的夜戰利器！\n限定稱號・屍兄駕到： 全服鬼怪默認你為不好惹的狠角色，半夜逛秘境自帶超派氣場！\n\n【策略逆襲，越夜越爽的多維養成】\n修仙哪有固定套路？\n裝備打造、邪門功法感悟、經脈反向打通…… 超高自由度的養成系統。\n策略搭配你的撞鬼陣容，在午夜修仙界越級反殺。\n\n半夜怪事多，越夜越刺激！\n今晚，你還敢修仙嗎？\n\n※本遊戲依遊戲軟體分級管理辦法分類為：「輔 12 級」 十二歲以上之人始得使用。\n根據遊戲軟體分級管理辦法，遊戲部分情節涉及暴力、恐怖，應列為輔導十二歲級。\n※請注意遊戲時間，避免沉迷於遊戲。\n※本遊戲為免費遊戲，但遊戲內另提供購買虛擬遊戲幣、物品等付費服務，請依個人興趣及能力進行適度消費。\n※《半夜別修仙》由 EVOLENS TECHNOLOGY LIMITED. 研發由悦格科技有限公司代理。",
+          "description": "【半夜遇小倩，心動還是逃命？】\n《半夜別修仙》攜手經典電影《倩女幽魂》，展開限時聯動！聶小倩、寧采臣等經典人物齊聚怪談修仙界！\n當白衣倩影現身，書生與女鬼能否再續前緣？當神劍遇上枯藤，昔日對手又能否攜手迎敵？午夜鐘聲響起，這場人鬼奇遇等你親自揭曉！\n\n【四大聯動時裝，攜手共戰妖魔】\n四大聯動時裝上線！聶小倩「月下勾魂」、寧采臣「書生意氣」、樹妖姥姥「枯藤鎖魂」、燕赤霞「神劍伏魔」\n每套時裝都有專屬的技能，倆倆搭配還能激活雙倍技能效果！快來搭配限定時裝，在午夜修仙界展現你的最強實力！\n\n【蘭若寺夜行，經典場景再現】\n本次聯動特別打造《倩女幽魂》主題地圖與蘭若寺戰鬥場景，讓玩家親身踏入充滿怪談氣息的冒險世界。\n夜色越深，妖魔越是蠢蠢欲動。沿途擊敗怪物、累積修為，逐步深入蘭若寺，尋找聶小倩的身影。究竟這趟夜行會遇上什麼故事？\n\n【開局就送限定撞鬼套裝】\n時裝・撞鬼道袍： 人穿顯鬼氣，鬼見稱兄弟！直接打入鬼怪內部，鬼王見到都敬畏你！\n坐騎・半夜妖雞： 半夜雞雞一叫，鬼怪全部跑掉！\n神兵・暗劍難防： 專教你怎麼在背後捅鬼王一劍的夜戰利器！\n限定稱號・屍兄駕到： 全服鬼怪默認你為不好惹的狠角色，半夜逛秘境自帶超派氣場！\n\n※本遊戲依遊戲軟體分級管理辦法分類為：「輔 12 級」 十二歲以上之人始得使用。\n根據遊戲軟體分級管理辦法，遊戲部分情節涉及暴力、恐怖，應列為輔導十三歲級。\n※請注意遊戲時間，避免沉迷於遊戲。\n※本遊戲為免費遊戲，但遊戲內另提供購買虛擬遊戲幣、物品等付費服務，請依個人興趣及能力進行適度消費。\n※《半夜別修仙》由 EVOLENS TECHNOLOGY LIMITED. 研發由悦格科技有限公司代理。",
           "genre": "Games",
           "genres": [
             "遊戲",
@@ -11041,14 +11047,14 @@
           ],
           "developer": "Evolens Games",
           "seller": "EVOLENS TECHNOLOGY LIMITED",
-          "positioning": "一襲新裝，少年意氣上身！蕭瑟、司空千落聯動時裝登場，讓你的修仙造型更添俠氣。",
-          "slogan": "少年新裝，隆重登場",
+          "positioning": "半夜遇小倩，心動還是逃命？】",
+          "slogan": "半夜遇小倩，心動還是逃命？",
           "positioning_status": "store_description_excerpt",
           "slogan_status": "store_copy_excerpt_not_official",
-          "positioning_source": "https://apps.apple.com/hk/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%B0%91%E5%B9%B4%E6%AD%8C%E8%A1%8C%E8%81%AF%E5%8B%95/id6752377341?uo=2",
-          "slogan_source": "https://apps.apple.com/hk/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%B0%91%E5%B9%B4%E6%AD%8C%E8%A1%8C%E8%81%AF%E5%8B%95/id6752377341?uo=2",
+          "positioning_source": "https://apps.apple.com/hk/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%80%A9%E5%A5%B3%E5%B9%BD%E9%AD%82%E8%81%AF%E5%8B%95/id6752377341?uo=2",
+          "slogan_source": "https://apps.apple.com/hk/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%80%A9%E5%A5%B3%E5%B9%BD%E9%AD%82%E8%81%AF%E5%8B%95/id6752377341?uo=2",
           "release_date": "2026-09-21T07:00:00Z",
-          "version": "1.0.6",
+          "version": "1.0.7",
           "rating": 4.46582,
           "rating_count": 3145
         },
@@ -12031,7 +12037,7 @@
           "slogan_source": "https://apps.apple.com/hk/app/%E5%B0%81%E9%AD%94%E9%81%93%E5%A3%AB-%E9%AC%BC%E9%8E%AE%E6%91%B8%E9%87%91/id6771696060?uo=2",
           "release_date": "2026-12-21T08:00:00Z",
           "version": "1.3.94",
-          "rating": 4.69766,
+          "rating": 4.93548,
           "rating_count": 43
         },
         {
@@ -12177,7 +12183,7 @@
           "release_date": "2024-09-03T07:00:00Z",
           "version": "4.000",
           "rating": 4.71237,
-          "rating_count": 286
+          "rating_count": 299
         },
         {
           "id": "6749519929",
@@ -12318,7 +12324,7 @@
           "slogan_source": "https://apps.apple.com/hk/app/%E5%B7%A1%E5%A4%A2%E5%B0%91%E5%A5%B3/id6755575756?uo=2",
           "release_date": "2026-02-05T08:00:00Z",
           "version": "1.0.6",
-          "rating": 4.3,
+          "rating": 4.29167,
           "rating_count": 72
         },
         {
@@ -12375,7 +12381,7 @@
           "release_date": "2018-07-29T22:10:47Z",
           "version": "1.21.3",
           "rating": 4.68282,
-          "rating_count": 15392
+          "rating_count": 15378
         },
         {
           "id": "6755455500",
@@ -12531,7 +12537,7 @@
           "release_date": "2025-11-18T08:00:00Z",
           "version": "1.0.10027",
           "rating": 4.59325,
-          "rating_count": 1301
+          "rating_count": 1303
         },
         {
           "id": "1586304393",
@@ -12585,7 +12591,7 @@
           "release_date": "2021-10-21T07:00:00Z",
           "version": "2.18.0",
           "rating": 4.64002,
-          "rating_count": 1964
+          "rating_count": 1951
         },
         {
           "id": "329218549",
@@ -12643,7 +12649,7 @@
           "release_date": "2009-10-29T03:18:55Z",
           "version": "4.10.46",
           "rating": 4.73578,
-          "rating_count": 8947
+          "rating_count": 8903
         },
         {
           "id": "1606549505",
@@ -12688,7 +12694,7 @@
           "slogan_source": "https://apps.apple.com/hk/app/royal-kingdom/id1606549505?uo=2",
           "release_date": "2024-11-21T08:00:00Z",
           "version": "36799",
-          "rating": 4.62765,
+          "rating": 4.62826,
           "rating_count": 11785
         },
         {
@@ -12744,7 +12750,7 @@
           "slogan_source": "https://apps.apple.com/hk/app/%E4%B8%8D%E7%94%A8%E7%B6%B2%E8%B7%AF%E7%9A%84%E9%81%8A%E6%88%B2-%E7%84%A1%E7%B6%B2%E8%B7%AF%E9%81%8A%E6%88%B2-%E9%9B%A2%E7%B7%9A-%E9%81%8A%E6%88%B2-%E7%84%A1%E7%B6%B2%E9%81%8A%E6%88%B2/id6448104157?uo=2",
           "release_date": "2023-08-08T07:00:00Z",
           "version": "3.18.1",
-          "rating": 4.80288,
+          "rating": 4.80204,
           "rating_count": 12235
         },
         {
@@ -12844,7 +12850,7 @@
           "slogan_source": "https://apps.apple.com/hk/app/%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F-%E7%B4%93%E5%A3%93%E5%B0%8F%E9%A3%9F%E5%A0%82/id6849721084?uo=2",
           "release_date": "2026-12-21T08:00:00Z",
           "version": "1.6",
-          "rating": 4.33333,
+          "rating": 5,
           "rating_count": 6
         },
         {
@@ -12891,7 +12897,7 @@
           "release_date": "2018-09-01T19:54:13Z",
           "version": "4.44.1",
           "rating": 4.44109,
-          "rating_count": 16663
+          "rating_count": 16572
         },
         {
           "id": "6827625381",
@@ -13037,7 +13043,7 @@
           "slogan_source": "https://apps.apple.com/hk/app/pubg-mobile/id1330123889?uo=2",
           "release_date": "2018-03-19T17:13:23Z",
           "version": "4.7.0",
-          "rating": 4.24834,
+          "rating": 4.24824,
           "rating_count": 62870
         },
         {
@@ -13492,7 +13498,7 @@
           "slogan_source": "https://apps.apple.com/hk/app/travel-sort-color-match/id6751308308?uo=2",
           "release_date": "2026-01-26T08:00:00Z",
           "version": "1.69.0",
-          "rating": 4.58537,
+          "rating": 4.59524,
           "rating_count": 84
         },
         {
@@ -13598,7 +13604,7 @@
           "slogan_source": "https://apps.apple.com/hk/app/tricky-puzzle-2-%E8%85%A6%E5%8A%9B%E6%B8%AC%E9%A9%97/id6761100469?uo=2",
           "release_date": "2026-03-25T07:00:00Z",
           "version": "1.3.6",
-          "rating": 4.61972,
+          "rating": 4.61606,
           "rating_count": 224
         },
         {
@@ -13689,7 +13695,7 @@
           "release_date": "2016-11-22T09:19:46Z",
           "version": "26.8.1",
           "rating": 4.58946,
-          "rating_count": 19065
+          "rating_count": 19054
         },
         {
           "id": "6756482832",
@@ -13742,7 +13748,7 @@
           "slogan_source": "https://apps.apple.com/hk/app/brain-puzzle-3-crazy-mind/id6756482832?uo=2",
           "release_date": "2025-12-20T08:00:00Z",
           "version": "1.1.7",
-          "rating": 4.42928,
+          "rating": 4.43166,
           "rating_count": 1017
         },
         {
@@ -13939,7 +13945,7 @@
           "slogan_source": "https://apps.apple.com/hk/app/top-force-%E6%9C%80%E5%BC%B7%E7%B5%B1%E5%B8%A5/id6761893238?uo=2",
           "release_date": "2026-07-30T07:00:00Z",
           "version": "3.5.6",
-          "rating": 4.82734,
+          "rating": 4.82609,
           "rating_count": 556
         },
         {
@@ -14038,7 +14044,7 @@
           "release_date": "2026-07-07T07:00:00Z",
           "version": "1.2.0",
           "rating": 4.41859,
-          "rating_count": 43
+          "rating_count": 42
         },
         {
           "id": "1229016807",
@@ -14136,7 +14142,7 @@
           "release_date": "2026-12-10T08:00:00Z",
           "version": "1.0.2",
           "rating": 3.22867,
-          "rating_count": 281
+          "rating_count": 293
         },
         {
           "id": "1635361634",
@@ -14183,7 +14189,7 @@
           "slogan_source": "https://apps.apple.com/hk/app/%E8%A3%81%E6%B1%BA-%E5%A2%AE%E5%A4%A9%E4%BD%BF-%E9%9D%88%E8%9B%87%E7%89%B9%E5%88%A5%E7%AF%87-%E9%83%AD%E6%9B%B8%E7%91%A4%E5%82%BE%E6%83%85%E4%BB%A3%E8%A8%80/id1635361634?uo=2",
           "release_date": "2022-12-28T08:00:00Z",
           "version": "1.6.0",
-          "rating": 4.22253,
+          "rating": 4.22572,
           "rating_count": 731
         },
         {
@@ -14236,7 +14242,7 @@
           "release_date": "2022-12-05T08:00:00Z",
           "version": "1.35.50",
           "rating": 4.65848,
-          "rating_count": 20706
+          "rating_count": 20717
         },
         {
           "id": "6795026490",
@@ -14339,7 +14345,7 @@
           "slogan_source": "https://apps.apple.com/hk/app/%E9%BA%BB%E5%B0%87%E6%98%8E%E6%98%9F3%E7%BC%BA1/id501306812?uo=2",
           "release_date": "2012-04-05T06:55:54Z",
           "version": "6.9.176",
-          "rating": 4.55007,
+          "rating": 4.54976,
           "rating_count": 6021
         },
         {
@@ -14384,7 +14390,7 @@
           "release_date": "2026-12-17T08:00:00Z",
           "version": "1.0.6",
           "rating": 4.85714,
-          "rating_count": 14
+          "rating_count": 9
         },
         {
           "id": "1465731199",
@@ -14437,7 +14443,7 @@
           "slogan_source": "https://apps.apple.com/hk/app/2-player-games-offline-games/id1465731199?uo=2",
           "release_date": "2019-05-31T00:26:06Z",
           "version": "7.22.3",
-          "rating": 4.75872,
+          "rating": 4.75894,
           "rating_count": 8857
         },
         {
@@ -14542,7 +14548,7 @@
           "release_date": "2026-10-25T07:00:00Z",
           "version": "1.2.2",
           "rating": 4.53749,
-          "rating_count": 240
+          "rating_count": 230
         },
         {
           "id": "6826134705",
@@ -14636,7 +14642,7 @@
           "release_date": "2025-02-22T08:00:00Z",
           "version": "1.15.26",
           "rating": 4.64782,
-          "rating_count": 9580
+          "rating_count": 9586
         },
         {
           "id": "1546055730",
@@ -14689,8 +14695,8 @@
           "slogan_source": "https://apps.apple.com/hk/app/legendale-island-of-adventure/id1546055730?uo=2",
           "release_date": "2024-05-23T07:00:00Z",
           "version": "0.63.2",
-          "rating": 4.59375,
-          "rating_count": 128
+          "rating": 4.58399,
+          "rating_count": 125
         },
         {
           "id": "1105855019",
@@ -14744,7 +14750,7 @@
           "release_date": "2016-08-25T04:13:46Z",
           "version": "10.1.5",
           "rating": 4.66403,
-          "rating_count": 36524
+          "rating_count": 36530
         },
         {
           "id": "893677096",
@@ -14946,7 +14952,7 @@
           "release_date": "2026-10-29T07:00:00Z",
           "version": "1.2.0",
           "rating": 4.47068,
-          "rating_count": 614
+          "rating_count": 597
         }
       ],
       "free_status": "ok",
@@ -15003,7 +15009,7 @@
           "release_date": "2025-04-14T07:00:00Z",
           "version": "2.9.0",
           "rating": 4.77222,
-          "rating_count": 20252
+          "rating_count": 20250
         },
         {
           "id": "1524786691",
@@ -15406,7 +15412,7 @@
           "slogan_source": "https://apps.apple.com/hk/app/%E7%B3%96%E6%9E%9C%E5%82%B3%E5%A5%87/id553834731?uo=2",
           "release_date": "2012-11-14T14:41:32Z",
           "version": "1.342.2.4",
-          "rating": 4.53968,
+          "rating": 4.53957,
           "rating_count": 59813
         },
         {
@@ -15454,7 +15460,7 @@
           "slogan_source": "https://apps.apple.com/hk/app/coin-master/id406889139?uo=2",
           "release_date": "2010-12-11T19:19:07Z",
           "version": "3.5.2840",
-          "rating": 4.51065,
+          "rating": 4.51053,
           "rating_count": 24882
         },
         {
@@ -15506,7 +15512,7 @@
           "slogan_source": "https://apps.apple.com/hk/app/roblox/id431946152?uo=2",
           "release_date": "2011-05-26T20:51:47Z",
           "version": "2.751.1608",
-          "rating": 4.4157,
+          "rating": 4.41561,
           "rating_count": 192965
         },
         {
@@ -15697,7 +15703,7 @@
           "release_date": "2021-02-25T08:00:00Z",
           "version": "41841",
           "rating": 4.6402,
-          "rating_count": 38755
+          "rating_count": 38731
         },
         {
           "id": "6503702666",
@@ -15743,7 +15749,7 @@
           "release_date": "2024-10-28T07:00:00Z",
           "version": "1.7.5",
           "rating": 4.36885,
-          "rating_count": 1464
+          "rating_count": 1463
         },
         {
           "id": "6764482952",
@@ -15839,7 +15845,7 @@
           "release_date": "2017-05-24T03:14:53Z",
           "version": "11.2.1",
           "rating": 4.04032,
-          "rating_count": 15104
+          "rating_count": 15099
         },
         {
           "id": "1370284166",
@@ -16492,7 +16498,7 @@
           "release_date": "2023-10-17T07:00:00Z",
           "version": "0.33.0",
           "rating": 4.56433,
-          "rating_count": 6560
+          "rating_count": 6559
         },
         {
           "id": "6457256716",
@@ -16592,7 +16598,7 @@
           "release_date": "2026-09-21T07:00:00Z",
           "version": "1.4.0",
           "rating": 4.17821,
-          "rating_count": 707
+          "rating_count": 696
         },
         {
           "id": "6780387121",
@@ -16639,7 +16645,7 @@
           "slogan_source": "https://apps.apple.com/hk/app/%E7%98%8B%E7%8B%82%E6%B0%B4%E4%B8%96%E7%95%8C/id6780387121?uo=2",
           "release_date": "2026-09-01T07:00:00Z",
           "version": "1.2.6",
-          "rating": 4.55219,
+          "rating": 4.55126,
           "rating_count": 958
         },
         {
@@ -16691,7 +16697,7 @@
           "slogan_source": "https://apps.apple.com/hk/app/%E6%A3%95%E8%89%B2%E5%A1%B5%E5%9F%832-%E5%86%92%E6%B1%97%E5%BF%83%E8%B7%B3%E7%9A%84rpg/id6450099588?uo=2",
           "release_date": "2023-06-20T07:00:00Z",
           "version": "2.42.10",
-          "rating": 4.40465,
+          "rating": 4.40441,
           "rating_count": 2407
         },
         {
@@ -17302,27 +17308,29 @@
         {
           "id": "6752377341",
           "rank": 48,
-          "title": "半夜別修仙 - 少年歌行聯動",
+          "title": "半夜別修仙 - 倩女幽魂聯動",
           "publisher": "Evolens Games",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/9b/e0/349be00e-893c-534a-60fc-5c0617364c0d/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
-          "url": "https://apps.apple.com/hk/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%B0%91%E5%B9%B4%E6%AD%8C%E8%A1%8C%E8%81%AF%E5%8B%95/id6752377341?uo=4",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/91/98/b791986f-5298-35e7-93e6-68b80450583b/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+          "url": "https://apps.apple.com/hk/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%80%A9%E5%A5%B3%E5%B9%BD%E9%AD%82%E8%81%AF%E5%8B%95/id6752377341?uo=4",
           "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/57/10/c2571012-3132-fa23-11ae-0120192fce68/_U9996_U56fe.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/2c/b5/592cb5c7-38c1-8c02-81d3-58502ee9c860/01.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/d0/f2/24d0f249-4ba1-b858-7c21-0187de638d14/02.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/19/6f/73196f58-94ea-2929-2dcc-a9951c0dfd12/03.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/f9/38/9df938bb-05b9-e01a-499a-1502c07d5156/04.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/62/86/be6286d4-7699-dd27-80cc-467f6b178fc6/05.png/320x480bb.jpg"
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/0f/40/9e0f4019-e33c-7c80-4299-b1e19003682a/_U9996_U56fe.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/d6/7e/bbd67e35-4c0c-625b-f267-11c1d175935b/1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/04/10/f8041092-d1d1-18c7-bcb5-891605cc6568/_U526f_U56fe1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/c2/2f/fec22fad-ae12-9373-859e-18c1d620f575/_U526f_U56fe2.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/6f/6d/3f6f6d9c-7d23-2805-6f4d-ebe34e6cc06f/_U526f_U56fe-3.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/c1/e6/b6c1e6ac-2dce-e078-31c2-2ae47311b8eb/_U526f_U56fe4.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/89/4c/a8/894ca86b-373b-c208-6542-2ee588f04f5e/_U526f_U56fe5.png/320x480bb.jpg"
           ],
           "ipad_screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/93/05/7d93059c-c952-6584-0c27-5af6718c5f36/_U9996_U56fe.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/e8/fc/82e8fc69-3845-6e1f-56bd-e91a81db3453/_U526f_U5716a.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/39/ba/0539babd-2223-9c67-8b0a-b11c8683f04a/_U526f_U5716b.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/c2/98/12c2987b-9898-4763-7dc6-3845e75cf3f6/_U526f_U5716c.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/61/39/296139fa-9cf6-3f6c-6a8f-47f010d6ccf6/_U526f_U5716d.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/81/14/5c8114cd-e4cc-c892-0903-a57c3119daba/_U526f_U5716e.png/360x480bb.jpg"
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/85/61/418561b3-ed91-9842-b17f-bf7a58aa2016/_U9996_U56fe.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/f8/02/faf80234-da83-f140-56cd-b51d2561da6f/_U9996_U56fe_U6b63_U7248.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/89/4e/45894e9e-fc51-c363-957e-d41d9d217c2f/_U526f_U56fe1.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/b7/ac/16b7ac87-c92e-a8d4-6735-43937400c302/_U526f_U56fe2.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/41/6d/24416d13-1408-d63e-bfeb-64b5aabaf0c2/_U526f_U56fe-3.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/67/33/a7673385-a814-c994-79b6-790fe6534a5e/_U526f_U56fe4.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/97/21/6f97219e-45c2-66ec-c7c0-7a54f4602014/_U526f_U56fe5.png/360x480bb.jpg"
           ],
-          "description": "【少年新裝，隆重登場】\n一襲新裝，少年意氣上身！蕭瑟、司空千落聯動時裝登場，讓你的修仙造型更添俠氣。\n半夜撞鬼免驚，換裝闖蕩詭域，秀出你的江湖排場，神裝秘籍全歸你！\n\n\n【江湖入夢，詭域交鋒】\n當意氣風發的江湖少年邂逅午夜怪談，會擦出怎樣的火花？\n踏入全新聯動場景，挑戰專屬聯動精英怪，在陰陽交界之地，開啟一場奇遇與詭事交織的修仙冒險！\n\n【開局就送限定撞鬼套裝】\n時裝・撞鬼道袍： 人穿顯鬼氣，鬼見稱兄弟！直接打入鬼怪內部，鬼王見到都敬畏你！\n坐騎・半夜妖雞： 半夜雞雞一叫，鬼怪全部跑掉！\n神兵・暗劍難防： 專教你怎麼在背後捅鬼王一劍的夜戰利器！\n限定稱號・屍兄駕到： 全服鬼怪默認你為不好惹的狠角色，半夜逛秘境自帶超派氣場！\n\n【策略逆襲，越夜越爽的多維養成】\n修仙哪有固定套路？\n裝備打造、邪門功法感悟、經脈反向打通…… 超高自由度的養成系統。\n策略搭配你的撞鬼陣容，在午夜修仙界越級反殺。\n\n半夜怪事多，越夜越刺激！\n今晚，你還敢修仙嗎？\n\n※本遊戲依遊戲軟體分級管理辦法分類為：「輔 12 級」 十二歲以上之人始得使用。\n根據遊戲軟體分級管理辦法，遊戲部分情節涉及暴力、恐怖，應列為輔導十二歲級。\n※請注意遊戲時間，避免沉迷於遊戲。\n※本遊戲為免費遊戲，但遊戲內另提供購買虛擬遊戲幣、物品等付費服務，請依個人興趣及能力進行適度消費。\n※《半夜別修仙》由 EVOLENS TECHNOLOGY LIMITED. 研發由悦格科技有限公司代理。",
+          "description": "【半夜遇小倩，心動還是逃命？】\n《半夜別修仙》攜手經典電影《倩女幽魂》，展開限時聯動！聶小倩、寧采臣等經典人物齊聚怪談修仙界！\n當白衣倩影現身，書生與女鬼能否再續前緣？當神劍遇上枯藤，昔日對手又能否攜手迎敵？午夜鐘聲響起，這場人鬼奇遇等你親自揭曉！\n\n【四大聯動時裝，攜手共戰妖魔】\n四大聯動時裝上線！聶小倩「月下勾魂」、寧采臣「書生意氣」、樹妖姥姥「枯藤鎖魂」、燕赤霞「神劍伏魔」\n每套時裝都有專屬的技能，倆倆搭配還能激活雙倍技能效果！快來搭配限定時裝，在午夜修仙界展現你的最強實力！\n\n【蘭若寺夜行，經典場景再現】\n本次聯動特別打造《倩女幽魂》主題地圖與蘭若寺戰鬥場景，讓玩家親身踏入充滿怪談氣息的冒險世界。\n夜色越深，妖魔越是蠢蠢欲動。沿途擊敗怪物、累積修為，逐步深入蘭若寺，尋找聶小倩的身影。究竟這趟夜行會遇上什麼故事？\n\n【開局就送限定撞鬼套裝】\n時裝・撞鬼道袍： 人穿顯鬼氣，鬼見稱兄弟！直接打入鬼怪內部，鬼王見到都敬畏你！\n坐騎・半夜妖雞： 半夜雞雞一叫，鬼怪全部跑掉！\n神兵・暗劍難防： 專教你怎麼在背後捅鬼王一劍的夜戰利器！\n限定稱號・屍兄駕到： 全服鬼怪默認你為不好惹的狠角色，半夜逛秘境自帶超派氣場！\n\n※本遊戲依遊戲軟體分級管理辦法分類為：「輔 12 級」 十二歲以上之人始得使用。\n根據遊戲軟體分級管理辦法，遊戲部分情節涉及暴力、恐怖，應列為輔導十三歲級。\n※請注意遊戲時間，避免沉迷於遊戲。\n※本遊戲為免費遊戲，但遊戲內另提供購買虛擬遊戲幣、物品等付費服務，請依個人興趣及能力進行適度消費。\n※《半夜別修仙》由 EVOLENS TECHNOLOGY LIMITED. 研發由悦格科技有限公司代理。",
           "genre": "Games",
           "genres": [
             "遊戲",
@@ -17338,14 +17346,14 @@
           ],
           "developer": "Evolens Games",
           "seller": "EVOLENS TECHNOLOGY LIMITED",
-          "positioning": "一襲新裝，少年意氣上身！蕭瑟、司空千落聯動時裝登場，讓你的修仙造型更添俠氣。",
-          "slogan": "少年新裝，隆重登場",
+          "positioning": "半夜遇小倩，心動還是逃命？】",
+          "slogan": "半夜遇小倩，心動還是逃命？",
           "positioning_status": "store_description_excerpt",
           "slogan_status": "store_copy_excerpt_not_official",
-          "positioning_source": "https://apps.apple.com/hk/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%B0%91%E5%B9%B4%E6%AD%8C%E8%A1%8C%E8%81%AF%E5%8B%95/id6752377341?uo=2",
-          "slogan_source": "https://apps.apple.com/hk/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%B0%91%E5%B9%B4%E6%AD%8C%E8%A1%8C%E8%81%AF%E5%8B%95/id6752377341?uo=2",
+          "positioning_source": "https://apps.apple.com/hk/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%80%A9%E5%A5%B3%E5%B9%BD%E9%AD%82%E8%81%AF%E5%8B%95/id6752377341?uo=2",
+          "slogan_source": "https://apps.apple.com/hk/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%80%A9%E5%A5%B3%E5%B9%BD%E9%AD%82%E8%81%AF%E5%8B%95/id6752377341?uo=2",
           "release_date": "2026-09-21T07:00:00Z",
-          "version": "1.0.6",
+          "version": "1.0.7",
           "rating": 4.46582,
           "rating_count": 3145
         },
@@ -18619,7 +18627,7 @@
           "rank": 75,
           "title": "德州撲克 - Pokerist",
           "publisher": "WISE WAVE CORPORATION LIMITED",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/be/8b/15be8b7b-7dbd-4cce-2cec-51d9c3e255eb/AppIcon-com.iphonesoft3g.texaspoker-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/53/ef/d853ef93-96e3-ca41-e44b-c07abbfe580e/AppIcon-com.iphonesoft3g.texaspoker-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
           "url": "https://apps.apple.com/hk/app/%E5%BE%B7%E5%B7%9E%E6%92%B2%E5%85%8B-pokerist/id370339723?uo=4",
           "screenshots": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f7/f8/34/f7f8342c-8521-65e8-a588-ba96d559a3b6/CHT_Poker_ScreenNumberOneTaiwan_2796x1290_1.png/320x480bb.jpg",
@@ -18660,7 +18668,7 @@
           "positioning_source": "https://apps.apple.com/hk/app/%E5%BE%B7%E5%B7%9E%E6%92%B2%E5%85%8B-pokerist/id370339723?uo=2",
           "slogan_source": "https://apps.apple.com/hk/app/%E5%BE%B7%E5%B7%9E%E6%92%B2%E5%85%8B-pokerist/id370339723?uo=2",
           "release_date": "2010-05-29T00:10:15Z",
-          "version": "77.20.0",
+          "version": "77.23.0",
           "rating": 4.63975,
           "rating_count": 7270
         },
@@ -18958,7 +18966,7 @@
           "release_date": "2026-02-05T08:00:00Z",
           "version": "1.0.6",
           "rating": 4.29167,
-          "rating_count": 72
+          "rating_count": 70
         },
         {
           "id": "6789467258",
@@ -19001,7 +19009,7 @@
           "release_date": "2026-10-23T07:00:00Z",
           "version": "1.7.0",
           "rating": 4.7564,
-          "rating_count": 1211
+          "rating_count": 1207
         },
         {
           "id": "6744796128",
@@ -19472,7 +19480,7 @@
           "slogan_source": "https://apps.apple.com/hk/app/%E5%9B%BD%E9%99%85%E8%B1%A1%E6%A3%8B-%E7%8E%A9%E4%B8%8E%E5%AD%A6%E5%9C%A8%E7%BA%BF%E7%9A%84/id329218549?uo=2",
           "release_date": "2009-10-29T03:18:55Z",
           "version": "4.10.46",
-          "rating": 4.73578,
+          "rating": 4.73559,
           "rating_count": 8947
         },
         {
@@ -19517,7 +19525,7 @@
           "release_date": "2026-07-22T07:00:00Z",
           "version": "1.3.100",
           "rating": 4.80525,
-          "rating_count": 2018
+          "rating_count": 2017
         },
         {
           "id": "1461450282",
@@ -19614,7 +19622,7 @@
           "slogan_source": "https://apps.apple.com/hk/app/%E6%96%B0%E6%AD%A6%E4%BF%A0%E5%A4%A7%E6%98%8E%E6%98%9F/id6503113088?uo=2",
           "release_date": "2024-06-17T07:00:00Z",
           "version": "1.3.1",
-          "rating": 4.51894,
+          "rating": 4.51891,
           "rating_count": 4619
         },
         {
@@ -19660,7 +19668,7 @@
           "slogan_source": "https://apps.apple.com/hk/app/%E9%AC%A5%E9%99%A3%E6%B4%BE%E5%87%BA%E6%89%80-%E8%AD%A6%E8%AD%A6%E6%9C%89%E6%A2%9D/id6757350661?uo=2",
           "release_date": "2026-12-18T08:00:00Z",
           "version": "0.1.288",
-          "rating": 4.82059,
+          "rating": 4.81647,
           "rating_count": 641
         },
         {
@@ -19769,7 +19777,7 @@
           "release_date": "2026-03-12T07:00:00Z",
           "version": "3.5.2832",
           "rating": 4.76599,
-          "rating_count": 1722
+          "rating_count": 1735
         },
         {
           "id": "1580670593",
@@ -20474,27 +20482,29 @@
         {
           "id": "6752377341",
           "rank": 12,
-          "title": "半夜別修仙 - 少年歌行聯動",
+          "title": "半夜別修仙 - 倩女幽魂聯動",
           "publisher": "Evolens Games",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/9b/e0/349be00e-893c-534a-60fc-5c0617364c0d/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
-          "url": "https://apps.apple.com/mo/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%B0%91%E5%B9%B4%E6%AD%8C%E8%A1%8C%E8%81%AF%E5%8B%95/id6752377341?uo=4",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/91/98/b791986f-5298-35e7-93e6-68b80450583b/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+          "url": "https://apps.apple.com/mo/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%80%A9%E5%A5%B3%E5%B9%BD%E9%AD%82%E8%81%AF%E5%8B%95/id6752377341?uo=4",
           "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/57/10/c2571012-3132-fa23-11ae-0120192fce68/_U9996_U56fe.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/2c/b5/592cb5c7-38c1-8c02-81d3-58502ee9c860/01.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/d0/f2/24d0f249-4ba1-b858-7c21-0187de638d14/02.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/19/6f/73196f58-94ea-2929-2dcc-a9951c0dfd12/03.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/f9/38/9df938bb-05b9-e01a-499a-1502c07d5156/04.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/62/86/be6286d4-7699-dd27-80cc-467f6b178fc6/05.png/320x480bb.jpg"
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/0f/40/9e0f4019-e33c-7c80-4299-b1e19003682a/_U9996_U56fe.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/d6/7e/bbd67e35-4c0c-625b-f267-11c1d175935b/1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/04/10/f8041092-d1d1-18c7-bcb5-891605cc6568/_U526f_U56fe1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/c2/2f/fec22fad-ae12-9373-859e-18c1d620f575/_U526f_U56fe2.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/6f/6d/3f6f6d9c-7d23-2805-6f4d-ebe34e6cc06f/_U526f_U56fe-3.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/c1/e6/b6c1e6ac-2dce-e078-31c2-2ae47311b8eb/_U526f_U56fe4.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/89/4c/a8/894ca86b-373b-c208-6542-2ee588f04f5e/_U526f_U56fe5.png/320x480bb.jpg"
           ],
           "ipad_screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/93/05/7d93059c-c952-6584-0c27-5af6718c5f36/_U9996_U56fe.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/e8/fc/82e8fc69-3845-6e1f-56bd-e91a81db3453/_U526f_U5716a.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/39/ba/0539babd-2223-9c67-8b0a-b11c8683f04a/_U526f_U5716b.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/c2/98/12c2987b-9898-4763-7dc6-3845e75cf3f6/_U526f_U5716c.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/61/39/296139fa-9cf6-3f6c-6a8f-47f010d6ccf6/_U526f_U5716d.png/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/81/14/5c8114cd-e4cc-c892-0903-a57c3119daba/_U526f_U5716e.png/360x480bb.jpg"
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/85/61/418561b3-ed91-9842-b17f-bf7a58aa2016/_U9996_U56fe.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/f8/02/faf80234-da83-f140-56cd-b51d2561da6f/_U9996_U56fe_U6b63_U7248.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/89/4e/45894e9e-fc51-c363-957e-d41d9d217c2f/_U526f_U56fe1.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/b7/ac/16b7ac87-c92e-a8d4-6735-43937400c302/_U526f_U56fe2.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/41/6d/24416d13-1408-d63e-bfeb-64b5aabaf0c2/_U526f_U56fe-3.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/67/33/a7673385-a814-c994-79b6-790fe6534a5e/_U526f_U56fe4.png/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/97/21/6f97219e-45c2-66ec-c7c0-7a54f4602014/_U526f_U56fe5.png/360x480bb.jpg"
           ],
-          "description": "【少年新裝，隆重登場】\n一襲新裝，少年意氣上身！蕭瑟、司空千落聯動時裝登場，讓你的修仙造型更添俠氣。\n半夜撞鬼免驚，換裝闖蕩詭域，秀出你的江湖排場，神裝秘籍全歸你！\n\n\n【江湖入夢，詭域交鋒】\n當意氣風發的江湖少年邂逅午夜怪談，會擦出怎樣的火花？\n踏入全新聯動場景，挑戰專屬聯動精英怪，在陰陽交界之地，開啟一場奇遇與詭事交織的修仙冒險！\n\n【開局就送限定撞鬼套裝】\n時裝・撞鬼道袍： 人穿顯鬼氣，鬼見稱兄弟！直接打入鬼怪內部，鬼王見到都敬畏你！\n坐騎・半夜妖雞： 半夜雞雞一叫，鬼怪全部跑掉！\n神兵・暗劍難防： 專教你怎麼在背後捅鬼王一劍的夜戰利器！\n限定稱號・屍兄駕到： 全服鬼怪默認你為不好惹的狠角色，半夜逛秘境自帶超派氣場！\n\n【策略逆襲，越夜越爽的多維養成】\n修仙哪有固定套路？\n裝備打造、邪門功法感悟、經脈反向打通…… 超高自由度的養成系統。\n策略搭配你的撞鬼陣容，在午夜修仙界越級反殺。\n\n半夜怪事多，越夜越刺激！\n今晚，你還敢修仙嗎？\n\n※本遊戲依遊戲軟體分級管理辦法分類為：「輔 12 級」 十二歲以上之人始得使用。\n根據遊戲軟體分級管理辦法，遊戲部分情節涉及暴力、恐怖，應列為輔導十二歲級。\n※請注意遊戲時間，避免沉迷於遊戲。\n※本遊戲為免費遊戲，但遊戲內另提供購買虛擬遊戲幣、物品等付費服務，請依個人興趣及能力進行適度消費。\n※《半夜別修仙》由 EVOLENS TECHNOLOGY LIMITED. 研發由悦格科技有限公司代理。",
+          "description": "【半夜遇小倩，心動還是逃命？】\n《半夜別修仙》攜手經典電影《倩女幽魂》，展開限時聯動！聶小倩、寧采臣等經典人物齊聚怪談修仙界！\n當白衣倩影現身，書生與女鬼能否再續前緣？當神劍遇上枯藤，昔日對手又能否攜手迎敵？午夜鐘聲響起，這場人鬼奇遇等你親自揭曉！\n\n【四大聯動時裝，攜手共戰妖魔】\n四大聯動時裝上線！聶小倩「月下勾魂」、寧采臣「書生意氣」、樹妖姥姥「枯藤鎖魂」、燕赤霞「神劍伏魔」\n每套時裝都有專屬的技能，倆倆搭配還能激活雙倍技能效果！快來搭配限定時裝，在午夜修仙界展現你的最強實力！\n\n【蘭若寺夜行，經典場景再現】\n本次聯動特別打造《倩女幽魂》主題地圖與蘭若寺戰鬥場景，讓玩家親身踏入充滿怪談氣息的冒險世界。\n夜色越深，妖魔越是蠢蠢欲動。沿途擊敗怪物、累積修為，逐步深入蘭若寺，尋找聶小倩的身影。究竟這趟夜行會遇上什麼故事？\n\n【開局就送限定撞鬼套裝】\n時裝・撞鬼道袍： 人穿顯鬼氣，鬼見稱兄弟！直接打入鬼怪內部，鬼王見到都敬畏你！\n坐騎・半夜妖雞： 半夜雞雞一叫，鬼怪全部跑掉！\n神兵・暗劍難防： 專教你怎麼在背後捅鬼王一劍的夜戰利器！\n限定稱號・屍兄駕到： 全服鬼怪默認你為不好惹的狠角色，半夜逛秘境自帶超派氣場！\n\n※本遊戲依遊戲軟體分級管理辦法分類為：「輔 12 級」 十二歲以上之人始得使用。\n根據遊戲軟體分級管理辦法，遊戲部分情節涉及暴力、恐怖，應列為輔導十三歲級。\n※請注意遊戲時間，避免沉迷於遊戲。\n※本遊戲為免費遊戲，但遊戲內另提供購買虛擬遊戲幣、物品等付費服務，請依個人興趣及能力進行適度消費。\n※《半夜別修仙》由 EVOLENS TECHNOLOGY LIMITED. 研發由悦格科技有限公司代理。",
           "genre": "Games",
           "genres": [
             "遊戲",
@@ -20510,14 +20520,14 @@
           ],
           "developer": "Evolens Games",
           "seller": "EVOLENS TECHNOLOGY LIMITED",
-          "positioning": "一襲新裝，少年意氣上身！蕭瑟、司空千落聯動時裝登場，讓你的修仙造型更添俠氣。",
-          "slogan": "少年新裝，隆重登場",
+          "positioning": "半夜遇小倩，心動還是逃命？】",
+          "slogan": "半夜遇小倩，心動還是逃命？",
           "positioning_status": "store_description_excerpt",
           "slogan_status": "store_copy_excerpt_not_official",
-          "positioning_source": "https://apps.apple.com/mo/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%B0%91%E5%B9%B4%E6%AD%8C%E8%A1%8C%E8%81%AF%E5%8B%95/id6752377341?uo=2",
-          "slogan_source": "https://apps.apple.com/mo/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%B0%91%E5%B9%B4%E6%AD%8C%E8%A1%8C%E8%81%AF%E5%8B%95/id6752377341?uo=2",
+          "positioning_source": "https://apps.apple.com/mo/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%80%A9%E5%A5%B3%E5%B9%BD%E9%AD%82%E8%81%AF%E5%8B%95/id6752377341?uo=2",
+          "slogan_source": "https://apps.apple.com/mo/app/%E5%8D%8A%E5%A4%9C%E5%88%A5%E4%BF%AE%E4%BB%99-%E5%80%A9%E5%A5%B3%E5%B9%BD%E9%AD%82%E8%81%AF%E5%8B%95/id6752377341?uo=2",
           "release_date": "2026-09-21T07:00:00Z",
-          "version": "1.0.6",
+          "version": "1.0.7",
           "rating": 4.56799,
           "rating_count": 125
         },
@@ -21146,7 +21156,7 @@
           "release_date": "2026-12-17T08:00:00Z",
           "version": "1.2.2",
           "rating": 4.8125,
-          "rating_count": 32
+          "rating_count": 30
         },
         {
           "id": "6769314786",
@@ -22760,7 +22770,7 @@
           "release_date": "2018-07-01T23:05:27Z",
           "version": "70.888",
           "rating": 4.64525,
-          "rating_count": 7653
+          "rating_count": 7656
         },
         {
           "id": "6743368869",
@@ -22852,7 +22862,7 @@
           "slogan_source": "https://apps.apple.com/mo/app/%E7%98%8B%E7%8B%82%E6%B0%B4%E4%B8%96%E7%95%8C/id6780387121?uo=2",
           "release_date": "2026-09-01T07:00:00Z",
           "version": "1.2.6",
-          "rating": 4.67647,
+          "rating": 4.67961,
           "rating_count": 103
         },
         {
@@ -22899,7 +22909,7 @@
           "release_date": "2026-09-02T07:00:00Z",
           "version": "1.0.35",
           "rating": 4.58824,
-          "rating_count": 16
+          "rating_count": 17
         },
         {
           "id": "880047117",
@@ -23282,8 +23292,8 @@
           "slogan_source": "https://apps.apple.com/mo/app/cozy-brew-caf%C3%A9-%E5%92%96%E5%95%A1%E5%BB%B3%E6%A8%A1%E6%93%AC%E7%B6%93%E7%87%9F/id6840253416?uo=2",
           "release_date": "2026-11-30T08:00:00Z",
           "version": "1.3.1",
-          "rating": 4.88889,
-          "rating_count": 9
+          "rating": 4.9,
+          "rating_count": 10
         },
         {
           "id": "6760325543",
@@ -23328,8 +23338,8 @@
           "slogan_source": "https://apps.apple.com/mo/app/arrowcube-3dpuzzle/id6760325543?uo=2",
           "release_date": "2026-03-13T07:00:00Z",
           "version": "1.8.0",
-          "rating": 4.53812,
-          "rating_count": 223
+          "rating": 4.54018,
+          "rating_count": 224
         },
         {
           "id": "6747560860",
@@ -23378,7 +23388,7 @@
           "slogan_source": "https://apps.apple.com/mo/app/screw-out-3d-nut-sort-jam/id6747560860?uo=2",
           "release_date": "2025-07-30T07:00:00Z",
           "version": "3.4",
-          "rating": 4.2,
+          "rating": 4.26316,
           "rating_count": 19
         },
         {
@@ -23936,7 +23946,7 @@
           "slogan_source": "https://apps.apple.com/mo/app/butcher-hero-monster-idle-rpg/id6757722046?uo=2",
           "release_date": "2026-01-16T08:00:00Z",
           "version": "2.1.3",
-          "rating": 4.83528,
+          "rating": 4.83908,
           "rating_count": 87
         },
         {
@@ -23987,7 +23997,7 @@
           "release_date": "2016-03-02T07:25:45Z",
           "version": "17.456.270102",
           "rating": 4.49436,
-          "rating_count": 3898
+          "rating_count": 3900
         },
         {
           "id": "6737874398",
@@ -24455,23 +24465,24 @@
           "rank": 92,
           "title": "The Last Elevator: Residents",
           "publisher": "Ginger Cat",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/50/e0/1950e064-4886-a834-6ae1-dc7ae69ac3fd/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/b7/30/d3b73027-d919-bebd-a0bd-8572ebcefd12/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
           "url": "https://apps.apple.com/mo/app/the-last-elevator-residents/id6852325507?uo=4",
           "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/25/06/0425068e-062e-de44-9387-2ad714be5804/iphone-1-resident-far.jpg/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/07/e3/1007e3a0-097f-ef2a-2052-b9d85d1b5c83/iphone-2-closing.jpg/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/a5/9d/08a59d01-0f45-3541-86dc-23989323ff70/iphone-3-chased.jpg/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/b4/1c/0eb41c98-e169-c262-d138-9a6a00897974/iphone-4-shut.jpg/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/4c/6a/1e4c6aca-88b3-24b6-fe16-3d14836bf1fb/iphone-5-result-safe.jpg/320x480bb.jpg"
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/9c/5c/cf9c5cec-8e36-b586-9b5f-f0084e196600/p.en.iphone.1.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/00/3c/41/003c4178-0d62-a581-2620-a05816030696/p.en.iphone.2.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/ee/3f/a9ee3fdf-b864-5a41-b74c-16996f79cddf/p.en.iphone.3.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/88/3c/6b883cbb-1c42-d4f9-bccb-2ebb698aa3c7/p.en.iphone.4.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/eb/ff/73ebff17-c95e-60e1-1eb3-caaf886313c4/p.en.iphone.5.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/a9/a3/73a9a3d4-ab10-b151-d941-11bd78a36642/p.en.iphone.6.jpg/320x480bb.jpg"
           ],
           "ipad_screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/89/40/c989401f-960a-db56-7cf1-67efcf4517f7/ipad-1-resident-far.jpg/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/03/63/72/03637221-a182-6e82-24f8-c33485503225/ipad-2-closing.jpg/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/2d/07/a32d07d5-1deb-aff5-3a9b-97cb821edb29/ipad-3-chased.jpg/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/d6/3e/d8d63e5c-c597-3901-72c5-e0a00644b596/ipad-4-shut.jpg/360x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/b5/bd/1fb5bd7a-2921-e4d1-a202-c4345ddae51b/ipad-5-result-safe.jpg/360x480bb.jpg"
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/40/d5/6940d52b-e059-52e7-d284-81dd7d45391b/p.en.ipad.1.jpg/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/97/f1/93/97f193b1-9fa3-600e-c8ab-e69222d2877f/p.en.ipad.2.jpg/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/ad/f6/96adf6b3-96e9-6e5a-74d6-e3ebd680ae34/p.en.ipad.3.jpg/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/9b/54/469b541a-c571-5751-465e-4daec4755de4/p.en.ipad.4.jpg/360x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/82/3a/1b823ad0-99e3-e2c0-2156-419b5b725ac5/p.en.ipad.5.jpg/360x480bb.jpg"
           ],
-          "description": "The Last Elevator is an elevator horror game with one rule: only let humans in.\n\nThe building is being emptied, and you are in the last elevator down. The doors open on a dark corridor, and somebody is walking towards you.\n\nIs it a resident, or something that only looks like one?\n\nYou have one button: CLOSE. Leave the doors open and let the humans in. Press it in time and the monster hits the shut door instead of you. Press it too early and you leave a neighbor behind.\n\nThe Last Elevator is a short, scary elevator game for one hand. Most of the time you only know at the last second.\n\nHOW IT WORKS\n• Ride the lift down 50 floors and bring up to 15 residents to the ground floor.\n• Watch who comes out of the dark. Some are people. Some are doppelgangers.\n• Sometimes a resident is running, and the monster is right behind.\n• Do not wait too long on an empty floor.\n• Some pound on the door. It holds.\n• One monster in the elevator ends the run.\n\nWHAT YOU GET\n• One-button horror: easy to learn, hard to keep calm.\n• More than a dozen monsters, each with its own scream: a drowned woman behind her hair, two sisters hand in hand, a lady far too tall for the corridor. Some rush at you, some look like your neighbors until the last second.\n• They do not always come the same way: one hides behind a resident, one is closer every time the lamp fails.\n• A new order every run, so you cannot learn it by heart.\n• Hard mode: faster, with less time to be sure.\n• One last elevator ride takes about four minutes. At the end you see how many you saved and on which floors you missed somebody.\n• An offline horror game: play without internet on a train, on a plane or in a real lift.\n\nLast lift or last elevator, call it what you like. It only goes one way: down.\n\nContains jump scares and sudden loud sounds. No blood. Headphones are a good idea.\n\nNo ads. No purchases. No account. Plays offline.\n\nAn original game by Ginger Cat Works.",
+          "description": "You are in the last elevator down. The doors open on a dark hallway, and somebody walks toward you.\n\nIs it a resident, or something that only looks like one?\n\nYou have one button: CLOSE.\n\nThe building is being evacuated. Leave the doors open and let the residents in. Close them in time and the monster hits the doors instead of you. Close them too early and you leave a neighbor behind.\n\nThe Last Elevator: Residents is a horror game you play with one thumb. Most of the time, you won’t know until the last second.\n\nLOOK CLOSELY\n• A third hand. A face that is only a photograph. A cat that is no cat. Almost every resident has a false double, each with a flaw of its own.\n• Let in the wrong one, and the game shows you what you missed.\n• Every flaw you find is kept in your records, beside the face it belongs to.\n\nSURVIVE THE NIGHT\n• Ride down 50 floors. On the first night, 8 of 16 must make it down, counting you. In the end, everybody.\n• The nights go on without end, each one harder than the last. Another door opens. Everybody runs. The lamps are dying.\n• Every ride can be won with everybody aboard.\n• Earn tokens as you play and spend them on charms. From the second night on, a lost night can be retried if you can cover the cost. Your first retry is free.\n\nWHAT YOU GET\n• 31 residents and more than 30 monsters: a drowned woman with her hair over her face, two sisters without faces, a man who walks on the ceiling.\n• A new order in every ride, so you cannot learn it by heart.\n• Single runs on Medium or Hard once you have survived a night.\n• 14 achievements and a list of your ten best runs.\n• A ride takes a few minutes. Leave whenever you like and pick up where you left off.\n• Plays offline: on a train, on a plane or in a real elevator.\n\nIn English, Spanish, Brazilian Portuguese, German, French, Russian, Turkish, Indonesian, Vietnamese, Japanese, Korean, Italian and Arabic.\n\nContains jump scares and sudden loud sounds. No blood. Headphones are a good idea.\n\nNo ads. No purchases. No account.\n\nAn original game by Ginger Cat Works.",
           "genre": "Games",
           "genres": [
             "遊戲",
@@ -24485,14 +24496,14 @@
           ],
           "developer": "Ginger Cat",
           "seller": "Ginger Cat",
-          "positioning": "The Last Elevator is an elevator horror game with one rule: only let humans in.",
-          "slogan": "HOW IT WORKS",
+          "positioning": "You are in the last elevator down. The doors open on a dark hallway, and somebody walks toward ",
+          "slogan": "You have one button: CLOSE.",
           "positioning_status": "store_description_excerpt",
           "slogan_status": "store_copy_excerpt_not_official",
           "positioning_source": "https://apps.apple.com/mo/app/the-last-elevator-residents/id6852325507?uo=2",
           "slogan_source": "https://apps.apple.com/mo/app/the-last-elevator-residents/id6852325507?uo=2",
           "release_date": "2026-12-27T08:00:00Z",
-          "version": "1.1.0",
+          "version": "1.4.1",
           "rating": 0,
           "rating_count": 0
         },
@@ -29484,7 +29495,7 @@
           "release_date": "2024-11-21T08:00:00Z",
           "version": "36799",
           "rating": 4.64063,
-          "rating_count": 832
+          "rating_count": 831
         },
         {
           "id": "1619254071",
@@ -29832,6 +29843,48 @@
   },
   "news": [
     {
+      "title": "《總統萬歲 7 豪華版》PS5 中文實體盒裝版收錄內容揭曉",
+      "url": "https://gnn.gamer.com.tw/detail.php?sn=317754",
+      "published_at": "Thu, 31 Dec 2026 17:17:51 +0800",
+      "source": "巴哈姆特 GNN"
+    },
+    {
+      "title": "《三國群英傳：策定九州》全新逐鹿賽季「虎步中原」地圖釋出 袁紹、馬雲祿即將登場",
+      "url": "https://gnn.gamer.com.tw/detail.php?sn=317753",
+      "published_at": "Thu, 31 Dec 2026 17:14:40 +0800",
+      "source": "巴哈姆特 GNN"
+    },
+    {
+      "title": "《少女前線 2︰追放》主題活動「金翅雀與橄欖枝」開啟 精英人形「希麗雅」登上艾莫號",
+      "url": "https://gnn.gamer.com.tw/detail.php?sn=317752",
+      "published_at": "Thu, 31 Dec 2026 17:02:59 +0800",
+      "source": "巴哈姆特 GNN"
+    },
+    {
+      "title": "【TiCA27】尖端出版社公開 2027 台北國際動漫節首賣情報",
+      "url": "https://gnn.gamer.com.tw/detail.php?sn=317750",
+      "published_at": "Thu, 31 Dec 2026 16:53:53 +0800",
+      "source": "巴哈姆特 GNN"
+    },
+    {
+      "title": "剛奪下世界冠軍就解散！T1 突然宣布結束《鬥陣特攻》戰隊　令粉絲感到錯愕",
+      "url": "https://gnn.gamer.com.tw/detail.php?sn=317749",
+      "published_at": "Thu, 31 Dec 2026 16:44:26 +0800",
+      "source": "巴哈姆特 GNN"
+    },
+    {
+      "title": "YOASOBI 台北大巨蛋即將開唱「SUPER PLANET」星際樂園應援計劃展開",
+      "url": "https://gnn.gamer.com.tw/detail.php?sn=317748",
+      "published_at": "Thu, 31 Dec 2026 16:21:14 +0800",
+      "source": "巴哈姆特 GNN"
+    },
+    {
+      "title": "台灣角川公開年度暢銷榜《我在意的對象並不是男人》等作上榜",
+      "url": "https://gnn.gamer.com.tw/detail.php?sn=317747",
+      "published_at": "Thu, 31 Dec 2026 16:01:48 +0800",
+      "source": "巴哈姆特 GNN"
+    },
+    {
       "title": "《Action 對魔忍》釋出 1 月更新內容 麗娜迎來性能改善",
       "url": "https://gnn.gamer.com.tw/detail.php?sn=317736",
       "published_at": "Thu, 31 Dec 2026 12:31:15 +0800",
@@ -29967,48 +30020,6 @@
       "title": "《SD 鋼彈 G 世代 永恆》釋出 UR「命運鋼彈 SpecⅡ(EX)」「G - 自我 (完美背包)(EX)」等性能介紹",
       "url": "https://gnn.gamer.com.tw/detail.php?sn=317709",
       "published_at": "Wed, 30 Dec 2026 17:45:14 +0800",
-      "source": "巴哈姆特 GNN"
-    },
-    {
-      "title": "《超級變色龍》銷售量突破 2,200 萬份 開發者透露新款對戰遊戲研發中",
-      "url": "https://gnn.gamer.com.tw/detail.php?sn=317707",
-      "published_at": "Wed, 30 Dec 2026 17:38:40 +0800",
-      "source": "巴哈姆特 GNN"
-    },
-    {
-      "title": "《小魔女 DoReMi》MAHO 堂魔法雜貨店快閃活動 12 月 31 日松菸正式登場",
-      "url": "https://gnn.gamer.com.tw/detail.php?sn=317706",
-      "published_at": "Wed, 30 Dec 2026 17:32:50 +0800",
-      "source": "巴哈姆特 GNN"
-    },
-    {
-      "title": "Garena 公布 AOVISION 2027 慶祝《傳說對決》十週年、RPL 戰隊 Tenacity 橫掃奪下 AIC 冠軍",
-      "url": "https://gnn.gamer.com.tw/detail.php?sn=317705",
-      "published_at": "Wed, 30 Dec 2026 17:18:39 +0800",
-      "source": "巴哈姆特 GNN"
-    },
-    {
-      "title": "《進擊的巨人》片尾曲〈惡魔之子〉創作歌手樋口愛迎出道十週年 4 月 25 日台北開唱",
-      "url": "https://gnn.gamer.com.tw/detail.php?sn=317704",
-      "published_at": "Wed, 30 Dec 2026 17:14:30 +0800",
-      "source": "巴哈姆特 GNN"
-    },
-    {
-      "title": "【TpGS 27】《藍色星原：旅謠》確認參展 2027 台北國際電玩展 將打造「鏡花洲」主題展區",
-      "url": "https://gnn.gamer.com.tw/detail.php?sn=317703",
-      "published_at": "Wed, 30 Dec 2026 17:00:41 +0800",
-      "source": "巴哈姆特 GNN"
-    },
-    {
-      "title": "《神魔之塔》全新系列「心願應援團」將於下週登場 五位稀有角色能力曝光",
-      "url": "https://gnn.gamer.com.tw/detail.php?sn=317702",
-      "published_at": "Wed, 30 Dec 2026 17:00:01 +0800",
-      "source": "巴哈姆特 GNN"
-    },
-    {
-      "title": "ANI-ONE POP 玩轉動漫遊明日登場 集結《我英》《排少》等多部作品週邊",
-      "url": "https://gnn.gamer.com.tw/detail.php?sn=317699",
-      "published_at": "Wed, 30 Dec 2026 16:35:41 +0800",
       "source": "巴哈姆特 GNN"
     }
   ]
