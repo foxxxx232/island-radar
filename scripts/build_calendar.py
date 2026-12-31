@@ -12,10 +12,26 @@ from opencc import OpenCC
 ROOT = pathlib.Path(__file__).resolve().parents[1] / 'data'
 simplify = OpenCC("t2s").convert
 TAIPEI = dt.timezone(dt.timedelta(hours=8))
-# Editorial picks are independent of the publisher watchlist.
-PICKS = {'神契之印-血冠', '晶靈大暴走', '無限大', '浮世劍客：少年無雙', '創世紀戰：放置RPG',
-         '魔卡紀元', '死亡帳號：蒼藍雙炎', '崩壞：因緣精靈', '幻想水滸傳 STAR LEAP Fantasy RPG',
-         '奧丁 Q：女武神的呼喚', 'RO 仙境傳說：放置冒險記'}
+# Editorial decisions use App IDs so a rename cannot undo a review. New
+# preorders need a watchlist match or market evidence before publication.
+EXCLUDED_IDS = {'6839877759', '6813079661'}  # Bakso Life, Soccer Kickoff League
+PICKS = {
+    '6804958931': 'RO 系列 · 台港澳事前預約',
+    '6759413398': 'Kakao Games · 奧丁系列 MMORPG',
+    '6805117419': 'LINE Games · 創世紀戰系列',
+    '6788333666': '神契之印 · 修仙 MMORPG 與多人對戰',
+    '6780335064': '無限大 · 都市開放世界 RPG',
+    '6783646308': '魔卡紀元 · 繁中策略卡牌 RPG',
+    '6746180100': 'KONAMI · 幻想水滸傳系列',
+    '6759781273': 'Smilegate · 死亡帳號改編作品',
+    '6745814650': 'COGNOSPHERE · 崩壞系列',
+    '6749342133': '三麗鷗自家發行的角色音樂遊戲',
+    '6786529686': '少年歌行 · 授權武俠卡牌 RPG',
+    '6779527511': 'Neptune · 繁中動作 RPG 風之痕跡',
+    '6449565026': 'TEAM42 · 繁中多人線上養成 RPG',
+    '6762336894': 'NADDIC GAMES · 中年騎士系列',
+    '6740911222': 'Beeworks · 菇菇系列',
+}
 # Observed in the TW iPhone + iPad games chart. Not live ranks or launch evidence.
 RANKS = {'6741567125': (10, 'Clash of Critters'), '6742404452': (35, 'Monster Must Die'),
          '6789467258': (94, 'Survivor: Ace')}
@@ -76,6 +92,22 @@ def watched(game, watches):
     return matches
 
 
+def selection_reason(game, reviewed):
+    ident = game.get('app_id')
+    if ident in EXCLUDED_IDS:
+        return None
+    if game['focus']:
+        return '重點廠商觀察名單'
+    if ident in PICKS:
+        return '編輯精選 · ' + PICKS[ident]
+    if reviewed:
+        return '台灣市場預約或上市報導'
+    if game.get('tw_grossing'):
+        hit = game['tw_grossing']
+        return f"台灣 iOS 遊戲暢銷榜第 {hit['rank']} 名（{hit['date']}）"
+    return None
+
+
 def build(intel, chart, snapshot, previous, today, details):
     games, ids, names = [], {}, {}
     old = {x['app_id']:x for x in previous.get('games', []) if x.get('app_id')}
@@ -96,7 +128,13 @@ def build(intel, chart, snapshot, previous, today, details):
     for original in intel['preorders']:
         if original.get('regions') and not set(original['regions']) & {'tw','hk','mo'}:
             continue
-        entry(original.copy(), ios_id(original))
+        record = entry(original.copy(), ios_id(original))
+        # Only accept a reviewed regional report. A media lead gaining a Taiwan
+        # store link during the join below is not evidence of a local campaign.
+        if ('tw' in (original.get('regions') or []) and original.get('url')
+                and re.search(r'巴哈|GNN|4Gamers|遊戲基地|MyCard', original.get('source') or '', re.I)
+                and '待複核' not in (original.get('status') or '')):
+            record['_tw_report'] = True
 
     for row in snapshot['items']:
         ident = row['id']
@@ -168,8 +206,19 @@ def build(intel, chart, snapshot, previous, today, details):
             g['genre'] = ' / '.join(x for x in app.get('genres', []) if x != '遊戲') or '遊戲'
             g['store_excerpt'] = (app.get('description') or '').strip()[:210]
 
+    ranks = {str(x['id']): x['rank'] for x in tw.get('grossing', [])
+             if isinstance(x.get('rank'), int) and 1 <= x['rank'] <= 100}
+    if ranks:
+        chart_date = dt.datetime.fromisoformat(chart['fetched_at']).astimezone(TAIPEI).date().isoformat()
+    selected = []
     for g in games:
         ident = g.get('app_id')
+        if ident in ranks:
+            g['tw_grossing'] = dict(rank=ranks[ident], date=chart_date)
+        elif old.get(ident, {}).get('tw_grossing'):
+            g['tw_grossing'] = old[ident]['tw_grossing']
+        if g.get('tw_grossing', {}).get('date', '') < cutoff:
+            g.pop('tw_grossing', None)
         if g.get('ios_release_date') and not g.get('launch_date'):
             g['status'] = 'iOS 商店已上架'
         if g.get('apple_date') and g.get('expected_month') == g['apple_date'][:7]:
@@ -178,15 +227,21 @@ def build(intel, chart, snapshot, previous, today, details):
             rank, name = RANKS[ident]
             g['appmagic'] = dict(rank=rank, title=name, date='2026-12-29', url=APP_MAGIC)
         g['brands'] = watched(g, intel['publisher_watch'])
-        g['focus'] = bool(g['brands'] or g.get('focus'))
-        g['pick'] = g['game'] in PICKS
+        g['focus'] = bool(g['brands'] or g.get('auto_ios') or
+                          (g.get('focus') and not g.get('chart_release')))
+        g['pick'] = ident in PICKS
+        reason = selection_reason(g, g.pop('_tw_report', False))
+        if not reason:
+            continue
+        g['selection_reason'] = reason
+        selected.append(g)
         tokens = [g['game'],g.get('publisher'),g.get('genre'),*g['brands'],*g.get('aliases', [])]
         g['simplified'] = ' '.join(text for t in tokens if t and (text := simplify(t)) != t)
         if g.get('ios_release_date') or g.get('launch_date'):
             for field in ('estimated_window','ios_expected_date','expected_date','expected_month'):
                 g.pop(field, None)
-    return dict(games=games, qimai_observed=snapshot['observed_on'], qimai_url=snapshot['url'],
-                qimai_count=len(snapshot['items']), sync_date=today.isoformat())
+    return dict(games=selected, qimai_observed=snapshot['observed_on'], qimai_url=snapshot['url'],
+                qimai_count=sum(1 for g in selected if g.get('qimai_date')), sync_date=today.isoformat())
 
 
 def main():

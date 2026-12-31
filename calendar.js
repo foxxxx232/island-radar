@@ -9,7 +9,7 @@ function createReleaseCalendar({state,view,render,header,escapeHtml:h,url,publis
  const names=g=>[g.game,g.publisher,g.seller,g.genre,g.simplified,...(g.aliases||[]),...(g.brands||[]),...(g.signals||[]),g.appmagic?.title,g.app_id].join(' ');
  const normal=s=>s.normalize('NFKC').toLowerCase().replace(/[\p{P}\s]/gu,'');
  const region=g=>(g.regions||[]).map(k=>markets[k]).filter(Boolean).join('、')||'地區待核實';
- const feed=()=>state.calendar?.games||state.intel?.preorders.filter(g=>!g.regions||g.regions.some(x=>markets[x]))||[];
+ const feed=()=>state.calendar?.games||[];
  const option=(v,name,sel)=>`<option value="${h(v)}" ${v===sel?'selected':''}>${h(name)}</option>`;
  const chip=(type,text)=>`<span class="rc-label ${type}">${h(text)}</span>`;
  const icon=g=>`<span class="rc-icon" aria-hidden="true">${h(Array.from(g.game)[0])}${g.icon?`<img loading="lazy" alt="" src="${url(g.icon)}" onerror="this.remove()">`:''}</span>`;
@@ -158,7 +158,8 @@ function createReleaseCalendar({state,view,render,header,escapeHtml:h,url,publis
   });
   const results=rows.filter(r=>byScope(r,f.scope)).sort(sortRows);
   const modes=[['month','月曆'],['list','跨月清單']];
-  const subtitle=meta?`七麥台灣遊戲預訂 ${meta.qimai_count} 款（${h(meta.qimai_observed)}） · 日曆更新 ${h(meta.sync_date)} · 預計日期可能調整`:'預訂清單尚未載入，暫時顯示現有情報，請重新刷新。';
+  const subtitle=meta?`台灣市場重點追蹤 · 七麥預訂入選 ${meta.qimai_count} 款（${h(meta.qimai_observed)}） · 日曆更新 ${h(meta.sync_date)}`:'預訂清單載入失敗，請重新刷新。';
+  if(!meta)return header('遊戲發行行事曆',subtitle);
   return header('遊戲發行行事曆',subtitle)+`<div class="rc">
    <div class="rc-bar">
     <div class="rc-modes">${modes.map(([k,label])=>`<button data-mode="${k}" aria-pressed="${f.mode===k}">${label}</button>`).join('')}</div>
@@ -167,9 +168,9 @@ function createReleaseCalendar({state,view,render,header,escapeHtml:h,url,publis
     <select id="intelBookingType" aria-label="類型">${['all','RPG','MMO','策略','動作','冒險','卡牌','模擬','休閒','解謎','競速','運動','音樂','桌遊','博弈','家庭','文字','知識問答'].map(k=>option(k,k==='all'?'全部類型':k,f.genre)).join('')}</select>
     <button data-rc="clear">重設</button>
    </div>
-   <div class="rc-tabs">${Object.entries(groups).map(([k,v])=>`<button data-scope="${k}" aria-pressed="${k===f.scope}">${v} <b>${rows.filter(r=>byScope(r,k)).length}</b></button>`).join('')}</div>
+   <div class="rc-tabs">${Object.entries(groups).filter(([k])=>k===f.scope||all.some(r=>byScope(r,k))).map(([k,v])=>`<button data-scope="${k}" aria-pressed="${k===f.scope}">${v} <b>${rows.filter(r=>byScope(r,k)).length}</b></button>`).join('')}</div>
    ${!results.length?empty():f.mode==='month'?calendar(results,now):listView(results)}
-   <p class="rc-foot">★ 依觀察名單的產品或帳號標示，未推定集團歸屬。精選為編輯挑選。商店上架與遊戲開服分開記錄，日期有差異時優先採用 Apple 資料。${link(meta?.qimai_url,'七麥預訂監控')}</p>
+   <p class="rc-foot">收錄重點廠商、編輯精選、台灣發行報導及近期進入台灣 iOS 遊戲暢銷榜前 100 名的產品。★ 代表觀察名單匹配。商店日期可能調整，開服以官方公告為準。${link(meta?.qimai_url,'七麥預訂監控')}</p>
    <details><summary>查看重點廠商名單（${state.intel?.publisher_watch?.length||0}）</summary>${publisherWatch()}</details></div>`;
  }
  function detail(index){
@@ -181,7 +182,7 @@ function createReleaseCalendar({state,view,render,header,escapeHtml:h,url,publis
   const facts=[
    ...r.events.map(e=>[e.label,e.date]),
    ...(g.expected_month&&!g.launch_date?[['媒體預計上線月份',g.expected_month]]:[]),
-   ...(g.qimai_date?[['七麥原列日期',g.qimai_date]]:[]),
+   ...(diff(g)?[['七麥原列日期',g.qimai_date]]:[]),
    ...(g.detected_at&&!g.registration_date?[['首次報導',g.detected_at]]:[])
   ];
   const links=[[g.ios_url,'App Store'],[g.gp_url,'Google Play'],[g.qimai_url,'七麥詳情'],[g.official_url,'官方網站'],
@@ -195,6 +196,7 @@ function createReleaseCalendar({state,view,render,header,escapeHtml:h,url,publis
    <div class="rc-facts">${facts.map(([title,date])=>`<div><small>${h(title)}</small><strong>${h(date)}</strong></div>`).join('')||'上市日期待確認'}</div>
    ${diff(g)||mediaDiff?`<p class="rc-warning">${mediaDiff?'媒體預計上市日與 iOS 商店排程不同，兩個日期分別標示。':'七麥與 Apple 日期不同，月曆採用 Apple 記錄。'}請以官方開服公告為準。</p>`:''}
    <p>${h(r.stage==='pending'?r.label:g.status||r.label)} · ${h(g.source)}${g.apple_checked?' · Apple 台灣核對於 '+h(g.apple_checked):g.qimai_date?' · Apple 尚未核實':''}</p>
+   ${g.selection_reason?'<p>收錄依據：'+h(g.selection_reason)+'</p>':''}
    ${g.brands?.length?'<p>觀察名單比對：'+h(g.brands.join('、'))+'（帳號或產品名稱相符）</p>':''}
    ${g.evidence&&!g.launch_date&&!g.ios_release_date?'<p>'+h(g.evidence)+'</p>':''}
    ${am?`<p>${link(am.url,'AppMagic 台灣 iOS 遊戲免費榜')} · ${h(am.date)} 第 ${h(am.rank)} 名 · ${h(am.title)}</p>`:''}
