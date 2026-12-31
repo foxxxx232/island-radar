@@ -34,7 +34,7 @@
       "app_id": "6789467258",
       "seller": "GORILLA ENTERTAINMENT PTE. LTD.",
       "tw_grossing": {
-        "rank": 58,
+        "rank": 61,
         "date": "2026-12-31"
       },
       "appmagic": {
@@ -438,7 +438,7 @@
       "app_id": "6757695187",
       "seller": "BILIBILI HK LIMITED",
       "tw_grossing": {
-        "rank": 42,
+        "rank": 52,
         "date": "2026-12-31"
       },
       "brands": [
@@ -570,7 +570,7 @@
       "app_id": "6780387121",
       "seller": "Hong Kong Just Game Technology Limited",
       "tw_grossing": {
-        "rank": 7,
+        "rank": 10,
         "date": "2026-12-31"
       },
       "brands": [
@@ -871,7 +871,7 @@
       "app_id": "6799903239",
       "seller": "HongKong Dreamgame Limited",
       "tw_grossing": {
-        "rank": 3,
+        "rank": 6,
         "date": "2026-12-31"
       },
       "brands": [],
@@ -948,7 +948,7 @@
       "app_id": "6758292278",
       "seller": "ELEMENTA GAMES PTE. LTD.",
       "tw_grossing": {
-        "rank": 87,
+        "rank": 89,
         "date": "2026-12-31"
       },
       "brands": [],
@@ -1741,10 +1741,10 @@
       "pick": false,
       "simplified": "斗阵派出所：警警有条 策略 / 娱乐",
       "tw_grossing": {
-        "rank": 64,
+        "rank": 59,
         "date": "2026-12-31"
       },
-      "selection_reason": "台灣 iOS 遊戲暢銷榜第 64 名（2026-12-31）"
+      "selection_reason": "台灣 iOS 遊戲暢銷榜第 59 名（2026-12-31）"
     },
     {
       "game": "封魔道士：鬼鎮摸金",
@@ -1775,10 +1775,10 @@
       "pick": false,
       "simplified": "封魔道士：鬼镇摸金",
       "tw_grossing": {
-        "rank": 80,
+        "rank": 64,
         "date": "2026-12-31"
       },
-      "selection_reason": "台灣 iOS 遊戲暢銷榜第 80 名（2026-12-31）"
+      "selection_reason": "台灣 iOS 遊戲暢銷榜第 64 名（2026-12-31）"
     },
     {
       "game": "天外星原：魔女覺醒",
@@ -1809,10 +1809,10 @@
       "pick": false,
       "simplified": "天外星原：魔女觉醒 动作 / 角色扮演",
       "tw_grossing": {
-        "rank": 33,
+        "rank": 38,
         "date": "2026-12-31"
       },
-      "selection_reason": "台灣 iOS 遊戲暢銷榜第 33 名（2026-12-31）"
+      "selection_reason": "台灣 iOS 遊戲暢銷榜第 38 名（2026-12-31）"
     },
     {
       "game": "怪物必須死",
@@ -1851,7 +1851,7 @@
       "pick": false,
       "simplified": "怪物必须死 休闲 / 策略 / 娱乐",
       "tw_grossing": {
-        "rank": 70,
+        "rank": 78,
         "date": "2026-12-31"
       },
       "selection_reason": "重點廠商觀察名單"
@@ -1887,7 +1887,7 @@
       "pick": false,
       "simplified": "三国志·战棋版 灵犀",
       "tw_grossing": {
-        "rank": 29,
+        "rank": 34,
         "date": "2026-12-31"
       },
       "selection_reason": "重點廠商觀察名單"
@@ -1921,10 +1921,10 @@
       "pick": false,
       "simplified": "我的斩魔刀：吞噬放置RPG 动作 / 角色扮演",
       "tw_grossing": {
-        "rank": 78,
+        "rank": 66,
         "date": "2026-12-31"
       },
-      "selection_reason": "台灣 iOS 遊戲暢銷榜第 78 名（2026-12-31）"
+      "selection_reason": "台灣 iOS 遊戲暢銷榜第 66 名（2026-12-31）"
     },
     {
       "game": "魔物獵人：旅人",
@@ -1955,10 +1955,10 @@
       "pick": false,
       "simplified": "魔物猎人：旅人 动作 / 角色扮演 / 娱乐",
       "tw_grossing": {
-        "rank": 31,
+        "rank": 35,
         "date": "2026-12-31"
       },
-      "selection_reason": "台灣 iOS 遊戲暢銷榜第 31 名（2026-12-31）"
+      "selection_reason": "台灣 iOS 遊戲暢銷榜第 35 名（2026-12-31）"
     },
     {
       "game": "遺棄之地TD",
@@ -1989,10 +1989,10 @@
       "pick": false,
       "simplified": "遗弃之地TD",
       "tw_grossing": {
-        "rank": 45,
+        "rank": 48,
         "date": "2026-12-31"
       },
-      "selection_reason": "台灣 iOS 遊戲暢銷榜第 45 名（2026-12-31）"
+      "selection_reason": "台灣 iOS 遊戲暢銷榜第 48 名（2026-12-31）"
     },
     {
       "game": "機動三國-送你5000抽不要太激動",
@@ -2023,10 +2023,10 @@
       "pick": false,
       "simplified": "机动三国-送你5000抽不要太激动",
       "tw_grossing": {
-        "rank": 51,
+        "rank": 53,
         "date": "2026-12-31"
       },
-      "selection_reason": "台灣 iOS 遊戲暢銷榜第 51 名（2026-12-31）"
+      "selection_reason": "台灣 iOS 遊戲暢銷榜第 53 名（2026-12-31）"
     },
     {
       "game": "王國W：血盟之誓",
@@ -2057,10 +2057,10 @@
       "pick": false,
       "simplified": "王国W：血盟之誓 角色扮演 / 冒险",
       "tw_grossing": {
-        "rank": 59,
+        "rank": 85,
         "date": "2026-12-31"
       },
-      "selection_reason": "台灣 iOS 遊戲暢銷榜第 59 名（2026-12-31）"
+      "selection_reason": "台灣 iOS 遊戲暢銷榜第 85 名（2026-12-31）"
     },
     {
       "game": "塔塔冒險隊",
@@ -2087,7 +2087,7 @@
       "genre": "休閒 / 角色扮演",
       "store_excerpt": "【收集！100+塔塔輕鬆拿下！】\n拒絕千篇一律的設計——流口水的靈果蛙、委屈臉的鴨梨……每一隻都可愛爆棚。新玩家首月就有機會收集所有塔塔！\n\n【進化！萌度爆表但實力超標！】\n餵食，進化，實力增強！一路到霸氣四階狀態！還能隨機觸發異色形態，看看你能解鎖多少？\n\n【對戰！部署陣營，和臭臭一較高下！】\n屬性相剋、陣型部署、流派組合任你玩轉，碾壓蜂擁而至的臭臭大軍！\n\n【建造！為塔塔打造專屬小家】\n一磚一瓦，幫塔塔們打造一座",
       "tw_grossing": {
-        "rank": 5,
+        "rank": 3,
         "date": "2026-12-31"
       },
       "appmagic": {
@@ -2103,6 +2103,40 @@
       "pick": false,
       "selection_reason": "重點廠商觀察名單",
       "simplified": "塔塔冒险队 休闲 / 角色扮演 莉莉丝"
+    },
+    {
+      "game": "StepHaven：計步器小鎮・療癒走路遊戲",
+      "publisher": "Brody Richmond",
+      "regions": [
+        "tw"
+      ],
+      "chart_release": true,
+      "source": "Apple 台灣商店",
+      "url": "https://apps.apple.com/tw/app/id6817135263",
+      "status": "iOS 商店已上架",
+      "app_id": "6817135263",
+      "ios_release_date": "2026-10-27",
+      "seller": "Brody Richmond",
+      "ios_url": "https://apps.apple.com/tw/app/id6817135263",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/3e/b8/c73eb81b-7090-180f-2693-e7fb3b736da2/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/20/57/3b/20573b3d-c781-618b-3fae-6685692a7b37/zh-Hant-1.1.1-01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/97/19/00/9719007f-ed9f-ad8b-8f9d-28349dcc65a8/zh-Hant-1.1.1-02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/1a/cd/461acd26-15cf-61eb-5138-c2a17be1273d/zh-Hant-1.1.1-03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/bb/ea/03bbea82-0a75-b8eb-7521-33708508e5b0/zh-Hant-1.1.1-04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/14/95/0a149575-84b6-35f4-7c65-c43985f6ce99/zh-Hant-1.1.1-05.png/320x480bb.jpg"
+      ],
+      "genre": "健康與健身 / 休閒 / 模擬",
+      "store_excerpt": "StepHaven 是一款用走路來玩的小鎮建造遊戲。你走的每一步，都會化為你親手蓋出來的東西：一棟小屋、一條花園小徑、一道瀑布，甚至是一整座照你心意設計的小鎮。\n\n出門散步，回家再把腦中的想法一步步蓋出來。操作簡單、畫面清爽，是讓人放鬆的療癒遊戲，也是輕鬆自在的走路遊戲。\n\n【快走一趟，蓋出第一條街】\nStepHaven 會從 Apple Health（「健康」App）讀取步數。口袋裡的 iPhone 或手腕上的 A",
+      "tw_grossing": {
+        "rank": 96,
+        "date": "2026-12-31"
+      },
+      "brands": [],
+      "focus": false,
+      "pick": false,
+      "selection_reason": "台灣 iOS 遊戲暢銷榜第 96 名（2026-12-31）",
+      "simplified": "StepHaven：计步器小镇・疗愈走路游戏 健康与健身 / 休闲 / 模拟"
     },
     {
       "gp_id": "com.dino.steeltw",
