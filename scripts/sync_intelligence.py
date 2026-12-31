@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Aggregate Taiwan mobile game news from multiple media search feeds; preserve curated evidence."""
+from focus import update_focus
 import json, pathlib, urllib.request, urllib.parse, xml.etree.ElementTree as ET, datetime, email.utils, re, difflib, time
 PATH=pathlib.Path("data/intelligence.json")
 data=json.loads(PATH.read_text(encoding="utf-8"))
@@ -243,17 +244,22 @@ for g in data["preorders"][:25]:
     except Exception as e:
         print("Preorder metadata lookup unavailable:",g.get("game"),str(e)[:100])
 
+upcoming=[]
+checked=set()
+today=now.astimezone(datetime.timezone(datetime.timedelta(hours=8))).date()
 # Audit known Apple developer IDs on each sync; preserve catalog evidence without
 # mistaking an App Store listing or historical app for an active preorder.
 for watch in data.get("publisher_watch", []):
     for ent in watch.get("entities", []):
-        match=re.search(r"apps\\.apple\\.com/[^/]+/developer/[^/]+/id(\\d+)",ent.get("url",""))
+        match=re.search(r"apps\.apple\.com/[^/]+/developer/(?:[^/]+/)?id(\d+)",ent.get("url",""))
         if not match:continue
         try:
             api="https://itunes.apple.com/lookup?"+urllib.parse.urlencode({"id":match.group(1),"entity":"software","country":"tw","limit":200})
             req=urllib.request.Request(api,headers={"User-Agent":"IslandRadar/1.0"})
             with urllib.request.urlopen(req,timeout=12) as response:
                 result=json.loads(response.read(3000000))
+            checked.add(match.group(1))
+            upcoming.extend((match.group(1),x) for x in result.get("results",[]) if x.get("wrapperType")=="software")
             apps=[{"title":x.get("trackName"),"app_id":x.get("trackId"),"bundle_id":x.get("bundleId"),"seller":x.get("sellerName"),"url":x.get("trackViewUrl"),"release_date":str(x.get("releaseDate",""))[:10]} for x in result.get("results",[]) if x.get("wrapperType")=="software" and x.get("trackName")]
             if apps:
                 ent["ios_catalog"]=apps[:120]
@@ -277,6 +283,10 @@ data["marketing_news_candidates"]=[n for n in data.get("news",[]) if n.get("publ
 # News is an evidence feed, not verified ad spend or a reliable forecast of launch dates.
 for section in ("preorders","news","editorial_news","topical_news","meme_trends","meme_candidates"):
     data[section]=[x for x in data.get(section,[]) if not blocked_source(x)]
+# Rebuild only generated records for successfully queried developers.
+data["preorders"]=[g for g in data["preorders"] if not g.get("auto_ios") or
+                   (g.get("developer_id") not in checked and g["ios_expected_date"]>today.isoformat())]
+update_focus(data,today,upcoming)
 data["updated_at"]=now.isoformat()
 data["news_count"]=len(data["news"])
 PATH.write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding="utf-8")
