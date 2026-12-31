@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Aggregate Taiwan mobile game news from multiple media search feeds; preserve curated evidence."""
-from focus import update_focus, key
+from focus import update_focus, key as game_key
 import json, pathlib, urllib.request, urllib.parse, xml.etree.ElementTree as ET, datetime, email.utils, re, difflib, time
 PATH=pathlib.Path("data/intelligence.json")
 data=json.loads(PATH.read_text(encoding="utf-8"))
@@ -189,7 +189,7 @@ for label,query in meme_queries:
     except Exception as e:print("Meme discovery unavailable",label,str(e)[:120])
 data["meme_candidates"]=sorted(meme_candidates.values(),key=lambda x:x["published_at"],reverse=True)[:40]
 # Candidate preregistrations from media headlines, distinctly separated from confirmed official dates.
-known_names={key(alias) for g in data["preorders"] if g.get("status")!="媒體預約線索（待複核）"
+known_names={game_key(alias) for g in data["preorders"] if g.get("status")!="媒體預約線索（待複核）"
              for alias in [g["game"],*g.get("aliases",[])]}
 candidates=[]
 for article in data["news"]:
@@ -199,8 +199,8 @@ for article in data["news"]:
     m=re.search(r"《([^》]{2,45})》",article["title"])
     if not m:continue
     game=m.group(1).strip()
-    if key(game) in known_names:continue
-    known_names.add(key(game))
+    if game_key(game) in known_names:continue
+    known_names.add(game_key(game))
     candidates.append({"game":game,"publisher":"待核實","status":"媒體預約線索（待複核）",
         "registration_date":None,"detected_at":article.get("published_at"),"expected_date":None,"estimate":"上市時間未公布",
         "evidence":"新聞標題提及預約，未確認官方預約頁或上市日期",
