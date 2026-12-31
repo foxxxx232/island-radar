@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T01:54:41.062864+00:00",
+  "updated_at": "2026-12-31T02:31:40.826273+00:00",
   "source_policy": "All curated records cite public articles. Campaign activity does not prove ad spend. Future dates are only estimates when explicitly labelled.",
   "campaigns": [
     {
@@ -581,22 +581,6 @@
       "ios_url": "https://apps.apple.com/tw/app/id6841493968"
     },
     {
-      "game": "百鬼夜：天師出山",
-      "publisher": "待核實",
-      "status": "媒體預約線索（待複核）",
-      "registration_date": null,
-      "detected_at": "2026-12-28",
-      "expected_date": null,
-      "estimate": "上市時間未公布",
-      "evidence": "新聞標題提及預約，未確認官方預約頁或上市日期",
-      "source": "遊戲基地Gamebase",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DS2VBNVRvZEo5YzZmTm5sT0hjRDAweHlTOTBseUhKSG5FYV95TjBoOGN5MzdLbktsbzk0OVNCNGtHSkExaDFZXy1XdnVOX3dzODFneUd0cDNLckZ3V1E?oc=5",
-      "genre": "待確認",
-      "signals": [
-        "媒體預約線索"
-      ]
-    },
-    {
       "game": "RO 仙境傳說：放置冒險記",
       "publisher": "Gravity Game Vision Limited",
       "status": "台港澳事前預約",
@@ -718,7 +702,9 @@
         "tw",
         "hk"
       ],
-      "registration_date_source": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQbFJTOVB0SjctN1pTSHNodkNiY01KMGtEdjAzN3dPc2hiT3BQNUZKSXVfel81Z29YcHd0Vi1NU2JRV2s4Z1ZBcFlUallZUHE5bnlkUzUyRUVNN0hjWG9xY0FDcC1faUtCRndWM0pORXgwTS0zSlFlOE44SzNVbW9wNGI5VWdmSi1hR01KZWxwbDdZdXgwMVlxUE5IZDVObE9JbVVieEhuUVZId0M1TG1VUF9mcEtpN1VVUjlTb0JwbFNGbE5GUmNyUDJOTTZUNWlEUjIxWWdCOE1VTW4yMW4zWS13V0tNLXU3NnZGeHJqOUR5SVVkeFFnSDN1RnFSaE9hNE1zQUsxakYtTWstSWRaTHJJRDh5N0l0NEhWMkNTS09wX0pvQ2dsSWlIYWhnM3kyX0R5Q3Y0UE5YRUhySlU0YjhxbUpNdFN1aDgxVDdXckNTS2RDNVg0aWpDTWZld19FWG5ibA?oc=5"
+      "registration_date_source": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQbFJTOVB0SjctN1pTSHNodkNiY01KMGtEdjAzN3dPc2hiT3BQNUZKSXVfel81Z29YcHd0Vi1NU2JRV2s4Z1ZBcFlUallZUHE5bnlkUzUyRUVNN0hjWG9xY0FDcC1faUtCRndWM0pORXgwTS0zSlFlOE44SzNVbW9wNGI5VWdmSi1hR01KZWxwbDdZdXgwMVlxUE5IZDVObE9JbVVieEhuUVZId0M1TG1VUF9mcEtpN1VVUjlTb0JwbFNGbE5GUmNyUDJOTTZUNWlEUjIxWWdCOE1VTW4yMW4zWS13V0tNLXU3NnZGeHJqOUR5SVVkeFFnSDN1RnFSaE9hNE1zQUsxakYtTWstSWRaTHJJRDh5N0l0NEhWMkNTS09wX0pvQ2dsSWlIYWhnM3kyX0R5Q3Y0UE5YRUhySlU0YjhxbUpNdFN1aDgxVDdXckNTS2RDNVg0aWpDTWZld19FWG5ibA?oc=5",
+      "estimated_window": "2027-01-14 ～ 2027-03-15",
+      "estimated_method": "僅依預約開啟日推算 30–90 天觀察窗，低信心、非官方預測"
     },
     {
       "game": "雷霆戰機：集結",
@@ -824,6 +810,22 @@
       "ios_url": "https://apps.apple.com/tw/app/id6805020515",
       "evidence": "與觀察名單中的《時光大爆炸》共用同一 App Store 開發者帳號 U-LIKE ENTERTAINMENT LIMITED，僅供追蹤，不代表已核實集團關係。",
       "focus": true
+    },
+    {
+      "game": "百鬼夜：天師出山",
+      "publisher": "待核實",
+      "status": "媒體預約線索（待複核）",
+      "registration_date": null,
+      "detected_at": "2026-12-28",
+      "expected_date": null,
+      "estimate": "上市時間未公布",
+      "evidence": "新聞標題提及預約，未確認官方預約頁或上市日期",
+      "source": "遊戲基地Gamebase",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DS2VBNVRvZEo5YzZmTm5sT0hjRDAweHlTOTBseUhKSG5FYV95TjBoOGN5MzdLbktsbzk0OVNCNGtHSkExaDFZXy1XdnVOX3dzODFneUd0cDNLckZ3V1E?oc=5",
+      "genre": "待確認",
+      "signals": [
+        "媒體預約線索"
+      ]
     }
   ],
   "news": [
@@ -2398,7 +2400,154 @@
         {
           "platform": "App Store 開發者",
           "name": "sp_games（SSS冒險家）",
-          "url": "https://apps.apple.com/tw/developer/sp-games/id1629172529"
+          "url": "https://apps.apple.com/tw/developer/sp-games/id1629172529",
+          "ios_catalog": [
+            {
+              "title": "暮色雙城",
+              "app_id": 1645036328,
+              "bundle_id": "com.taigusec.iostw",
+              "seller": "SPGame Co., Limited",
+              "url": "https://apps.apple.com/tw/app/%E6%9A%AE%E8%89%B2%E9%9B%99%E5%9F%8E/id1645036328?uo=4",
+              "release_date": "2023-03-05"
+            },
+            {
+              "title": "獸族之怒",
+              "app_id": 6450161259,
+              "bundle_id": "com.borcht.twios",
+              "seller": "SPGame Co., Limited",
+              "url": "https://apps.apple.com/tw/app/%E7%8D%B8%E6%97%8F%E4%B9%8B%E6%80%92/id6450161259?uo=4",
+              "release_date": "2024-03-12"
+            },
+            {
+              "title": "向殭屍開炮",
+              "app_id": 6480025909,
+              "bundle_id": "com.walkzom.iosgl",
+              "seller": "SPGame Co., Limited",
+              "url": "https://apps.apple.com/tw/app/%E5%90%91%E6%AE%AD%E5%B1%8D%E9%96%8B%E7%82%AE/id6480025909?uo=4",
+              "release_date": "2024-05-07"
+            },
+            {
+              "title": "聖鑰",
+              "app_id": 1615739802,
+              "bundle_id": "com.jiumengsp.twios",
+              "seller": "SPGame Co., Limited",
+              "url": "https://apps.apple.com/tw/app/%E8%81%96%E9%91%B0/id1615739802?uo=4",
+              "release_date": "2022-06-07"
+            },
+            {
+              "title": "源進化",
+              "app_id": 6463404813,
+              "bundle_id": "com.yzysp.iostw",
+              "seller": "SPGame Co., Limited",
+              "url": "https://apps.apple.com/tw/app/%E6%BA%90%E9%80%B2%E5%8C%96/id6463404813?uo=4",
+              "release_date": "2023-12-26"
+            },
+            {
+              "title": "侍寢三國志-屍亂天下",
+              "app_id": 1635530810,
+              "bundle_id": "com.thguotw.ios",
+              "seller": "SPGame Co., Limited",
+              "url": "https://apps.apple.com/tw/app/%E4%BE%8D%E5%AF%A2%E4%B8%89%E5%9C%8B%E5%BF%97-%E5%B1%8D%E4%BA%82%E5%A4%A9%E4%B8%8B/id1635530810?uo=4",
+              "release_date": "2022-11-15"
+            },
+            {
+              "title": "最後的道長",
+              "app_id": 6475278898,
+              "bundle_id": "com.zhangdao.iostw",
+              "seller": "SPGame Co., Limited",
+              "url": "https://apps.apple.com/tw/app/%E6%9C%80%E5%BE%8C%E7%9A%84%E9%81%93%E9%95%B7/id6475278898?uo=4",
+              "release_date": "2024-09-10"
+            },
+            {
+              "title": "不朽地牢",
+              "app_id": 6741502281,
+              "bundle_id": "com.godplace.twios",
+              "seller": "SPGame Co., Limited",
+              "url": "https://apps.apple.com/tw/app/%E4%B8%8D%E6%9C%BD%E5%9C%B0%E7%89%A2/id6741502281?uo=4",
+              "release_date": "2025-05-22"
+            },
+            {
+              "title": "鈔能力成仙：開局紅包一百億",
+              "app_id": 6504841121,
+              "bundle_id": "com.dreamv2.iostw",
+              "seller": "SPGame Co., Limited",
+              "url": "https://apps.apple.com/tw/app/%E9%88%94%E8%83%BD%E5%8A%9B%E6%88%90%E4%BB%99-%E9%96%8B%E5%B1%80%E7%B4%85%E5%8C%85%E4%B8%80%E7%99%BE%E5%84%84/id6504841121?uo=4",
+              "release_date": "2025-04-01"
+            },
+            {
+              "title": "邪門鬼道",
+              "app_id": 6743704037,
+              "bundle_id": "com.v20.iostw",
+              "seller": "SPGame Co., Limited",
+              "url": "https://apps.apple.com/tw/app/%E9%82%AA%E9%96%80%E9%AC%BC%E9%81%93/id6743704037?uo=4",
+              "release_date": "2025-09-03"
+            },
+            {
+              "title": "江湖有詭",
+              "app_id": 6743163616,
+              "bundle_id": "com.xone.iostw",
+              "seller": "SPGame Co., Limited",
+              "url": "https://apps.apple.com/tw/app/%E6%B1%9F%E6%B9%96%E6%9C%89%E8%A9%AD/id6743163616?uo=4",
+              "release_date": "2025-12-05"
+            },
+            {
+              "title": "萌混成仙",
+              "app_id": 6807615301,
+              "bundle_id": "com.yjhs.iostw",
+              "seller": "SPGame Co., Limited",
+              "url": "https://apps.apple.com/tw/app/%E8%90%8C%E6%B7%B7%E6%88%90%E4%BB%99/id6807615301?uo=4",
+              "release_date": "2026-11-18"
+            },
+            {
+              "title": "極樂仙途",
+              "app_id": 6746600646,
+              "bundle_id": "com.godlord.twios",
+              "seller": "SPGame Co., Limited",
+              "url": "https://apps.apple.com/tw/app/%E6%A5%B5%E6%A8%82%E4%BB%99%E9%80%94/id6746600646?uo=4",
+              "release_date": "2026-03-16"
+            },
+            {
+              "title": "猛鬼三國-三國暗黑卡牌RPG",
+              "app_id": 6803310427,
+              "bundle_id": "com.thrmeng.iostw",
+              "seller": "SPGame Co., Limited",
+              "url": "https://apps.apple.com/tw/app/%E7%8C%9B%E9%AC%BC%E4%B8%89%E5%9C%8B-%E4%B8%89%E5%9C%8B%E6%9A%97%E9%BB%91%E5%8D%A1%E7%89%8Crpg/id6803310427?uo=4",
+              "release_date": "2026-08-22"
+            },
+            {
+              "title": "最強劍尊",
+              "app_id": 6812674614,
+              "bundle_id": "com.zoymj.iostw",
+              "seller": "SPGame Co., Limited",
+              "url": "https://apps.apple.com/tw/app/%E6%9C%80%E5%BC%B7%E5%8A%8D%E5%B0%8A/id6812674614?uo=4",
+              "release_date": "2026-10-30"
+            },
+            {
+              "title": "SSS冒險家",
+              "app_id": 6810494758,
+              "bundle_id": "com.mxds.iostw",
+              "seller": "SPGame Co., Limited",
+              "url": "https://apps.apple.com/tw/app/sss%E5%86%92%E9%9A%AA%E5%AE%B6/id6810494758?uo=4",
+              "release_date": "2026-10-08"
+            },
+            {
+              "title": "天命：六道輪迴",
+              "app_id": 6785414379,
+              "bundle_id": "com.ldlhxy.iostw",
+              "seller": "SPGame Co., Limited",
+              "url": "https://apps.apple.com/tw/app/%E5%A4%A9%E5%91%BD-%E5%85%AD%E9%81%93%E8%BC%AA%E8%BF%B4/id6785414379?uo=4",
+              "release_date": "2026-07-20"
+            },
+            {
+              "title": "風之龍：失落之歌",
+              "app_id": 6810034441,
+              "bundle_id": "com.gzlxfs.iostw",
+              "seller": "SPGame Co., Limited",
+              "url": "https://apps.apple.com/tw/app/%E9%A2%A8%E4%B9%8B%E9%BE%8D-%E5%A4%B1%E8%90%BD%E4%B9%8B%E6%AD%8C/id6810034441?uo=4",
+              "release_date": "2026-09-16"
+            }
+          ],
+          "catalog_checked_at": "2026-12-31"
         }
       ],
       "products": [
@@ -2425,7 +2574,42 @@
         {
           "platform": "App Store 開發者",
           "name": "JOYSTAR GAME INFORMATION TECHNOLOGY CO.,LIMITED（青丘世界：黄泉契-孫淑媚傾情代言）",
-          "url": "https://apps.apple.com/tw/developer/joystar-game-information-technology-co-limited/id1818294274"
+          "url": "https://apps.apple.com/tw/developer/joystar-game-information-technology-co-limited/id1818294274",
+          "ios_catalog": [
+            {
+              "title": "青丘世界：黄泉契-孫淑媚傾情代言",
+              "app_id": 6759824994,
+              "bundle_id": "com.fox.jstwios",
+              "seller": "JOYSTAR GAME INFORMATION TECHNOLOGY CO.,LIMITED",
+              "url": "https://apps.apple.com/tw/app/%E9%9D%92%E4%B8%98%E4%B8%96%E7%95%8C-%E9%BB%84%E6%B3%89%E5%A5%91-%E5%AD%AB%E6%B7%91%E5%AA%9A%E5%82%BE%E6%83%85%E4%BB%A3%E8%A8%80/id6759824994?uo=4",
+              "release_date": "2026-05-27"
+            },
+            {
+              "title": "獵風傳說：石器大作戰",
+              "app_id": 6749134602,
+              "bundle_id": "com.lfcs.jstwios",
+              "seller": "JOYSTAR GAME INFORMATION TECHNOLOGY CO.,LIMITED",
+              "url": "https://apps.apple.com/tw/app/%E7%8D%B5%E9%A2%A8%E5%82%B3%E8%AA%AA-%E7%9F%B3%E5%99%A8%E5%A4%A7%E4%BD%9C%E6%88%B0/id6749134602?uo=4",
+              "release_date": "2025-12-03"
+            },
+            {
+              "title": "鬥破蒼穹M：少年崛起--動畫正版授權",
+              "app_id": 6761587218,
+              "bundle_id": "com.joystar.btthios",
+              "seller": "JOYSTAR GAME INFORMATION TECHNOLOGY CO.,LIMITED",
+              "url": "https://apps.apple.com/tw/app/%E9%AC%A5%E7%A0%B4%E8%92%BC%E7%A9%B9m-%E5%B0%91%E5%B9%B4%E5%B4%9B%E8%B5%B7-%E5%8B%95%E7%95%AB%E6%AD%A3%E7%89%88%E6%8E%88%E6%AC%8A/id6761587218?uo=4",
+              "release_date": "2026-08-19"
+            },
+            {
+              "title": "癲狂三國：少年無雙",
+              "app_id": 6785822422,
+              "bundle_id": "com.tkav2.twios",
+              "seller": "JOYSTAR GAME INFORMATION TECHNOLOGY CO.,LIMITED",
+              "url": "https://apps.apple.com/tw/app/%E7%99%B2%E7%8B%82%E4%B8%89%E5%9C%8B-%E5%B0%91%E5%B9%B4%E7%84%A1%E9%9B%99/id6785822422?uo=4",
+              "release_date": "2026-09-23"
+            }
+          ],
+          "catalog_checked_at": "2026-12-31"
         }
       ],
       "products": [
@@ -2476,7 +2660,98 @@
         {
           "platform": "App Store 開發者",
           "name": "U-LIKE ENTERTAINMENT LIMITED（時光大爆炸）",
-          "url": "https://apps.apple.com/tw/developer/u-like-entertainment-limited/id1304085689"
+          "url": "https://apps.apple.com/tw/developer/u-like-entertainment-limited/id1304085689",
+          "ios_catalog": [
+            {
+              "title": "叫我大掌櫃",
+              "app_id": 1492885094,
+              "bundle_id": "com.gm99.dzg.ios",
+              "seller": "U-LIKE ENTERTAINMENT LIMITED",
+              "url": "https://apps.apple.com/tw/app/%E5%8F%AB%E6%88%91%E5%A4%A7%E6%8E%8C%E6%AB%83/id1492885094?uo=4",
+              "release_date": "2020-09-09"
+            },
+            {
+              "title": "奇蹟MU:跨時代",
+              "app_id": 1487438906,
+              "bundle_id": "com.gm99.mus.ios",
+              "seller": "U-LIKE ENTERTAINMENT LIMITED",
+              "url": "https://apps.apple.com/tw/app/%E5%A5%87%E8%B9%9Fmu-%E8%B7%A8%E6%99%82%E4%BB%A3/id1487438906?uo=4",
+              "release_date": "2020-02-18"
+            },
+            {
+              "title": "極速三國：一秒開戰",
+              "app_id": 6499518389,
+              "bundle_id": "com.global.bytw.ios",
+              "seller": "U-LIKE ENTERTAINMENT LIMITED",
+              "url": "https://apps.apple.com/tw/app/%E6%A5%B5%E9%80%9F%E4%B8%89%E5%9C%8B-%E4%B8%80%E7%A7%92%E9%96%8B%E6%88%B0/id6499518389?uo=4",
+              "release_date": "2024-07-10"
+            },
+            {
+              "title": "斗羅大陸：獵魂世界",
+              "app_id": 6738236172,
+              "bundle_id": "com.global.slmmo.ios",
+              "seller": "U-LIKE ENTERTAINMENT LIMITED",
+              "url": "https://apps.apple.com/tw/app/%E6%96%97%E7%BE%85%E5%A4%A7%E9%99%B8-%E7%8D%B5%E9%AD%82%E4%B8%96%E7%95%8C/id6738236172?uo=4",
+              "release_date": "2025-07-10"
+            },
+            {
+              "title": "斗羅大陸-世上沒有廢物的武魂",
+              "app_id": 1466751104,
+              "bundle_id": "com.gm99.wuhun.ios",
+              "seller": "U-LIKE ENTERTAINMENT LIMITED",
+              "url": "https://apps.apple.com/tw/app/%E6%96%97%E7%BE%85%E5%A4%A7%E9%99%B8-%E4%B8%96%E4%B8%8A%E6%B2%92%E6%9C%89%E5%BB%A2%E7%89%A9%E7%9A%84%E6%AD%A6%E9%AD%82/id1466751104?uo=4",
+              "release_date": "2019-06-13"
+            },
+            {
+              "title": "破局：三國終章",
+              "app_id": 1515418164,
+              "bundle_id": "com.gm99.kd.ios",
+              "seller": "U-LIKE ENTERTAINMENT LIMITED",
+              "url": "https://apps.apple.com/tw/app/%E7%A0%B4%E5%B1%80-%E4%B8%89%E5%9C%8B%E7%B5%82%E7%AB%A0/id1515418164?uo=4",
+              "release_date": "2020-08-20"
+            },
+            {
+              "title": "時光大爆炸",
+              "app_id": 6738897614,
+              "bundle_id": "com.global.sgdbztw.ios",
+              "seller": "U-LIKE ENTERTAINMENT LIMITED",
+              "url": "https://apps.apple.com/tw/app/%E6%99%82%E5%85%89%E5%A4%A7%E7%88%86%E7%82%B8/id6738897614?uo=4",
+              "release_date": "2025-03-26"
+            },
+            {
+              "title": "醫起救世界：鼠裡逃生",
+              "app_id": 6760538120,
+              "bundle_id": "com.phstw.global.ios",
+              "seller": "U-LIKE ENTERTAINMENT LIMITED",
+              "url": "https://apps.apple.com/tw/app/%E9%86%AB%E8%B5%B7%E6%95%91%E4%B8%96%E7%95%8C-%E9%BC%A0%E8%A3%A1%E9%80%83%E7%94%9F/id6760538120?uo=4",
+              "release_date": "2026-07-22"
+            },
+            {
+              "title": "日理萬姬-全球版",
+              "app_id": 1505495129,
+              "bundle_id": "prince.mjw.com",
+              "seller": "U-LIKE ENTERTAINMENT LIMITED",
+              "url": "https://apps.apple.com/tw/app/%E6%97%A5%E7%90%86%E8%90%AC%E5%A7%AC-%E5%85%A8%E7%90%83%E7%89%88/id1505495129?uo=4",
+              "release_date": "2020-07-01"
+            },
+            {
+              "title": "贅婿：婿勢待發",
+              "app_id": 6805020515,
+              "bundle_id": "com.global.zx.ios",
+              "seller": "U-LIKE ENTERTAINMENT LIMITED",
+              "url": "https://apps.apple.com/tw/app/%E8%B4%85%E5%A9%BF-%E5%A9%BF%E5%8B%A2%E5%BE%85%E7%99%BC/id6805020515?uo=4",
+              "release_date": "2027-01-06"
+            },
+            {
+              "title": "錢途無量",
+              "app_id": 6774507637,
+              "bundle_id": "com.global.sdtw.ios",
+              "seller": "U-LIKE ENTERTAINMENT LIMITED",
+              "url": "https://apps.apple.com/tw/app/%E9%8C%A2%E9%80%94%E7%84%A1%E9%87%8F/id6774507637?uo=4",
+              "release_date": "2026-08-13"
+            }
+          ],
+          "catalog_checked_at": "2026-12-31"
         }
       ],
       "products": [
@@ -2512,7 +2787,34 @@
         {
           "platform": "App Store 開發者",
           "name": "Hong Kong Just Game Technology Limited（瘋狂水世界）",
-          "url": "https://apps.apple.com/tw/developer/hong-kong-just-game-technology-limited/id1478407605"
+          "url": "https://apps.apple.com/tw/developer/hong-kong-just-game-technology-limited/id1478407605",
+          "ios_catalog": [
+            {
+              "title": "瘋狂水世界",
+              "app_id": 6780387121,
+              "bundle_id": "com.iyagames.flotshelter.global",
+              "seller": "Hong Kong Just Game Technology Limited",
+              "url": "https://apps.apple.com/tw/app/%E7%98%8B%E7%8B%82%E6%B0%B4%E4%B8%96%E7%95%8C/id6780387121?uo=4",
+              "release_date": "2026-09-01"
+            },
+            {
+              "title": "大老闆-人生赢家",
+              "app_id": 1478408542,
+              "bundle_id": "ioa.iyagame.richman",
+              "seller": "Hong Kong Just Game Technology Limited",
+              "url": "https://apps.apple.com/tw/app/%E5%A4%A7%E8%80%81%E9%97%86-%E4%BA%BA%E7%94%9F%E8%B5%A2%E5%AE%B6/id1478408542?uo=4",
+              "release_date": "2019-12-04"
+            },
+            {
+              "title": "娛樂大明星",
+              "app_id": 1499588392,
+              "bundle_id": "ioa.entertainment.idoa",
+              "seller": "Hong Kong Just Game Technology Limited",
+              "url": "https://apps.apple.com/tw/app/%E5%A8%9B%E6%A8%82%E5%A4%A7%E6%98%8E%E6%98%9F/id1499588392?uo=4",
+              "release_date": "2020-05-12"
+            }
+          ],
+          "catalog_checked_at": "2026-12-31"
         }
       ],
       "products": [
@@ -2559,7 +2861,74 @@
         {
           "platform": "App Store 開發者",
           "name": "Farlight Games（塔塔冒險隊）",
-          "url": "https://apps.apple.com/tw/developer/farlight-games/id1605558679"
+          "url": "https://apps.apple.com/tw/developer/farlight-games/id1605558679",
+          "ios_catalog": [
+            {
+              "title": "萬龍覺醒",
+              "app_id": 6456887584,
+              "bundle_id": "com.farlightgames.samo.ios.tw",
+              "seller": "FARLIGHT PTE. LTD.",
+              "url": "https://apps.apple.com/tw/app/%E8%90%AC%E9%BE%8D%E8%A6%BA%E9%86%92/id6456887584?uo=4",
+              "release_date": "2023-10-26"
+            },
+            {
+              "title": "劍與遠征：啟程",
+              "app_id": 1628970855,
+              "bundle_id": "com.farlightgames.igame.ios",
+              "seller": "FARLIGHT PTE. LTD.",
+              "url": "https://apps.apple.com/tw/app/%E5%8A%8D%E8%88%87%E9%81%A0%E5%BE%81-%E5%95%9F%E7%A8%8B/id1628970855?uo=4",
+              "release_date": "2024-08-08"
+            },
+            {
+              "title": "劍與遠征",
+              "app_id": 1459091694,
+              "bundle_id": "com.lilithgame.hgame.ios.tw",
+              "seller": "FARLIGHT PTE. LTD.",
+              "url": "https://apps.apple.com/tw/app/%E5%8A%8D%E8%88%87%E9%81%A0%E5%BE%81/id1459091694?uo=4",
+              "release_date": "2019-07-31"
+            },
+            {
+              "title": "塔塔冒險隊",
+              "app_id": 6741567125,
+              "bundle_id": "com.farlightgames.pgame.ios",
+              "seller": "FARLIGHT PTE. LTD.",
+              "url": "https://apps.apple.com/tw/app/%E5%A1%94%E5%A1%94%E5%86%92%E9%9A%AA%E9%9A%8A/id6741567125?uo=4",
+              "release_date": "2026-08-27"
+            },
+            {
+              "title": "戰火勛章：狙擊行動",
+              "app_id": 1568626146,
+              "bundle_id": "com.lilithgames.wgame.ios.tw",
+              "seller": "FARLIGHT PTE. LTD.",
+              "url": "https://apps.apple.com/tw/app/%E6%88%B0%E7%81%AB%E5%8B%9B%E7%AB%A0-%E7%8B%99%E6%93%8A%E8%A1%8C%E5%8B%95/id1568626146?uo=4",
+              "release_date": "2021-09-15"
+            },
+            {
+              "title": "眾神派對",
+              "app_id": 1659367025,
+              "bundle_id": "com.farlightgames.xgame.ios.tw",
+              "seller": "FARLIGHT PTE. LTD.",
+              "url": "https://apps.apple.com/tw/app/%E7%9C%BE%E7%A5%9E%E6%B4%BE%E5%B0%8D/id1659367025?uo=4",
+              "release_date": "2023-03-29"
+            },
+            {
+              "title": "小冰冰傳奇：回到最初",
+              "app_id": 6478289988,
+              "bundle_id": "com.farlightgames.dgame.ios.apac",
+              "seller": "FARLIGHT PTE. LTD.",
+              "url": "https://apps.apple.com/tw/app/%E5%B0%8F%E5%86%B0%E5%86%B0%E5%82%B3%E5%A5%87-%E5%9B%9E%E5%88%B0%E6%9C%80%E5%88%9D/id6478289988?uo=4",
+              "release_date": "2024-11-21"
+            },
+            {
+              "title": "集結啦！帕萌獸",
+              "app_id": 6756285876,
+              "bundle_id": "com.farlight.palmon.ios.tw",
+              "seller": "FARLIGHT PTE. LTD.",
+              "url": "https://apps.apple.com/tw/app/%E9%9B%86%E7%B5%90%E5%95%A6-%E5%B8%95%E8%90%8C%E7%8D%B8/id6756285876?uo=4",
+              "release_date": "2026-02-05"
+            }
+          ],
+          "catalog_checked_at": "2026-12-31"
         }
       ],
       "products": [
@@ -2588,7 +2957,58 @@
         {
           "platform": "App Store 開發者",
           "name": "BILIBILI HK LIMITED（BanG Dream! 交織的樂章）",
-          "url": "https://apps.apple.com/tw/developer/bilibili-hk-limited/id1382536367"
+          "url": "https://apps.apple.com/tw/developer/bilibili-hk-limited/id1382536367",
+          "ios_catalog": [
+            {
+              "title": "咒術迴戰 幻影夜行",
+              "app_id": 6475925341,
+              "bundle_id": "com.bilibilihk.jujutsuphanparaios",
+              "seller": "BILIBILI HK LIMITED",
+              "url": "https://apps.apple.com/tw/app/%E5%92%92%E8%A1%93%E8%BF%B4%E6%88%B0-%E5%B9%BB%E5%BD%B1%E5%A4%9C%E8%A1%8C/id6475925341?uo=4",
+              "release_date": "2024-11-05"
+            },
+            {
+              "title": "三國：謀定天下",
+              "app_id": 6752602491,
+              "bundle_id": "com.bhk.ios.newslgfz",
+              "seller": "BILIBILI HK LIMITED",
+              "url": "https://apps.apple.com/tw/app/%E4%B8%89%E5%9C%8B-%E8%AC%80%E5%AE%9A%E5%A4%A9%E4%B8%8B/id6752602491?uo=4",
+              "release_date": "2026-01-20"
+            },
+            {
+              "title": "閃耀吧！嚕咪",
+              "app_id": 6754979232,
+              "bundle_id": "com.bilibili.lumi",
+              "seller": "BILIBILI HK LIMITED",
+              "url": "https://apps.apple.com/tw/app/%E9%96%83%E8%80%80%E5%90%A7-%E5%9A%95%E5%92%AA/id6754979232?uo=4",
+              "release_date": "2026-09-17"
+            },
+            {
+              "title": "嘟嘟臉惡作劇",
+              "app_id": 6479391944,
+              "bundle_id": "com.bilibili.trickcal",
+              "seller": "BILIBILI HK LIMITED",
+              "url": "https://apps.apple.com/tw/app/%E5%98%9F%E5%98%9F%E8%87%89%E6%83%A1%E4%BD%9C%E5%8A%87/id6479391944?uo=4",
+              "release_date": "2025-10-08"
+            },
+            {
+              "title": "BanG Dream! 交織的樂章",
+              "app_id": 6757695187,
+              "bundle_id": "com.bilibili.sirius",
+              "seller": "BILIBILI HK LIMITED",
+              "url": "https://apps.apple.com/tw/app/bang-dream-%E4%BA%A4%E7%B9%94%E7%9A%84%E6%A8%82%E7%AB%A0/id6757695187?uo=4",
+              "release_date": "2026-09-21"
+            },
+            {
+              "title": "依露希爾",
+              "app_id": 6752603901,
+              "bundle_id": "com.bilibili.ios.higantc",
+              "seller": "BILIBILI HK LIMITED",
+              "url": "https://apps.apple.com/tw/app/%E4%BE%9D%E9%9C%B2%E5%B8%8C%E7%88%BE/id6752603901?uo=4",
+              "release_date": "2025-12-03"
+            }
+          ],
+          "catalog_checked_at": "2026-12-31"
         }
       ],
       "products": [
@@ -2632,12 +3052,162 @@
         {
           "platform": "App Store 開發者",
           "name": "Gravity Game Vision Limited（RO仙境傳說：放置冒險記）",
-          "url": "https://apps.apple.com/tw/developer/gravity-game-vision-limited/id1618358914"
+          "url": "https://apps.apple.com/tw/developer/gravity-game-vision-limited/id1618358914",
+          "ios_catalog": [
+            {
+              "title": "RO仙境傳說：愛如初見",
+              "app_id": 1618358912,
+              "bundle_id": "com.gravity.roo.tw",
+              "seller": "Gravity Game Vision Limited",
+              "url": "https://apps.apple.com/tw/app/ro%E4%BB%99%E5%A2%83%E5%82%B3%E8%AA%AA-%E6%84%9B%E5%A6%82%E5%88%9D%E8%A6%8B/id1618358912?uo=4",
+              "release_date": "2022-09-13"
+            },
+            {
+              "title": "RO仙境傳說：初心之戰",
+              "app_id": 6480158002,
+              "bundle_id": "com.gravitycomms.roba.ios",
+              "seller": "Gravity Game Vision Limited",
+              "url": "https://apps.apple.com/tw/app/ro%E4%BB%99%E5%A2%83%E5%82%B3%E8%AA%AA-%E5%88%9D%E5%BF%83%E4%B9%8B%E6%88%B0/id6480158002?uo=4",
+              "release_date": "2024-06-04"
+            },
+            {
+              "title": "RO仙境傳說：重生",
+              "app_id": 6596747214,
+              "bundle_id": "com.ggv.rebirth.ios",
+              "seller": "Gravity Game Vision Limited",
+              "url": "https://apps.apple.com/tw/app/ro%E4%BB%99%E5%A2%83%E5%82%B3%E8%AA%AA-%E9%87%8D%E7%94%9F/id6596747214?uo=4",
+              "release_date": "2024-10-29"
+            },
+            {
+              "title": "RO仙境傳説：世界之旅",
+              "app_id": 6749527002,
+              "bundle_id": "com.ggv.roworld.ios",
+              "seller": "Gravity Game Vision Limited",
+              "url": "https://apps.apple.com/tw/app/ro%E4%BB%99%E5%A2%83%E5%82%B3%E8%AA%AC-%E4%B8%96%E7%95%8C%E4%B9%8B%E6%97%85/id6749527002?uo=4",
+              "release_date": "2026-01-14"
+            },
+            {
+              "title": "RO仙境傳說：曙光",
+              "app_id": 6743156171,
+              "bundle_id": "com.ggv.rogames.gat",
+              "seller": "Gravity Game Vision Limited",
+              "url": "https://apps.apple.com/tw/app/ro%E4%BB%99%E5%A2%83%E5%82%B3%E8%AA%AA-%E6%9B%99%E5%85%89/id6743156171?uo=4",
+              "release_date": "2025-07-03"
+            },
+            {
+              "title": "RO仙境傳說：愛如初見Classic",
+              "app_id": 6754158504,
+              "bundle_id": "com.gravity.rooc.ios",
+              "seller": "Gravity Game Vision Limited",
+              "url": "https://apps.apple.com/tw/app/ro%E4%BB%99%E5%A2%83%E5%82%B3%E8%AA%AA-%E6%84%9B%E5%A6%82%E5%88%9D%E8%A6%8Bclassic/id6754158504?uo=4",
+              "release_date": "2026-03-25"
+            },
+            {
+              "title": "RO仙境傳說：放置冒險記",
+              "app_id": 6804958931,
+              "bundle_id": "com.ggv.rogohmt.ios",
+              "seller": "Gravity Game Vision Limited",
+              "url": "https://apps.apple.com/tw/app/ro%E4%BB%99%E5%A2%83%E5%82%B3%E8%AA%AA-%E6%94%BE%E7%BD%AE%E5%86%92%E9%9A%AA%E8%A8%98/id6804958931?uo=4",
+              "release_date": "2027-01-14"
+            }
+          ],
+          "catalog_checked_at": "2026-12-31"
         },
         {
           "platform": "App Store 開發者",
           "name": "Userjoy Technology Co., Ltd.（三國群英傳：策定九州）",
-          "url": "https://apps.apple.com/tw/developer/userjoy-technology-co-ltd/id444680159"
+          "url": "https://apps.apple.com/tw/developer/userjoy-technology-co-ltd/id444680159",
+          "ios_catalog": [
+            {
+              "title": "三國群英傳M",
+              "app_id": 1455819770,
+              "bundle_id": "com.userjoy.sgc",
+              "seller": "Userjoy Technology Co., Ltd.",
+              "url": "https://apps.apple.com/tw/app/%E4%B8%89%E5%9C%8B%E7%BE%A4%E8%8B%B1%E5%82%B3m/id1455819770?uo=4",
+              "release_date": "2020-02-16"
+            },
+            {
+              "title": "拉斯維加斯娛樂城-捕魚,老虎機,拉霸,麻將",
+              "app_id": 730209957,
+              "bundle_id": "com.userjoy.LetsVegasSlots",
+              "seller": "Userjoy Technology Co., Ltd.",
+              "url": "https://apps.apple.com/tw/app/%E6%8B%89%E6%96%AF%E7%B6%AD%E5%8A%A0%E6%96%AF%E5%A8%9B%E6%A8%82%E5%9F%8E-%E6%8D%95%E9%AD%9A-%E8%80%81%E8%99%8E%E6%A9%9F-%E6%8B%89%E9%9C%B8-%E9%BA%BB%E5%B0%87/id730209957?uo=4",
+              "release_date": "2013-11-28"
+            },
+            {
+              "title": "三國群英傳-霸王之業",
+              "app_id": 1215213697,
+              "bundle_id": "com.userjoy.rte",
+              "seller": "Userjoy Technology Co., Ltd.",
+              "url": "https://apps.apple.com/tw/app/%E4%B8%89%E5%9C%8B%E7%BE%A4%E8%8B%B1%E5%82%B3-%E9%9C%B8%E7%8E%8B%E4%B9%8B%E6%A5%AD/id1215213697?uo=4",
+              "release_date": "2017-10-17"
+            },
+            {
+              "title": "世紀群英傳",
+              "app_id": 1566101460,
+              "bundle_id": "com.userjoy.sgw",
+              "seller": "Userjoy Technology Co., Ltd.",
+              "url": "https://apps.apple.com/tw/app/%E4%B8%96%E7%B4%80%E7%BE%A4%E8%8B%B1%E5%82%B3/id1566101460?uo=4",
+              "release_date": "2024-08-27"
+            },
+            {
+              "title": "英雄傳說 閃之軌跡：北方戰役",
+              "app_id": 6478204363,
+              "bundle_id": "com.userjoy.tcsmeng",
+              "seller": "Userjoy Technology Co., Ltd.",
+              "url": "https://apps.apple.com/tw/app/%E8%8B%B1%E9%9B%84%E5%82%B3%E8%AA%AA-%E9%96%83%E4%B9%8B%E8%BB%8C%E8%B7%A1-%E5%8C%97%E6%96%B9%E6%88%B0%E5%BD%B9/id6478204363?uo=4",
+              "release_date": "2024-05-28"
+            },
+            {
+              "title": "幻想三國誌－天元異事錄",
+              "app_id": 1466197636,
+              "bundle_id": "com.userjoy.fsm",
+              "seller": "Userjoy Technology Co., Ltd.",
+              "url": "https://apps.apple.com/tw/app/%E5%B9%BB%E6%83%B3%E4%B8%89%E5%9C%8B%E8%AA%8C-%E5%A4%A9%E5%85%83%E7%95%B0%E4%BA%8B%E9%8C%84/id1466197636?uo=4",
+              "release_date": "2023-01-11"
+            },
+            {
+              "title": "三國群英傳：策定九州",
+              "app_id": 6742777315,
+              "bundle_id": "com.userjoy.str",
+              "seller": "Userjoy Technology Co., Ltd.",
+              "url": "https://apps.apple.com/tw/app/%E4%B8%89%E5%9C%8B%E7%BE%A4%E8%8B%B1%E5%82%B3-%E7%AD%96%E5%AE%9A%E4%B9%9D%E5%B7%9E/id6742777315?uo=4",
+              "release_date": "2026-08-12"
+            },
+            {
+              "title": "神州M",
+              "app_id": 1617979084,
+              "bundle_id": "com.userjoy.szm",
+              "seller": "Userjoy Technology Co., Ltd.",
+              "url": "https://apps.apple.com/tw/app/%E7%A5%9E%E5%B7%9Em/id1617979084?uo=4",
+              "release_date": "2025-06-17"
+            },
+            {
+              "title": "麻將 搓麻將 – 老虎機、捕魚機、娛樂城遊戲",
+              "app_id": 1103074648,
+              "bundle_id": "com.userjoy.mjmios",
+              "seller": "Userjoy Technology Co., Ltd.",
+              "url": "https://apps.apple.com/tw/app/%E9%BA%BB%E5%B0%87-%E6%90%93%E9%BA%BB%E5%B0%87-%E8%80%81%E8%99%8E%E6%A9%9F-%E6%8D%95%E9%AD%9A%E6%A9%9F-%E5%A8%9B%E6%A8%82%E5%9F%8E%E9%81%8A%E6%88%B2/id1103074648?uo=4",
+              "release_date": "2016-09-02"
+            },
+            {
+              "title": "雀星",
+              "app_id": 6496282833,
+              "bundle_id": "com.userjoy.ntmj",
+              "seller": "Userjoy Technology Co., Ltd.",
+              "url": "https://apps.apple.com/tw/app/%E9%9B%80%E6%98%9F/id6496282833?uo=4",
+              "release_date": "2025-08-19"
+            },
+            {
+              "title": "蔓不生長",
+              "app_id": 6443893030,
+              "bundle_id": "com.userjoy.antivine",
+              "seller": "Userjoy Technology Co., Ltd.",
+              "url": "https://apps.apple.com/tw/app/%E8%94%93%E4%B8%8D%E7%94%9F%E9%95%B7/id6443893030?uo=4",
+              "release_date": "2023-05-23"
+            }
+          ],
+          "catalog_checked_at": "2026-12-31"
         }
       ],
       "products": [
@@ -2673,7 +3243,74 @@
         {
           "platform": "App Store 開發者",
           "name": "Sialia Games Inc.（三國志·戰棋版）",
-          "url": "https://apps.apple.com/tw/developer/sialia-games-inc/id1530758359"
+          "url": "https://apps.apple.com/tw/developer/sialia-games-inc/id1530758359",
+          "ios_catalog": [
+            {
+              "title": "三國志・戰略版",
+              "app_id": 1530758357,
+              "bundle_id": "com.sialiagames.sgzzlb.ios.tw",
+              "seller": "Sialia Games Inc.",
+              "url": "https://apps.apple.com/tw/app/%E4%B8%89%E5%9C%8B%E5%BF%97-%E6%88%B0%E7%95%A5%E7%89%88/id1530758357?uo=4",
+              "release_date": "2021-01-06"
+            },
+            {
+              "title": "代號鳶",
+              "app_id": 6444551124,
+              "bundle_id": "com.sialiagames.codekite.tw",
+              "seller": "Sialia Games Inc.",
+              "url": "https://apps.apple.com/tw/app/%E4%BB%A3%E8%99%9F%E9%B3%B6/id6444551124?uo=4",
+              "release_date": "2023-03-28"
+            },
+            {
+              "title": "三國志幻想大陸：新世界服",
+              "app_id": 1626964175,
+              "bundle_id": "com.sialiagames.starg.tw",
+              "seller": "Sialia Games Inc.",
+              "url": "https://apps.apple.com/tw/app/%E4%B8%89%E5%9C%8B%E5%BF%97%E5%B9%BB%E6%83%B3%E5%A4%A7%E9%99%B8-%E6%96%B0%E4%B8%96%E7%95%8C%E6%9C%8D/id1626964175?uo=4",
+              "release_date": "2022-10-03"
+            },
+            {
+              "title": "救世者之樹：新世界",
+              "app_id": 6480159275,
+              "bundle_id": "com.sialiagames.szgd.tw",
+              "seller": "Sialia Games Inc.",
+              "url": "https://apps.apple.com/tw/app/%E6%95%91%E4%B8%96%E8%80%85%E4%B9%8B%E6%A8%B9-%E6%96%B0%E4%B8%96%E7%95%8C/id6480159275?uo=4",
+              "release_date": "2024-10-10"
+            },
+            {
+              "title": "新三國志手機版",
+              "app_id": 1280275611,
+              "bundle_id": "com.bbgame.sgz2017.tw",
+              "seller": "Sialia Games Inc.",
+              "url": "https://apps.apple.com/tw/app/%E6%96%B0%E4%B8%89%E5%9C%8B%E5%BF%97%E6%89%8B%E6%A9%9F%E7%89%88/id1280275611?uo=4",
+              "release_date": "2017-11-15"
+            },
+            {
+              "title": "忘卻前夜",
+              "app_id": 6447354022,
+              "bundle_id": "com.sialiagames.z1.tw",
+              "seller": "Sialia Games Inc.",
+              "url": "https://apps.apple.com/tw/app/%E5%BF%98%E5%8D%BB%E5%89%8D%E5%A4%9C/id6447354022?uo=4",
+              "release_date": "2023-11-28"
+            },
+            {
+              "title": "信長之野望 真戰",
+              "app_id": 6739514639,
+              "bundle_id": "com.sialiagames.xczyw.tw",
+              "seller": "Sialia Games Inc.",
+              "url": "https://apps.apple.com/tw/app/%E4%BF%A1%E9%95%B7%E4%B9%8B%E9%87%8E%E6%9C%9B-%E7%9C%9F%E6%88%B0/id6739514639?uo=4",
+              "release_date": "2025-11-18"
+            },
+            {
+              "title": "三國志·戰棋版",
+              "app_id": 6444007263,
+              "bundle_id": "com.sialiagames.sgzzqb.tw",
+              "seller": "Sialia Games Inc.",
+              "url": "https://apps.apple.com/tw/app/%E4%B8%89%E5%9C%8B%E5%BF%97-%E6%88%B0%E6%A3%8B%E7%89%88/id6444007263?uo=4",
+              "release_date": "2026-11-29"
+            }
+          ],
+          "catalog_checked_at": "2026-12-31"
         }
       ],
       "products": [
@@ -2702,7 +3339,18 @@
         {
           "platform": "App Store 開發者",
           "name": "Gorilla Games（噠噠戰機）",
-          "url": "https://apps.apple.com/tw/developer/gorilla-games/id6789467260"
+          "url": "https://apps.apple.com/tw/developer/gorilla-games/id6789467260",
+          "ios_catalog": [
+            {
+              "title": "噠噠戰機",
+              "app_id": 6789467258,
+              "bundle_id": "com.survivor.ace",
+              "seller": "GORILLA ENTERTAINMENT PTE. LTD.",
+              "url": "https://apps.apple.com/tw/app/%E5%99%A0%E5%99%A0%E6%88%B0%E6%A9%9F/id6789467258?uo=4",
+              "release_date": "2026-10-23"
+            }
+          ],
+          "catalog_checked_at": "2026-12-31"
         }
       ],
       "products": [
@@ -2777,7 +3425,114 @@
         {
           "platform": "App Store 開發者",
           "name": "HABBY（怪物必須死）",
-          "url": "https://apps.apple.com/tw/developer/habby/id1422308796"
+          "url": "https://apps.apple.com/tw/developer/habby/id1422308796",
+          "ios_catalog": [
+            {
+              "title": "卡皮巴拉 Go!",
+              "app_id": 6596787726,
+              "bundle_id": "com.habby.capybara",
+              "seller": "HABBY PTE. LTD.",
+              "url": "https://apps.apple.com/tw/app/%E5%8D%A1%E7%9A%AE%E5%B7%B4%E6%8B%89-go/id6596787726?uo=4",
+              "release_date": "2024-10-22"
+            },
+            {
+              "title": "弓箭傳說2",
+              "app_id": 6502820653,
+              "bundle_id": "com.xq.archeroii",
+              "seller": "HABBY PTE. LTD.",
+              "url": "https://apps.apple.com/tw/app/%E5%BC%93%E7%AE%AD%E5%82%B3%E8%AA%AA2/id6502820653?uo=4",
+              "release_date": "2024-11-19"
+            },
+            {
+              "title": "噠噠特攻",
+              "app_id": 1528941310,
+              "bundle_id": "com.dxx.firenow",
+              "seller": "HABBY PTE. LTD.",
+              "url": "https://apps.apple.com/tw/app/%E5%99%A0%E5%99%A0%E7%89%B9%E6%94%BB/id1528941310?uo=4",
+              "release_date": "2021-01-06"
+            },
+            {
+              "title": "弓箭傳說",
+              "app_id": 1453651052,
+              "bundle_id": "com.habby.archero",
+              "seller": "HABBY PTE. LTD.",
+              "url": "https://apps.apple.com/tw/app/%E5%BC%93%E7%AE%AD%E5%82%B3%E8%AA%AA/id1453651052?uo=4",
+              "release_date": "2019-05-13"
+            },
+            {
+              "title": "Slidey®: Block Puzzle",
+              "app_id": 966322463,
+              "bundle_id": "com.saygin.brickgame",
+              "seller": "HABBY PTE. LTD.",
+              "url": "https://apps.apple.com/tw/app/slidey-block-puzzle/id966322463?uo=4",
+              "release_date": "2016-02-26"
+            },
+            {
+              "title": "砰砰法師",
+              "app_id": 1585781366,
+              "bundle_id": "com.habby.punball",
+              "seller": "HABBY PTE. LTD.",
+              "url": "https://apps.apple.com/tw/app/%E7%A0%B0%E7%A0%B0%E6%B3%95%E5%B8%AB/id1585781366?uo=4",
+              "release_date": "2021-11-04"
+            },
+            {
+              "title": "企鵝島",
+              "app_id": 1474314811,
+              "bundle_id": "com.fantome.penguinsisle",
+              "seller": "HABBY PTE. LTD.",
+              "url": "https://apps.apple.com/tw/app/%E4%BC%81%E9%B5%9D%E5%B3%B6/id1474314811?uo=4",
+              "release_date": "2019-08-26"
+            },
+            {
+              "title": "怪物必須死",
+              "app_id": 6742404452,
+              "bundle_id": "com.openew.monster",
+              "seller": "HABBY PTE. LTD.",
+              "url": "https://apps.apple.com/tw/app/%E6%80%AA%E7%89%A9%E5%BF%85%E9%A0%88%E6%AD%BB/id6742404452?uo=4",
+              "release_date": "2026-12-17"
+            },
+            {
+              "title": "蛇蛇貪吃",
+              "app_id": 1595070036,
+              "bundle_id": "com.yiduo.lark.snake",
+              "seller": "HABBY PTE. LTD.",
+              "url": "https://apps.apple.com/tw/app/%E8%9B%87%E8%9B%87%E8%B2%AA%E5%90%83/id1595070036?uo=4",
+              "release_date": "2023-03-19"
+            },
+            {
+              "title": "胡鬧地牢",
+              "app_id": 6502815032,
+              "bundle_id": "com.game.kingrush",
+              "seller": "HABBY PTE. LTD.",
+              "url": "https://apps.apple.com/tw/app/%E8%83%A1%E9%AC%A7%E5%9C%B0%E7%89%A2/id6502815032?uo=4",
+              "release_date": "2025-06-09"
+            },
+            {
+              "title": "點點英雄：骰子傳說",
+              "app_id": 6740966864,
+              "bundle_id": "com.bailing.lark.roll.dev",
+              "seller": "HABBY PTE. LTD.",
+              "url": "https://apps.apple.com/tw/app/%E9%BB%9E%E9%BB%9E%E8%8B%B1%E9%9B%84-%E9%AA%B0%E5%AD%90%E5%82%B3%E8%AA%AA/id6740966864?uo=4",
+              "release_date": "2026-04-21"
+            },
+            {
+              "title": "光之境",
+              "app_id": 6448900613,
+              "bundle_id": "com.habby.souls",
+              "seller": "HABBY PTE. LTD.",
+              "url": "https://apps.apple.com/tw/app/%E5%85%89%E4%B9%8B%E5%A2%83/id6448900613?uo=4",
+              "release_date": "2023-08-21"
+            },
+            {
+              "title": "Flaming Core",
+              "app_id": 1273108688,
+              "bundle_id": "com.flaming.core",
+              "seller": "HABBY PTE. LTD.",
+              "url": "https://apps.apple.com/tw/app/flaming-core/id1273108688?uo=4",
+              "release_date": "2019-01-27"
+            }
+          ],
+          "catalog_checked_at": "2026-12-31"
         }
       ],
       "products": [
@@ -2869,7 +3624,58 @@
         {
           "platform": "App Store 開發者",
           "name": "Nuverse Games（RO仙境傳說：口袋戰記）",
-          "url": "https://apps.apple.com/tw/developer/nuverse-games/id1580509304"
+          "url": "https://apps.apple.com/tw/developer/nuverse-games/id1580509304",
+          "ios_catalog": [
+            {
+              "title": "星球：重啟",
+              "app_id": 1644838800,
+              "bundle_id": "com.asia.arrival",
+              "seller": "Nuverse Pte. Ltd.",
+              "url": "https://apps.apple.com/tw/app/%E6%98%9F%E7%90%83-%E9%87%8D%E5%95%9F/id1644838800?uo=4",
+              "release_date": "2023-02-21"
+            },
+            {
+              "title": "晶核",
+              "app_id": 6453111576,
+              "bundle_id": "com.hermes.p6gameos",
+              "seller": "Nuverse Pte. Ltd.",
+              "url": "https://apps.apple.com/tw/app/%E6%99%B6%E6%A0%B8/id6453111576?uo=4",
+              "release_date": "2025-05-26"
+            },
+            {
+              "title": "BLEACH：刀鳴",
+              "app_id": 6745081346,
+              "bundle_id": "com.bladetw.bd",
+              "seller": "Nuverse Pte. Ltd.",
+              "url": "https://apps.apple.com/tw/app/bleach-%E5%88%80%E9%B3%B4/id6745081346?uo=4",
+              "release_date": "2025-11-20"
+            },
+            {
+              "title": "果燃很派",
+              "app_id": 6757785541,
+              "bundle_id": "com.nvsgames.pt",
+              "seller": "Nuverse Pte. Ltd.",
+              "url": "https://apps.apple.com/tw/app/%E6%9E%9C%E7%87%83%E5%BE%88%E6%B4%BE/id6757785541?uo=4",
+              "release_date": "2026-08-26"
+            },
+            {
+              "title": "RO仙境傳說：口袋戰記",
+              "app_id": 6762712984,
+              "bundle_id": "com.rojourney.ios",
+              "seller": "Nuverse Pte. Ltd.",
+              "url": "https://apps.apple.com/tw/app/ro%E4%BB%99%E5%A2%83%E5%82%B3%E8%AA%AA-%E5%8F%A3%E8%A2%8B%E6%88%B0%E8%A8%98/id6762712984?uo=4",
+              "release_date": "2026-10-22"
+            },
+            {
+              "title": "鐳明閃擊-首創進攻型塔防RPG",
+              "app_id": 6755194323,
+              "bundle_id": "com.row.reflash.ios.hmt",
+              "seller": "Nuverse Pte. Ltd.",
+              "url": "https://apps.apple.com/tw/app/%E9%90%B3%E6%98%8E%E9%96%83%E6%93%8A-%E9%A6%96%E5%89%B5%E9%80%B2%E6%94%BB%E5%9E%8B%E5%A1%94%E9%98%B2rpg/id6755194323?uo=4",
+              "release_date": "2026-03-25"
+            }
+          ],
+          "catalog_checked_at": "2026-12-31"
         }
       ],
       "products": [],
@@ -2879,9 +3685,9 @@
   ],
   "topical_news": [
     {
-      "title": "皮克敏年度5大事件！台灣爆紅貢獻52%營收 年底掀退坑潮跌落神壇 | 遊戲 | 電玩 - NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TMmoxR21NcG96OEpMQ2NJZFhKWmZ1TzJQVm5SdDZPWXlnYmtsYll3U0ktVE8yY2E0MUl5OUo2Y1BRdFJUTGduaTFWZXI?oc=5",
-      "source": "NOWnews今日新聞",
+      "title": "2026棒壇十大事件／台灣抗韓首勝、李灝宇寫新猷　MLB陷危機 - ETtoday運動雲",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vY1AxMVFzMnl0R0xSQ29jM3ZTYVQxcTJqdko3VEZMaVB2SjhsUFA1aVA2R0F0aXhUNUY5QWR5aTN4Yy1IOEIwMVV1UG8zQmFy0gFPQVVfeXFMT0MwVGpvLVUtWDA4ZVdadjlPMWpySUJXaXJMN2M1VkpfdkZfMXhNTGVGN3dPSzVLOU5xVFppU1hZbVBFNVdmV25Kc0dqQ3FLZw?oc=5",
+      "source": "ETtoday運動雲",
       "published_at": "2026-12-30",
       "category": "社會熱議",
       "importance": "medium",
@@ -2890,9 +3696,9 @@
       "source_count": 1
     },
     {
-      "title": "2026棒壇十大事件／台灣抗韓首勝、李灝宇寫新猷　MLB陷危機 - ETtoday運動雲",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vY1AxMVFzMnl0R0xSQ29jM3ZTYVQxcTJqdko3VEZMaVB2SjhsUFA1aVA2R0F0aXhUNUY5QWR5aTN4Yy1IOEIwMVV1UG8zQmFy0gFPQVVfeXFMT0MwVGpvLVUtWDA4ZVdadjlPMWpySUJXaXJMN2M1VkpfdkZfMXhNTGVGN3dPSzVLOU5xVFppU1hZbVBFNVdmV25Kc0dqQ3FLZw?oc=5",
-      "source": "ETtoday運動雲",
+      "title": "皮克敏年度5大事件！台灣爆紅貢獻52%營收 年底掀退坑潮跌落神壇 | 遊戲 | 電玩 - NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TMmoxR21NcG96OEpMQ2NJZFhKWmZ1TzJQVm5SdDZPWXlnYmtsYll3U0ktVE8yY2E0MUl5OUo2Y1BRdFJUTGduaTFWZXI?oc=5",
+      "source": "NOWnews今日新聞",
       "published_at": "2026-12-30",
       "category": "社會熱議",
       "importance": "medium",
@@ -3304,27 +4110,6 @@
       "title": "2026年爆紅迷因一次看！「阿公67、閃身步、YBSG」10大流行語必跟 | 新奇網搜 | 生活 - NOWnews今日新聞",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1hUHZKQTFnZFIwTlRQWEYwcHI0UEoyMHhvcndmOEVFUm9IWGIwTTRDekQyQXRRNmhkT2NFckVBZ3BYNmdpNmQyWGYzU2w?oc=5",
       "source": "NOWnews今日新聞",
-      "published_at": "2026-12-29",
-      "review_status": "待人工確認熱度與原始影音"
-    },
-    {
-      "title": "不尋常迷因合輯 V399 - 4Gamers",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BOWJrb2J6Vk9mOG14U3oxUTJRU0FPOHBRYjhVRTZmczJnZ2pTdWRQOTVkRy1MVk5hZGgyNlFDcWlDVGpRc0hSUzdrVzdLazZvZU1sdkVubjRKT185Q2pUYlk3M1g?oc=5",
-      "source": "4Gamers",
-      "published_at": "2026-12-29",
-      "review_status": "待人工確認熱度與原始影音"
-    },
-    {
-      "title": "不尋常迷因合輯 V397 - 4Gamers",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fRm5sc3JMb05RQUwyN3AyZzRjQ1NycVAzR0htcWZ6QU5OQVVTczYtNUtTdmQ3NktKOHdNckZqQ3psN1NOVWZnOUhvZkE0TF8xX1FqRnJxcW5SYXRsb19KTkd4T20?oc=5",
-      "source": "4Gamers",
-      "published_at": "2026-12-29",
-      "review_status": "待人工確認熱度與原始影音"
-    },
-    {
-      "title": "不尋常迷因合輯 V398 - 4Gamers",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12Vzg0a0dMdzdNT1ZIeTZybDZjUHJ4YnRLbElQRk1WQXNJRXdqV1V4YlV0Q3NBdlJmenhUaDEyMHEtV3FjZV9YRVFpcGxnbUlxYWdNZFE4SmV3UXVhOWVodXlsMXo?oc=5",
-      "source": "4Gamers",
       "published_at": "2026-12-29",
       "review_status": "待人工確認熱度與原始影音"
     },

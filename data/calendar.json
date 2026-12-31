@@ -597,26 +597,6 @@
       "simplified": "天城降神：放置养成RPG"
     },
     {
-      "game": "百鬼夜：天師出山",
-      "publisher": "待核實",
-      "status": "媒體預約線索（待複核）",
-      "registration_date": null,
-      "detected_at": "2026-12-28",
-      "expected_date": null,
-      "estimate": "上市時間未公布",
-      "evidence": "新聞標題提及預約，未確認官方預約頁或上市日期",
-      "source": "遊戲基地Gamebase",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DS2VBNVRvZEo5YzZmTm5sT0hjRDAweHlTOTBseUhKSG5FYV95TjBoOGN5MzdLbktsbzk0OVNCNGtHSkExaDFZXy1XdnVOX3dzODFneUd0cDNLckZ3V1E?oc=5",
-      "genre": "待確認",
-      "signals": [
-        "媒體預約線索"
-      ],
-      "brands": [],
-      "focus": false,
-      "pick": false,
-      "simplified": "百鬼夜：天师出山 待核实 待确认"
-    },
-    {
       "game": "RO 仙境傳說：放置冒險記",
       "publisher": "Gravity Game Vision Limited",
       "status": "台港澳事前預約",
@@ -778,6 +758,8 @@
         "hk"
       ],
       "registration_date_source": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQbFJTOVB0SjctN1pTSHNodkNiY01KMGtEdjAzN3dPc2hiT3BQNUZKSXVfel81Z29YcHd0Vi1NU2JRV2s4Z1ZBcFlUallZUHE5bnlkUzUyRUVNN0hjWG9xY0FDcC1faUtCRndWM0pORXgwTS0zSlFlOE44SzNVbW9wNGI5VWdmSi1hR01KZWxwbDdZdXgwMVlxUE5IZDVObE9JbVVieEhuUVZId0M1TG1VUF9mcEtpN1VVUjlTb0JwbFNGbE5GUmNyUDJOTTZUNWlEUjIxWWdCOE1VTW4yMW4zWS13V0tNLXU3NnZGeHJqOUR5SVVkeFFnSDN1RnFSaE9hNE1zQUsxakYtTWstSWRaTHJJRDh5N0l0NEhWMkNTS09wX0pvQ2dsSWlIYWhnM3kyX0R5Q3Y0UE5YRUhySlU0YjhxbUpNdFN1aDgxVDdXckNTS2RDNVg0aWpDTWZld19FWG5ibA?oc=5",
+      "estimated_window": "2027-01-14 ～ 2027-03-15",
+      "estimated_method": "僅依預約開啟日推算 30–90 天觀察窗，低信心、非官方預測",
       "app_id": "6820426309",
       "apple_date": "2027-01-05",
       "apple_checked": "2026-12-31",
@@ -928,6 +910,26 @@
       ],
       "pick": false,
       "simplified": "赘婿：婿势待发 模拟"
+    },
+    {
+      "game": "百鬼夜：天師出山",
+      "publisher": "待核實",
+      "status": "媒體預約線索（待複核）",
+      "registration_date": null,
+      "detected_at": "2026-12-28",
+      "expected_date": null,
+      "estimate": "上市時間未公布",
+      "evidence": "新聞標題提及預約，未確認官方預約頁或上市日期",
+      "source": "遊戲基地Gamebase",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DS2VBNVRvZEo5YzZmTm5sT0hjRDAweHlTOTBseUhKSG5FYV95TjBoOGN5MzdLbktsbzk0OVNCNGtHSkExaDFZXy1XdnVOX3dzODFneUd0cDNLckZ3V1E?oc=5",
+      "genre": "待確認",
+      "signals": [
+        "媒體預約線索"
+      ],
+      "brands": [],
+      "focus": false,
+      "pick": false,
+      "simplified": "百鬼夜：天师出山 待核实 待确认"
     },
     {
       "game": "Castborn",
