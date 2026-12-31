@@ -6,7 +6,7 @@ function createReleaseCalendar({state,view,render,header,escapeHtml:h,url,publis
  const markets={tw:'台灣',hk:'香港',mo:'澳門'};
  const tags={expected:'預計上架',preorder:'開放預約',launch:'正式上線',store:'商店上架',pending:'待確認'};
  const compare=(a,b)=>a.localeCompare(b,'zh-Hant');
- const names=g=>[g.game,g.publisher,g.seller,g.genre,g.simplified,...(g.aliases||[]),...(g.brands||[]),...(g.signals||[]),g.appmagic?.title,g.app_id].join(' ');
+ const names=g=>[g.game,g.publisher,g.seller,g.genre,g.simplified,...(g.aliases||[]),...(g.brands||[]),...(g.signals||[]),g.appmagic?.title,g.app_id,g.gp_id,g.gp_title,g.gp_publisher].join(' ');
  const normal=s=>s.normalize('NFKC').toLowerCase().replace(/[\p{P}\s]/gu,'');
  const region=g=>(g.regions||[]).map(k=>markets[k]).filter(Boolean).join('、')||'地區待核實';
  const feed=()=>state.calendar?.games||[];
@@ -32,7 +32,7 @@ function createReleaseCalendar({state,view,render,header,escapeHtml:h,url,publis
   add(g.launch_date,'launch',g.launch_date<=now?'正式上線':'預定開服');
   if(!g.launch_date&&!g.ios_release_date){
    add(g.ios_expected_date,'expected','iOS 預計上架');
-   if(g.gp_expected_date!==g.ios_expected_date)add(g.gp_expected_date,'expected','GP 預計上架');
+   add(g.gp_expected_date,'expected','Google Play 預計上架');
    if(![g.ios_expected_date,g.gp_expected_date].includes(g.expected_date))add(g.expected_date,'expected','預計上市');
   }
   return events.sort((a,b)=>compare(a.date,b.date));
@@ -47,10 +47,17 @@ function createReleaseCalendar({state,view,render,header,escapeHtml:h,url,publis
   const date=main?.date||month;
   const stage=released?'released':date&&!overdue&&date.slice(0,7)>=monthOf(now)?'soon':'pending';
   const label=overdue?'日期待複核':main?.label||(month?'日期未定':'上架日待定');
-  return {g,index,events,date,stage,label,type:overdue?'pending':main?.type||'pending'};
+  const current=checked=>dateValid(checked)&&Date.parse(now)-Date.parse(checked)<=86400000;
+  const ios=!!(g.ios_url&&!g.ios_release_date&&current(g.apple_checked)&&g.apple_date>now&&g.ios_expected_date===g.apple_date);
+  const googleplay=!!(g.gp_url&&g.gp_status==='preregister'&&current(g.gp_checked));
+  const store=ios&&googleplay?'dual':googleplay?'googleplay':ios?'ios':'';
+  return {g,index,events,date,stage,label,ios,googleplay,store,type:overdue?'pending':main?.type||'pending'};
  }
- const groups={all:'全部',soon:'即將上架',focus:'★ 重點廠商',pick:'精選',pending:'待確認',released:'已上架',qimai:'七麥預訂'};
- const byScope=(r,k)=>k==='all'||r.stage===k||k==='focus'&&r.g.focus||k==='pick'&&r.g.pick||k==='qimai'&&!!r.g.qimai_date;
+ const stores={ios:'iOS 預訂',googleplay:'Google Play 預訂',dual:'雙商店預訂'};
+ const badge=r=>r.store?`<span class="rc-badge ${r.store}">${stores[r.store]}</span>`:'';
+ const groups={all:'全部',soon:'即將上架',...stores,focus:'★ 重點廠商',pick:'精選',pending:'日期待定',released:'已上架',qimai:'七麥預訂'};
+ const byScope=(r,k)=>k==='all'||r.stage===k||r.store===k||k==='ios'&&r.ios||k==='googleplay'&&r.googleplay||
+   k==='focus'&&r.g.focus||k==='pick'&&r.g.pick||k==='qimai'&&!!r.g.qimai_date;
  const empty=()=>'<div class="rc-empty">沒有符合的產品。<button data-rc="clear">清除篩選</button></div>';
  const defaults=()=>({month:'',day:'',query:'',scope:'all',market:'all',genre:'all',mode:'month'});
  let filters=defaults();
@@ -79,19 +86,23 @@ function createReleaseCalendar({state,view,render,header,escapeHtml:h,url,publis
   const date=event?.date||r.date;
   const showDate=date?(date.length===7?Number(date.slice(5))+' 月內':date.slice(5).replace('-','/')):'未定';
   const type=event?.type||r.type;
+  const note=r.store==='dual'&&!g.gp_expected_date?'Google Play 上架日待定':
+    g.gp_status==='released'?'Google Play 已上架':
+    g.qimai_date?(diff(g)?'七麥 / Apple 日期不同':g.apple_checked?'七麥 · Apple':'七麥 · 尚待複核'):g.source||'其他';
   return `<button class="rc-entry ${mini?'mini':''}" data-game="${index}" type="button">
    <span class="rc-when">${!mini&&date?'<small>'+h(date.slice(0,4))+'</small>':''}${h(showDate)}</span>
    ${icon(g)}
-   <span class="rc-identity"><b>${g.focus?'<span class="rc-star">★ </span>':''}${h(g.game)}</b><small>${h(g.publisher||'開發商待查')}</small></span>
+   <span class="rc-identity"><b>${g.focus?'<span class="rc-star">★ </span>':''}${h(g.game)}</b>${mini?'':badge(r)}<small>${h(g.publisher||'開發商待查')}</small></span>
    ${mini?'':`<span class="rc-genre">${h(g.genre||'類型待確認')}<small>${h(region(g))}</small></span>`}
-   <span class="rc-state">${chip(type,event?.label||r.label)}${!mini&&g.expected_date&&g.ios_expected_date&&g.expected_date!==g.ios_expected_date?'<small>iOS 預計 '+h(g.ios_expected_date)+'</small>':''}${!mini?`<small>${h(g.qimai_date?(diff(g)?'七麥 / Apple 日期不同':g.apple_checked?'七麥 · Apple':'七麥 · 尚待複核'):g.source||'其他')}</small>`:''}</span>
+   <span class="rc-state">${mini?badge(r):''}${chip(type,event?.label||r.label)}${!mini&&g.expected_date&&g.ios_expected_date&&g.expected_date!==g.ios_expected_date?'<small>iOS 預計 '+h(g.ios_expected_date)+'</small>':''}${!mini?`<small>${h(note)}</small>`:''}</span>
    ${mini?'':'<span class="rc-next">›</span>'}</button>`;
  }
  function listView(rows){
-  return `<section class="rc-list"><div class="rc-list-head"><b>跨月清單 · ${rows.length} 款</b><span>按上架日期排列，已上架產品排在最後 · 點選遊戲查看來源</span></div>
+  return `<section class="rc-list"><div class="rc-list-head"><b>跨月清單 · ${rows.length} 款</b><span>兩個商店篩選均含雙商店預訂 · 上架日分開標示</span></div>
    ${rows.length?rows.map(r=>line(r)).join(''):empty()}</section>`;
  }
  function calendar(rows,now){
+  const undated=rows.filter(r=>!r.date&&r.googleplay);
   const events=rows.flatMap(r=>r.events.map(e=>({r,e})));
   const monthIndex=new Map();
   for(const r of rows){
@@ -124,7 +135,7 @@ function createReleaseCalendar({state,view,render,header,escapeHtml:h,url,publis
    const size=titles.length;
    return `<div class="rc-day ${d===day?'chosen':''} ${d===now?'today':''}">
     <button data-day="${d}" class="rc-date" aria-pressed="${d===day}" aria-label="${d}，${size} 款" ${size?'':'disabled'}><span>${n}</span>${size?`<small>${size} 款</small>`:''}</button>
-    ${titles.slice(0,2).map(({r,e})=>`<button data-game="${r.index}" class="rc-item ${e.type}" aria-label="${h(r.g.game)}" title="${h(r.g.game+' · '+e.label)}">${icon(r.g)}<span>${r.g.focus?'★ ':''}${h(r.g.game)}</span></button>`).join('')}
+    ${titles.slice(0,2).map(({r,e})=>`<button data-game="${r.index}" class="rc-item ${e.type}" aria-label="${h([r.g.game,stores[r.store]].filter(Boolean).join(' · '))}" title="${h([r.g.game,stores[r.store],e.label].filter(Boolean).join(' · '))}">${icon(r.g)}<span class="rc-cell-title">${r.g.focus?'★ ':''}${h(r.g.game)}</span>${badge(r)}</button>`).join('')}
     ${size>2?`<button class="rc-more" data-day="${d}">＋${size-2} 款</button>`:''}
    </div>`;
   }).join('');
@@ -137,6 +148,7 @@ function createReleaseCalendar({state,view,render,header,escapeHtml:h,url,publis
      <button class="rc-today" data-month="${monthOf(now)}">本月</button></div>
      <div class="rc-key">${['preorder','expected','store','launch'].map(k=>`<span class="${k}">${tags[k]}</span>`).join('')}</div>
     </div>
+    ${undated.length?`<div class="rc-undated"><strong>日期待定</strong>${undated.map(r=>`<button data-game="${r.index}">${icon(r.g)}${h(r.g.game)} ${badge(r)}<span aria-hidden="true">›</span></button>`).join('')}</div>`:''}
     <div class="rc-grid">${Array.from('一二三四五六日',w=>'<div class="rc-week">週'+w+'</div>').join('')}${cells}</div>
    </div>
    <aside class="rc-agenda">
@@ -158,20 +170,35 @@ function createReleaseCalendar({state,view,render,header,escapeHtml:h,url,publis
   });
   const results=rows.filter(r=>byScope(r,f.scope)).sort(sortRows);
   const modes=[['month','月曆'],['list','跨月清單']];
-  const subtitle=meta?`台灣市場重點追蹤 · 七麥預訂入選 ${meta.qimai_count} 款（${h(meta.qimai_observed)}） · 日曆更新 ${h(meta.sync_date)}`:'預訂清單載入失敗，請重新刷新。';
+  const subtitle=meta?`台灣市場 · App Store 與 Google Play · 日曆更新 ${h(meta.sync_date)}`:'預訂清單載入失敗，請重新刷新。';
   if(!meta)return header('遊戲發行行事曆',subtitle);
   return header('遊戲發行行事曆',subtitle)+`<div class="rc">
    <div class="rc-bar">
     <div class="rc-modes">${modes.map(([k,label])=>`<button data-mode="${k}" aria-pressed="${f.mode===k}">${label}</button>`).join('')}</div>
-    <input id="intelBookingSearch" type="search" aria-label="搜尋遊戲或廠商" placeholder="搜尋遊戲、廠商或 App ID" value="${h(f.query)}">
+    <input id="intelBookingSearch" type="search" aria-label="搜尋遊戲或廠商" placeholder="搜尋遊戲、廠商、App ID 或套件名稱" value="${h(f.query)}">
     <select id="intelBookingRegion" aria-label="地區">${Object.entries({all:'全部地區',...markets}).map(([k,v])=>option(k,v,f.market)).join('')}</select>
     <select id="intelBookingType" aria-label="類型">${['all','RPG','MMO','策略','動作','冒險','卡牌','模擬','休閒','解謎','競速','運動','音樂','桌遊','博弈','家庭','文字','知識問答'].map(k=>option(k,k==='all'?'全部類型':k,f.genre)).join('')}</select>
     <button data-rc="clear">重設</button>
    </div>
-   <div class="rc-tabs">${Object.entries(groups).filter(([k])=>k===f.scope||all.some(r=>byScope(r,k))).map(([k,v])=>`<button data-scope="${k}" aria-pressed="${k===f.scope}">${v} <b>${rows.filter(r=>byScope(r,k)).length}</b></button>`).join('')}</div>
+   <div class="rc-tabs">${Object.entries(groups).filter(([k])=>k===f.scope||all.some(r=>byScope(r,k))).map(([k,v])=>`<button data-scope="${k}" ${k==='ios'||k==='googleplay'?'title="包含雙商店預訂"':''} aria-pressed="${k===f.scope}">${v} <b>${rows.filter(r=>byScope(r,k)).length}</b></button>`).join('')}</div>
    ${!results.length?empty():f.mode==='month'?calendar(results,now):listView(results)}
-   <p class="rc-foot">收錄重點廠商、編輯精選、台灣發行報導及近期進入台灣 iOS 遊戲暢銷榜前 100 名的產品。★ 代表觀察名單匹配。商店日期可能調整，開服以官方公告為準。${link(meta?.qimai_url,'七麥預訂監控')}</p>
+   <p class="rc-foot">收錄重點廠商、編輯精選、台灣發行報導及近期進入台灣 iOS 遊戲暢銷榜前 100 名的產品。★ 代表觀察名單匹配。雙商店預訂表示兩邊都開放預訂，上架日可能不同，開服以官方公告為準。<br>${link(meta.qimai_url,'七麥預訂監控')}（${h(meta.qimai_observed)}） · ${link(meta.gp_collection_url,'Google Play 台灣預先註冊專區')}</p>
    <details><summary>查看重點廠商名單（${state.intel?.publisher_watch?.length||0}）</summary>${publisherWatch()}</details></div>`;
+ }
+ function storeCards(r){
+  const {g}=r;
+  if(!r.store&&!g.gp_status)return '';
+  function card(href,name,status,checked,alert){
+   if(!href||url(href)==='#')return '';
+   return `<a href="${url(href)}" target="_blank" rel="noopener noreferrer">
+    <strong>${name} ↗</strong><span>${h(status)}</span>
+    ${checked?`<small>${alert?'上次核對':'台灣核對'} ${h(checked)}${alert?' · 待複核':''}</small>`:''}</a>`;
+  }
+  return `<div class="rc-store-links">
+   ${card(g.ios_url,'App Store',r.ios?'開放預訂':g.ios_release_date?'已上架':'預訂待確認',g.apple_checked)}
+   ${card(g.gp_url,'Google Play',r.googleplay?'開放預訂'+(g.gp_expected_date?'':' · 上架日待定'):
+      g.gp_status==='released'?'已上架':'預訂待確認',g.gp_checked,g.gp_recheck)}
+  </div>`;
  }
  function detail(index){
   const g=feed()[index];if(!g)return;
@@ -185,17 +212,21 @@ function createReleaseCalendar({state,view,render,header,escapeHtml:h,url,publis
    ...(diff(g)?[['七麥原列日期',g.qimai_date]]:[]),
    ...(g.detected_at&&!g.registration_date?[['首次報導',g.detected_at]]:[])
   ];
+  const cards=storeCards(r);
   const links=[[g.ios_url,'App Store'],[g.gp_url,'Google Play'],[g.qimai_url,'七麥詳情'],[g.official_url,'官方網站'],
    [g.fb_url,'官方 FB'],[g.preorder_url,'預約頁'],[g.teaser_url,'預熱頁'],[g.launch_date_source,'上市公告'],
    [g.registration_date_source,'預約來源'],[g.expected_date_url,'預計日期來源'],[g.reward_source,'獎勵公告'],[g.url,'情報來源']];
-  const seen=new Set();
+  const seen=new Set(cards?[g.ios_url,g.gp_url]:[]);
   const mediaDiff=g.ios_expected_date&&g.expected_date&&g.ios_expected_date!==g.expected_date;
   dialog.innerHTML=`<div class="rc-dhead">${icon(g)}<div><small>${g.focus?'★ 重點廠商 · ':''}${h(region(g))} · ${h(g.genre||'遊戲')}</small>
-   <h2>${h(g.game)}</h2><span>${h(g.publisher)}${g.app_id?' · ID '+h(g.app_id):''}</span></div><button data-close aria-label="關閉詳情" autofocus>×</button></div>
+   <h2>${h(g.game)} ${badge(r)}</h2><span>${h(g.publisher)}${g.app_id?' · ID '+h(g.app_id):''}</span></div><button data-close aria-label="關閉詳情" autofocus>×</button></div>
    <div class="rc-dbody">
-   <div class="rc-facts">${facts.map(([title,date])=>`<div><small>${h(title)}</small><strong>${h(date)}</strong></div>`).join('')||'上市日期待確認'}</div>
+   ${cards}
+   <div class="rc-facts">${facts.map(([title,date])=>`<div><small>${h(title)}</small><strong>${h(date)}</strong></div>`).join('')||(cards?'':'上市日期待確認')}</div>
    ${diff(g)||mediaDiff?`<p class="rc-warning">${mediaDiff?'媒體預計上市日與 iOS 商店排程不同，兩個日期分別標示。':'七麥與 Apple 日期不同，月曆採用 Apple 記錄。'}請以官方開服公告為準。</p>`:''}
-   <p>${h(r.stage==='pending'?r.label:g.status||r.label)} · ${h(g.source)}${g.apple_checked?' · Apple 台灣核對於 '+h(g.apple_checked):g.qimai_date?' · Apple 尚未核實':''}</p>
+   ${!cards?`<p>${h(r.stage==='pending'?r.label:g.status||r.label)} · ${h(g.source)}${g.apple_checked?' · Apple 台灣核對於 '+h(g.apple_checked):g.qimai_date?' · Apple 尚未核實':''}</p>`:
+      g.url!==g.ios_url&&g.url!==g.gp_url?`<p>其他來源 · ${h(g.source)}</p>`:''}
+   ${g.gp_publisher&&normal(g.gp_publisher)!==normal(g.publisher||'')?`<p>Google Play 開發者 · ${h(g.gp_publisher)}</p>`:''}
    ${g.selection_reason?'<p>收錄依據：'+h(g.selection_reason)+'</p>':''}
    ${g.brands?.length?'<p>觀察名單比對：'+h(g.brands.join('、'))+'（帳號或產品名稱相符）</p>':''}
    ${g.evidence&&!g.launch_date&&!g.ios_release_date?'<p>'+h(g.evidence)+'</p>':''}

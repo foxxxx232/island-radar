@@ -1,11 +1,13 @@
 """Regression tests for the release feed. These use no network."""
+import json
 import sys
 import unittest
 from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from build_calendar import build, read
+from build_calendar import build, merge_play, read
+import play_preorders as play
 
 
 class CalendarTests(unittest.TestCase):
@@ -108,6 +110,103 @@ class CalendarTests(unittest.TestCase):
         self.assertEqual(feed['qimai_count'], len(included))
         self.assertFalse({'6839877759','6813079661'} & set(ids))
         self.assertTrue(all(g.get('selection_reason') for g in feed['games']))
+
+
+    @staticmethod
+    def play_html(package, flag=1, publisher='Studio Ltd', title='測試遊戲', released=None):
+        fields = [None] * 96
+        fields[0] = [title]
+        fields[10] = released
+        fields[18] = [flag]
+        fields[68] = [publisher, [None, '/store/apps/dev?id=987']]
+        fields[72] = [[None, '預先註冊送道具']]
+        fields[77] = [package]
+        fields[79] = [[['角色扮演', None, 'GAME_ROLE_PLAYING']]]
+        return "AF_initDataCallback({key: 'ds:5', hash: '7', data:" + json.dumps([[], [None, None, fields]]) + "});"
+
+    def test_play_requires_actual_store_state_and_correct_package(self):
+        package = 'tw.studio.game'
+        page = self.play_html(package)
+        parsed = play.parse_detail(package, page)
+        self.assertEqual(parsed['gp_status'], 'preregister')
+        self.assertIn('gl=TW', parsed['gp_url'])
+        self.assertIsNone(play.parse_detail(package, 'Google Play 預先註冊'))
+        self.assertIsNone(play.parse_detail('tw.other.game', page))
+        self.assertIsNone(play.parse_detail(package, self.play_html(package, flag=0)))
+        self.assertIsNone(play.parse_detail(package, self.play_html(package, released=['2026年9月17日'])))
+        released = self.play_html(package, flag=2, released=['2026年9月17日'])
+        self.assertEqual(play.parse_detail(package, released)['gp_status'], 'released')
+
+    def test_search_does_not_merge_different_publishers_or_versions(self):
+        feed = self.run_build(self.details)
+        package = 'tw.studio.game'
+        def get(url):
+            if 'search?' in url:
+                return ('<a href="/store/apps/details?id=tw.other.game">測試遊戲</a>'
+                        '<a href="/store/apps/details?id=tw.studio.game"><span>測試遊戲</span></a>')
+            if url == play.store_link('tw.other.game'):
+                return self.play_html('tw.other.game', publisher='Unrelated')
+            return self.play_html(package) if url == play.store_link(package) else ''
+        pairs, records = play.collect(feed['games'], [], self.details, date(2026, 12, 31), get)
+        self.assertEqual(pairs['1'], package)
+        merge_play(feed, [], pairs, records)
+        self.assertEqual(len(feed['games']), 1)
+        row = feed['games'][0]
+        self.assertEqual(row['gp_id'], package)
+        self.assertEqual(row['ios_expected_date'], '2027-01-03')
+        self.assertNotIn('gp_expected_date', row)
+        self.assertNotIn('gp_preorder_date', row)
+
+    def test_play_only_requires_local_selection_and_never_invents_dates(self):
+        feed = {'games': []}
+        def get(url):
+            if url == play.COLLECTION:
+                return ('<a href="/store/apps/details?id=tw.game.studio">新遊戲</a>'
+                        '<a href="/store/apps/details?id=tw.game.other">小眾遊戲</a>')
+            if url == play.store_link('tw.game.studio'):
+                return self.play_html('tw.game.studio', title='新遊戲')
+            if url == play.store_link('tw.game.other'):
+                return self.play_html('tw.game.other', publisher='Unknown', title='小眾遊戲')
+            return ''
+        pairs, records = play.collect([], [], {}, date(2026, 12, 31), get)
+        merge_play(feed, self.intel['publisher_watch'], pairs, records)
+        self.assertEqual([g['game'] for g in feed['games']], ['新遊戲'])
+        row = feed['games'][0]
+        self.assertTrue(row['focus'])
+        self.assertEqual(row['gp_first_seen'], '2026-12-31')
+        for field in ('ios_url', 'gp_expected_date', 'registration_date', 'gp_preorder_date'):
+            self.assertNotIn(field, row)
+
+    def test_play_refresh_failure_and_release(self):
+        package = 'tw.studio.game'
+        older = dict(play.parse_detail(package, self.play_html(package)), app_id='1',
+                     gp_checked='2026-12-31', gp_first_seen='2026-12-28')
+        feed = self.run_build(self.details)
+        def recheck(day, page=''):
+            pairs, data = play.collect(feed['games'], [older], {}, date.fromisoformat(day),
+                                       lambda url: page if url == play.store_link(package) else '')
+            self.assertEqual(pairs['1'], package)
+            return data[package]
+        delayed = recheck('2027-01-01')
+        self.assertEqual(delayed['gp_checked'], '2026-12-31')
+        self.assertTrue(delayed['gp_recheck'])
+        self.assertEqual(recheck('2027-01-02')['gp_status'], 'unknown')
+        current = recheck('2027-01-01', self.play_html(package))
+        self.assertEqual(current['gp_first_seen'], '2026-12-28')
+        released = recheck('2027-01-01', self.play_html(package, flag=2, released=['2027年1月1日']))
+        self.assertEqual(released['gp_status'], 'released')
+        self.assertNotIn('gp_recheck', released)
+
+    def test_play_snapshot_has_unique_packages_and_dated_evidence(self):
+        rows = [g for g in read('calendar')['games'] if g.get('gp_id')]
+        self.assertEqual(len({g['gp_id'] for g in rows}), len(rows))
+        for g in rows:
+            self.assertEqual(g['gp_url'], play.store_link(g['gp_id']))
+            self.assertIn(g['gp_status'], {'preregister', 'released', 'unknown'})
+            self.assertTrue(g.get('gp_checked'))
+            if g['gp_status'] == 'preregister':
+                self.assertLessEqual(g['gp_first_seen'], g['gp_checked'])
+                self.assertIn('tw', g['regions'])
 
 
 if __name__ == '__main__':

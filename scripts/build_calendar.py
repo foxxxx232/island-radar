@@ -7,6 +7,7 @@ import pathlib
 import re
 import urllib.request
 from focus import key
+import play_preorders as play
 from opencc import OpenCC
 
 ROOT = pathlib.Path(__file__).resolve().parents[1] / 'data'
@@ -16,6 +17,7 @@ TAIPEI = dt.timezone(dt.timedelta(hours=8))
 # preorders need a watchlist match or market evidence before publication.
 EXCLUDED_IDS = {'6839877759', '6813079661'}  # Bakso Life, Soccer Kickoff League
 PICKS = {
+    **{ident: reason for ident, (_, reason) in play.NEW_PAIRS.items()},
     '6804958931': 'RO 系列 · 台港澳事前預約',
     '6759413398': 'Kakao Games · 奧丁系列 MMORPG',
     '6805117419': 'LINE Games · 創世紀戰系列',
@@ -108,6 +110,50 @@ def selection_reason(game, reviewed):
     return None
 
 
+def search_terms(g):
+    tokens = [g['game'], g.get('publisher'), g.get('genre'), *g['brands'], *g.get('aliases', []),
+              g.get('gp_title'), g.get('gp_publisher')]
+    g['simplified'] = ' '.join(text for t in tokens if t and (text := simplify(t)) != t)
+
+
+def merge_play(feed, watches, pairs, details):
+    games = feed['games']
+    used = set()
+    for g in games:
+        package = pairs.get(g.get('app_id'))
+        if package not in details or package in used:
+            continue
+        record = details[package]
+        g.update({k: v for k, v in record.items() if k.startswith('gp_')})
+        used.add(package)
+        search_terms(g)
+
+    # The Taiwan collection is discovery, not a reason to list every game.
+    # Include only reviewed titles and the monitored publishers' own accounts.
+    for package, p in details.items():
+        if package in used or p['gp_status'] != 'preregister':
+            continue
+        if any(key(p['gp_title']) == key(g['game']) for g in games):
+            continue  # Ambiguous names require review before joining.
+        pick = play.PLAY_PICKS.get(package)
+        g = dict(p, game=p['gp_title'], publisher=p['gp_publisher'], regions=['tw'],
+                 status='Google Play 預訂', source='Google Play 台灣商店', url=p['gp_url'])
+        brands = watched(g, watches)
+        if p.get('gp_developer_id'):
+            account = 'https://play.google.com/store/apps/dev?id=' + p['gp_developer_id']
+            for watch in watches:
+                if any(e.get('url', '').split('&')[0] == account and '待核實' not in e['name']
+                       for e in watch['entities']) and watch['brand'] not in brands:
+                    brands.append(watch['brand'])
+        if not (pick or brands):
+            continue
+        g.update(brands=brands, focus=bool(brands), pick=bool(pick),
+                 selection_reason='重點廠商觀察名單' if brands else '編輯精選 · ' + pick)
+        search_terms(g)
+        games.append(g)
+    feed['gp_collection_url'] = play.COLLECTION
+
+
 def build(intel, chart, snapshot, previous, today, details):
     games, ids, names = [], {}, {}
     old = {x['app_id']:x for x in previous.get('games', []) if x.get('app_id')}
@@ -161,6 +207,18 @@ def build(intel, chart, snapshot, previous, today, details):
                 g['status'] = 'iOS 預訂 · 預計上架'
         if g.get('expected_date') == date:
             g.pop('expected_date')
+
+    # A Play discovery can have an iOS counterpart missing from the Qimai review.
+    # Use its own Apple record and never assign that date to Android.
+    for ident, (name, _) in play.NEW_PAIRS.items():
+        app = details.get(ident, {})
+        prior = old.get(ident, {})
+        if ident in ids or not (app or prior.get('apple_checked')):
+            continue
+        title = app.get('trackName') or next(iter(prior.get('aliases', [])), name)
+        entry(dict(game=name, publisher=app.get('artistName') or prior.get('publisher'),
+                   aliases=[title] if title != name else [], regions=['tw'], source='Apple 台灣商店',
+                   url=store_url(ident), ios_url=store_url(ident), status='iOS 預訂'), ident)
 
     for ident, g in ids.items():
         if g.get('qimai_date') or g.get('launch_date') or g.get('ios_release_date'):
@@ -235,8 +293,7 @@ def build(intel, chart, snapshot, previous, today, details):
             continue
         g['selection_reason'] = reason
         selected.append(g)
-        tokens = [g['game'],g.get('publisher'),g.get('genre'),*g['brands'],*g.get('aliases', [])]
-        g['simplified'] = ' '.join(text for t in tokens if t and (text := simplify(t)) != t)
+        search_terms(g)
         if g.get('ios_release_date') or g.get('launch_date'):
             for field in ('estimated_window','ios_expected_date','expected_date','expected_month'):
                 g.pop(field, None)
@@ -255,7 +312,11 @@ def main():
     intel = read('intelligence')
     ids.extend(ios_id(g) for g in intel['preorders'] if ios_id(g) and 'tw' in g.get('regions', [])
                and not (g.get('launch_date') or g.get('ios_release_date')))
-    result = build(intel,read('appstore'),snapshot,prev,today,lookup(list(dict.fromkeys(ids))))
+    ids.extend(play.NEW_PAIRS)
+    apple = lookup(list(dict.fromkeys(ids)))
+    result = build(intel, read('appstore'), snapshot, prev, today, apple)
+    pairs, details = play.collect(result['games'], prev.get('games', []), apple, today)
+    merge_play(result, intel['publisher_watch'], pairs, details)
     path.write_text(json.dumps(result, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
     print(len(result['games']), 'calendar games')
 

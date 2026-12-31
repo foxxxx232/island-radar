@@ -620,7 +620,14 @@
       "focus": false,
       "pick": false,
       "selection_reason": "台灣市場預約或上市報導",
-      "simplified": "天城降神：放置养成RPG"
+      "simplified": "天城降神：放置养成RPG 天城降神：放置养成RPG",
+      "gp_id": "com.xttctw.gp",
+      "gp_title": "天城降神：放置養成RPG",
+      "gp_publisher": "STARTRAIL GAMES",
+      "gp_url": "https://play.google.com/store/apps/details?id=com.xttctw.gp&hl=zh_TW&gl=TW",
+      "gp_status": "preregister",
+      "gp_checked": "2026-12-31",
+      "gp_first_seen": "2026-12-31"
     },
     {
       "game": "RO 仙境傳說：放置冒險記",
@@ -666,7 +673,15 @@
       ],
       "pick": true,
       "selection_reason": "重點廠商觀察名單",
-      "simplified": "RO 仙境传说：放置冒险记 星辉"
+      "simplified": "RO 仙境传说：放置冒险记 星辉 RO仙境传说：放置冒险记",
+      "gp_id": "com.ggv.rogohmt.aos",
+      "gp_title": "RO仙境傳說：放置冒險記",
+      "gp_publisher": "Gravity Game Vision",
+      "gp_url": "https://play.google.com/store/apps/details?id=com.ggv.rogohmt.aos&hl=zh_TW&gl=TW",
+      "gp_status": "preregister",
+      "gp_developer_id": "8503167265868140693",
+      "gp_checked": "2026-12-31",
+      "gp_first_seen": "2026-12-31"
     },
     {
       "game": "奧丁 Q：女武神的呼喚",
@@ -712,7 +727,15 @@
       "focus": false,
       "pick": true,
       "selection_reason": "編輯精選 · Kakao Games · 奧丁系列 MMORPG",
-      "simplified": "奥丁 Q：女武神的呼唤 MMORPG / 娱乐 / 动作 / 角色扮演 奥丁 Q"
+      "simplified": "奥丁 Q：女武神的呼唤 MMORPG / 娱乐 / 动作 / 角色扮演 奥丁 Q",
+      "gp_id": "com.kakaogames.odinq",
+      "gp_title": "ODIN Q: VALKYRIE’S CALL",
+      "gp_publisher": "Kakao Games Corp.",
+      "gp_url": "https://play.google.com/store/apps/details?id=com.kakaogames.odinq&hl=zh_TW&gl=TW",
+      "gp_status": "preregister",
+      "gp_developer_id": "6236189329207394247",
+      "gp_checked": "2026-12-31",
+      "gp_first_seen": "2026-12-31"
     },
     {
       "game": "創世紀戰：放置RPG",
@@ -756,7 +779,15 @@
       "focus": false,
       "pick": true,
       "selection_reason": "編輯精選 · LINE Games · 創世紀戰系列",
-      "simplified": "创世纪战：放置RPG 角色扮演 / 休闲"
+      "simplified": "创世纪战：放置RPG 角色扮演 / 休闲 创世纪战：放置RPG",
+      "gp_id": "com.linegames.gmi",
+      "gp_title": "創世紀戰：放置RPG",
+      "gp_publisher": "LINE Games",
+      "gp_url": "https://play.google.com/store/apps/details?id=com.linegames.gmi&hl=zh_TW&gl=TW",
+      "gp_status": "preregister",
+      "gp_developer_id": "7874386212375009123",
+      "gp_checked": "2026-12-31",
+      "gp_first_seen": "2026-12-31"
     },
     {
       "game": "魔素英雄：勇者刀刀爆",
@@ -799,7 +830,14 @@
       "focus": false,
       "pick": false,
       "selection_reason": "台灣市場預約或上市報導",
-      "simplified": ""
+      "simplified": "",
+      "gp_id": "com.xsmx.tw.google",
+      "gp_title": "魔素英雄：勇者刀刀爆",
+      "gp_publisher": "Newton Technology Limited",
+      "gp_url": "https://play.google.com/store/apps/details?id=com.xsmx.tw.google&hl=zh_TW&gl=TW",
+      "gp_status": "preregister",
+      "gp_checked": "2026-12-31",
+      "gp_first_seen": "2026-12-31"
     },
     {
       "game": "雷霆戰機：集結",
@@ -951,7 +989,15 @@
       ],
       "pick": false,
       "selection_reason": "重點廠商觀察名單",
-      "simplified": "赘婿：婿势待发 模拟"
+      "simplified": "赘婿：婿势待发 模拟 赘婿：婿势待发 顽星游戏",
+      "gp_id": "com.global.zx",
+      "gp_title": "贅婿：婿勢待發",
+      "gp_publisher": "頑星遊戲",
+      "gp_url": "https://play.google.com/store/apps/details?id=com.global.zx&hl=zh_TW&gl=TW",
+      "gp_status": "preregister",
+      "gp_developer_id": "7734083285346131529",
+      "gp_checked": "2026-12-31",
+      "gp_first_seen": "2026-12-31"
     },
     {
       "game": "神契之印-血冠",
@@ -984,7 +1030,15 @@
       "focus": false,
       "pick": true,
       "selection_reason": "編輯精選 · 神契之印 · 修仙 MMORPG 與多人對戰",
-      "simplified": ""
+      "simplified": "",
+      "gp_id": "com.codex.gp.shark",
+      "gp_title": "神契之印-血冠",
+      "gp_publisher": "SHARK ENTERTAINMENT LIMITED",
+      "gp_url": "https://play.google.com/store/apps/details?id=com.codex.gp.shark&hl=zh_TW&gl=TW",
+      "gp_status": "preregister",
+      "gp_developer_id": "6748221384782581411",
+      "gp_checked": "2026-12-31",
+      "gp_first_seen": "2026-12-31"
     },
     {
       "game": "Sanrio Kawaii Me Live!",
@@ -1017,7 +1071,14 @@
       "focus": false,
       "pick": true,
       "selection_reason": "編輯精選 · 三麗鷗自家發行的角色音樂遊戲",
-      "simplified": "娱乐 / 音乐 / 休闲"
+      "simplified": "娱乐 / 音乐 / 休闲",
+      "gp_id": "jp.co.sanrio.kawaiimelive",
+      "gp_title": "Sanrio Kawaii Me Live!",
+      "gp_publisher": "SANRIO CO.,LTD.",
+      "gp_url": "https://play.google.com/store/apps/details?id=jp.co.sanrio.kawaiimelive&hl=zh_TW&gl=TW",
+      "gp_status": "preregister",
+      "gp_checked": "2026-12-31",
+      "gp_first_seen": "2026-12-31"
     },
     {
       "game": "無限大",
@@ -1050,7 +1111,14 @@
       "focus": false,
       "pick": true,
       "selection_reason": "編輯精選 · 無限大 · 都市開放世界 RPG",
-      "simplified": "无限大 角色扮演 / 冒险"
+      "simplified": "无限大 角色扮演 / 冒险 无限大 心诚娱乐",
+      "gp_id": "com.heartcore.ananta.tw",
+      "gp_title": "無限大",
+      "gp_publisher": "心誠娛樂",
+      "gp_url": "https://play.google.com/store/apps/details?id=com.heartcore.ananta.tw&hl=zh_TW&gl=TW",
+      "gp_status": "preregister",
+      "gp_checked": "2026-12-31",
+      "gp_first_seen": "2026-12-31"
     },
     {
       "game": "魔卡紀元",
@@ -1083,7 +1151,13 @@
       "focus": false,
       "pick": true,
       "selection_reason": "編輯精選 · 魔卡紀元 · 繁中策略卡牌 RPG",
-      "simplified": "魔卡纪元"
+      "simplified": "魔卡纪元 魔卡纪元",
+      "gp_id": "com.manaera.gggame",
+      "gp_title": "魔卡紀元",
+      "gp_publisher": "Tianlejoy",
+      "gp_url": "https://play.google.com/store/apps/details?id=com.manaera.gggame&hl=zh_TW&gl=TW",
+      "gp_status": "released",
+      "gp_checked": "2026-12-31"
     },
     {
       "game": "中年騎士 金大叔：初代放置RPG",
@@ -1116,7 +1190,15 @@
       "focus": false,
       "pick": true,
       "selection_reason": "編輯精選 · NADDIC GAMES · 中年騎士系列",
-      "simplified": "中年骑士 金大叔：初代放置RPG 动作 / 角色扮演"
+      "simplified": "中年骑士 金大叔：初代放置RPG 动作 / 角色扮演 中年骑士金大叔：初代放置RPG",
+      "gp_id": "com.naddic.bongsik2",
+      "gp_title": "中年騎士金大叔：初代放置RPG",
+      "gp_publisher": "Mafgames",
+      "gp_url": "https://play.google.com/store/apps/details?id=com.naddic.bongsik2&hl=zh_TW&gl=TW",
+      "gp_status": "preregister",
+      "gp_developer_id": "9008320467149344433",
+      "gp_checked": "2026-12-31",
+      "gp_first_seen": "2026-12-31"
     },
     {
       "game": "冒險客棧 菇菇亭",
@@ -1149,7 +1231,15 @@
       "focus": false,
       "pick": true,
       "selection_reason": "編輯精選 · Beeworks · 菇菇系列",
-      "simplified": "冒险客栈 菇菇亭 模拟 / 休闲"
+      "simplified": "冒险客栈 菇菇亭 模拟 / 休闲 冒险客栈 菇菇亭",
+      "gp_id": "jp.co.beeworks.nameko.tei",
+      "gp_title": "冒險客棧 菇菇亭",
+      "gp_publisher": "BEEWORKS GAMES",
+      "gp_url": "https://play.google.com/store/apps/details?id=jp.co.beeworks.nameko.tei&hl=zh_TW&gl=TW",
+      "gp_status": "preregister",
+      "gp_developer_id": "8786226368526474301",
+      "gp_checked": "2026-12-31",
+      "gp_first_seen": "2026-12-31"
     },
     {
       "game": "風之痕跡",
@@ -1182,7 +1272,15 @@
       "focus": false,
       "pick": true,
       "selection_reason": "編輯精選 · Neptune · 繁中動作 RPG 風之痕跡",
-      "simplified": "风之痕迹 动作 / 角色扮演 / 娱乐"
+      "simplified": "风之痕迹 动作 / 角色扮演 / 娱乐 风之痕迹",
+      "gp_id": "com.neptune.windtrace",
+      "gp_title": "風之痕跡",
+      "gp_publisher": "Neptune Corp.",
+      "gp_url": "https://play.google.com/store/apps/details?id=com.neptune.windtrace&hl=zh_TW&gl=TW",
+      "gp_status": "preregister",
+      "gp_developer_id": "7000232093175158762",
+      "gp_checked": "2026-12-31",
+      "gp_first_seen": "2026-12-31"
     },
     {
       "game": "史萊姆世界",
@@ -1215,7 +1313,15 @@
       "focus": false,
       "pick": true,
       "selection_reason": "編輯精選 · TEAM42 · 繁中多人線上養成 RPG",
-      "simplified": "史莱姆世界 角色扮演 / 冒险"
+      "simplified": "史莱姆世界 角色扮演 / 冒险 史莱姆世界",
+      "gp_id": "kr.team42.bi.client",
+      "gp_title": "史萊姆世界",
+      "gp_publisher": "TEAM42",
+      "gp_url": "https://play.google.com/store/apps/details?id=kr.team42.bi.client&hl=zh_TW&gl=TW",
+      "gp_status": "preregister",
+      "gp_developer_id": "9115065618870615433",
+      "gp_checked": "2026-12-31",
+      "gp_first_seen": "2026-12-31"
     },
     {
       "game": "幻想水滸傳 STAR LEAP Fantasy RPG",
@@ -1248,7 +1354,14 @@
       "focus": false,
       "pick": true,
       "selection_reason": "編輯精選 · KONAMI · 幻想水滸傳系列",
-      "simplified": "幻想水浒传 STAR LEAP Fantasy RPG 娱乐 / 角色扮演 / 冒险"
+      "simplified": "幻想水浒传 STAR LEAP Fantasy RPG 娱乐 / 角色扮演 / 冒险 幻想水浒传 STAR LEAP Fantasy RPG",
+      "gp_id": "jp.konami.suikoden.starleap",
+      "gp_title": "幻想水滸傳 STAR LEAP Fantasy RPG",
+      "gp_publisher": "KONAMI",
+      "gp_url": "https://play.google.com/store/apps/details?id=jp.konami.suikoden.starleap&hl=zh_TW&gl=TW",
+      "gp_status": "preregister",
+      "gp_checked": "2026-12-31",
+      "gp_first_seen": "2026-12-31"
     },
     {
       "game": "死亡帳號：蒼藍雙炎",
@@ -1281,7 +1394,15 @@
       "focus": false,
       "pick": true,
       "selection_reason": "編輯精選 · Smilegate · 死亡帳號改編作品",
-      "simplified": "死亡帐号：苍蓝双炎 动作 / 休闲"
+      "simplified": "死亡帐号：苍蓝双炎 动作 / 休闲 死亡帐号：苍蓝双炎",
+      "gp_id": "com.smilegate.deadaccount.stove.google",
+      "gp_title": "死亡帳號：蒼藍雙炎",
+      "gp_publisher": "Smilegate, Inc.",
+      "gp_url": "https://play.google.com/store/apps/details?id=com.smilegate.deadaccount.stove.google&hl=zh_TW&gl=TW",
+      "gp_status": "preregister",
+      "gp_developer_id": "5153970434677900725",
+      "gp_checked": "2026-12-31",
+      "gp_first_seen": "2026-12-31"
     },
     {
       "game": "崩壞：因緣精靈",
@@ -1348,6 +1469,248 @@
       "pick": true,
       "selection_reason": "編輯精選 · 少年歌行 · 授權武俠卡牌 RPG",
       "simplified": "少年歌行：江湖逐梦"
+    },
+    {
+      "game": "鋼彈激戰指令",
+      "publisher": "Bandai Namco Entertainment Inc.",
+      "aliases": [
+        "Gundam Blitz Order"
+      ],
+      "regions": [
+        "tw"
+      ],
+      "source": "Apple 台灣商店",
+      "url": "https://apps.apple.com/tw/app/id6809360644",
+      "ios_url": "https://apps.apple.com/tw/app/id6809360644",
+      "status": "iOS 預訂",
+      "app_id": "6809360644",
+      "apple_date": "2027-02-28",
+      "apple_checked": "2026-12-31",
+      "seller": "Bandai Namco Entertainment Inc.",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/94/29/46942919-1c1e-352c-3f64-ed37ad2462fb/01-01_12842778_tw.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/a5/d8/e5a5d802-3e5b-a29f-2d6a-2b8fc4276519/02-02_12842778_tw.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/0e/c5/0b0ec5a1-8b7f-c595-8e6a-91fbaacfb842/03-03_12842778_tw.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/e1/98/28e198f3-5ba1-d25e-af58-1d77f09c2ee4/04-04_12842778_tw.jpg/320x480bb.jpg"
+      ],
+      "genre": "模擬",
+      "store_excerpt": "與造型精緻的機體一同挑戰全新戰鬥\n【ABOUT】\n■依自己的步調輕鬆 培育！\n可自動獲得培育材料！\n用收集到的材料來強化隊伍，\n即可讓所有單位同步升級。\n\n因此即便是剛獲得的單位，也能立刻作為戰力投入戰鬥。\n\n強化單位，努力致勝！\n■用專屬自己的原創隊伍 出戰！\n《機動戰士鋼彈》系列內的眾多MS、戰艦和MA大舉亮相！\n\n善用各單位不同的能力與特性，以及效果多樣的「EX技能」，自由編制隊伍並配置各單位。\n\n運用專屬於自",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c1/3a/82/c13a8234-786f-2e8e-3364-eaace1a6b66e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "ios_expected_date": "2027-02-28",
+      "brands": [],
+      "focus": false,
+      "pick": true,
+      "selection_reason": "編輯精選 · Bandai Namco · 機動戰士鋼彈系列",
+      "simplified": "钢弹激战指令 模拟 钢弹激战指令",
+      "gp_id": "com.bandainamcoent.gundamblitzorder_ww",
+      "gp_title": "鋼彈激戰指令",
+      "gp_publisher": "Bandai Namco Entertainment Inc.",
+      "gp_url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.gundamblitzorder_ww&hl=zh_TW&gl=TW",
+      "gp_status": "preregister",
+      "gp_checked": "2026-12-31",
+      "gp_first_seen": "2026-12-31"
+    },
+    {
+      "game": "太閤立志傳 亂世立身錄",
+      "publisher": "HKBBGL",
+      "aliases": [],
+      "regions": [
+        "tw"
+      ],
+      "source": "Apple 台灣商店",
+      "url": "https://apps.apple.com/tw/app/id6762597050",
+      "ios_url": "https://apps.apple.com/tw/app/id6762597050",
+      "status": "iOS 預訂",
+      "app_id": "6762597050",
+      "apple_date": "2027-02-16",
+      "apple_checked": "2026-12-31",
+      "seller": "Hong Kong Black Beard Game Limited",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/ae/1c/67ae1c72-3bf9-5530-8991-2c5be8e66a3b/2208x1242-0.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/72/f1/0872f195-b0a7-ebb2-6d48-2412baabe9ef/2208x1242-1.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ee/60/b6/ee60b6d0-e719-cd5f-5f55-e29814a0f836/2208x1242-2.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/54/40/fe5440f6-71de-17ff-fed1-2e99eb381b3a/2208x1242-3.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/6c/f6/846cf64c-90b3-d50f-0575-fe25d38f39ea/2208x1242-4.jpg/406x228bb.jpg"
+      ],
+      "genre": "策略",
+      "store_excerpt": "經典傳承，巔峰策略！首款《太閤立志傳Ⅴ DX》官方授權SLG手遊，《太閤立志傳 亂世立身録》震撼登場！這不只是一部波瀾壯闊的戰國史詩，更是一介無名之輩在亂世之中逆轉宿命、成為天下人的全新舞台！經典的日本戰國，多樣的職業設定，超高自由度的沙盒探索，革新的名城玩法與攻城戰等內容，皆以匠心品質在手機端極致重現！喚醒那一份沉睡的雄心壯志，亂世出陣，立身天下！\n\n【亂世立身 成就天下人】\n重溫最經典的立志人生！起於聚落，無城無",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/ba/47/e2ba47a5-00ef-caec-939e-279f3f0354d2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "ios_expected_date": "2027-02-16",
+      "brands": [],
+      "focus": false,
+      "pick": true,
+      "selection_reason": "編輯精選 · 太閤立志傳Ⅴ DX 授權策略遊戲",
+      "simplified": "太合立志传 乱世立身录 太合立志传 乱世立身录",
+      "gp_id": "com.bbgame.taiko.gp.asia",
+      "gp_title": "太閤立志傳 亂世立身錄",
+      "gp_publisher": "HKBBGL",
+      "gp_url": "https://play.google.com/store/apps/details?id=com.bbgame.taiko.gp.asia&hl=zh_TW&gl=TW",
+      "gp_status": "preregister",
+      "gp_developer_id": "7134190702847774609",
+      "gp_checked": "2026-12-31",
+      "gp_first_seen": "2026-12-31"
+    },
+    {
+      "game": "ASVALD: THE UNSEEN",
+      "publisher": "Com2uS Holdings",
+      "aliases": [],
+      "regions": [
+        "tw"
+      ],
+      "source": "Apple 台灣商店",
+      "url": "https://apps.apple.com/tw/app/id6776575982",
+      "ios_url": "https://apps.apple.com/tw/app/id6776575982",
+      "status": "iOS 預訂",
+      "app_id": "6776575982",
+      "apple_date": "2027-02-26",
+      "apple_checked": "2026-12-31",
+      "seller": "Com2uS Holdings Corporation",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/31/38/2d313850-0539-aac5-286e-6b0ddfd271c1/iphone_2688x1242_tw_05.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/b5/a6/2cb5a6f5-f918-4f28-f29c-471737a05577/261210__Uc13c_Ud2f0_Ub110-_Ube0c_Ub808_Uc774_Ucee4_Uc2a4_market_02_2688x1242_cnt.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/0c/66/dc0c66e5-824d-26fa-c2fc-8b8db58c5995/iphone_2688x1242_tw_03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/e6/ee/0be6ee52-5083-89d3-6eef-0d6ef036b30c/iphone_2688x1242_tw_04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/a4/53/73a45342-79f9-5926-87c5-7e952df2ee5d/iphone_2688x1242_tw_02.png/320x480bb.jpg"
+      ],
+      "genre": "娛樂 / 角色扮演",
+      "store_excerpt": "▣ 遊戲介紹 ▣\n\n■ 英雄之女，向屈服的世界舉起利劍 ■\n屈服於魔獸軍團艾達斯的世界——阿斯瓦爾德。\n英雄凱爾之女蘿潔得知被隱藏的真相後，向哨兵舉起了劍。\n\n■ 在你休息時依然持續成長，AI 艾可 ■\n專屬AI同伴「艾可」將接手重複性的成長過程。\n極速模式自動狩獵、野外/副本排程器，最長8小時離線遊玩。\n不是你配合遊戲，而是讓成長配合你的時間。\n\n■ 關鍵時刻親自上陣，以指尖掌控BOSS戰 ■\n自動戰鬥期間，閃避與",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/23/08/592308d2-cfdd-68cd-7cfc-5b40173ac610/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "ios_expected_date": "2027-02-26",
+      "brands": [],
+      "focus": false,
+      "pick": true,
+      "selection_reason": "編輯精選 · Com2uS Holdings · 繁中 MMORPG",
+      "simplified": "娱乐 / 角色扮演",
+      "gp_id": "com.com2usholdings.rose.android.google.global.normal",
+      "gp_title": "ASVALD: THE UNSEEN",
+      "gp_publisher": "Com2uS Holdings",
+      "gp_url": "https://play.google.com/store/apps/details?id=com.com2usholdings.rose.android.google.global.normal&hl=zh_TW&gl=TW",
+      "gp_status": "preregister",
+      "gp_developer_id": "8817065164862761736",
+      "gp_checked": "2026-12-31",
+      "gp_first_seen": "2026-12-31"
+    },
+    {
+      "game": "怪獸軍閥：傳奇重生",
+      "publisher": "Com2uS Holdings",
+      "aliases": [
+        "Monster Warlord: Legend Reborn"
+      ],
+      "regions": [
+        "tw"
+      ],
+      "source": "Apple 台灣商店",
+      "url": "https://apps.apple.com/tw/app/id6830086143",
+      "ios_url": "https://apps.apple.com/tw/app/id6830086143",
+      "status": "iOS 預訂",
+      "app_id": "6830086143",
+      "apple_date": "2027-02-02",
+      "apple_checked": "2026-12-31",
+      "seller": "Com2uS Holdings Corporation",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/ab/d6/b3abd6a5-93eb-f4c1-7f4c-55f619880103/iphone_1290x2796_en_01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/21/2c/98212c28-74a0-aee3-46cc-297c1ca2076f/iphone_1290x2796_en_02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/77/0c/c7/770cc74f-7be3-67df-a033-34b24b469210/iphone_1290x2796_en_03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/70/9b/1c/709b1c1a-f78d-84ef-5e45-f76b731ceb40/iphone_1290x2796_en_04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/03/5f/b9035fdd-4623-de2a-05cf-2e13d34aa216/iphone_1290x2796_en_05.png/320x480bb.jpg"
+      ],
+      "genre": "策略 / 角色扮演 / 娛樂",
+      "store_excerpt": "The legendary monster-collecting RPG is back!\nCapture wild monsters, make them stronger by combining and enhancing, and take down World Bosses together with many other warlords.\n\n■ Collect – 156 monsters to dis",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/38/5c/ad385c15-39e8-c8c0-853e-b981c4d5632c/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
+      "ios_expected_date": "2027-02-02",
+      "brands": [],
+      "focus": false,
+      "pick": true,
+      "selection_reason": "編輯精選 · Com2uS Holdings · 怪獸軍閥系列",
+      "simplified": "怪兽军阀：传奇重生 策略 / 角色扮演 / 娱乐",
+      "gp_id": "com.com2usholdings.monwarrotl.android.google.global.normal",
+      "gp_title": "Monster Warlord: Legend Reborn",
+      "gp_publisher": "Com2uS Holdings",
+      "gp_url": "https://play.google.com/store/apps/details?id=com.com2usholdings.monwarrotl.android.google.global.normal&hl=zh_TW&gl=TW",
+      "gp_status": "preregister",
+      "gp_developer_id": "8817065164862761736",
+      "gp_checked": "2026-12-31",
+      "gp_first_seen": "2026-12-31"
+    },
+    {
+      "game": "超人力霸王：光之英雄",
+      "publisher": "Mover Games Limited",
+      "aliases": [
+        "超人力霸王:光之英雄"
+      ],
+      "regions": [
+        "tw"
+      ],
+      "source": "Apple 台灣商店",
+      "url": "https://apps.apple.com/tw/app/id6830972481",
+      "ios_url": "https://apps.apple.com/tw/app/id6830972481",
+      "status": "iOS 預訂",
+      "app_id": "6830972481",
+      "apple_date": "2027-01-22",
+      "apple_checked": "2026-12-31",
+      "seller": "Mover Games Limited",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/bd/12/24bd12f2-15d8-7ee4-560e-919d4eaf0cb1/2622x1206-tw-00.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/41/a4/9941a4c7-85dc-7ff2-7ded-3d10216d88db/2622x1206-tw-01.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/88/d1/1d88d1d4-9101-8110-3e05-b6c1e9d9cc18/2622x1206-tw-02.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/10/42/d81042ce-f9e6-c709-3d86-c20e9c625b86/2622x1206-tw-03.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/bb/b4/e4bbb4db-e461-bd58-8dab-94b62b6b0b4a/2622x1206-tw-04.jpg/320x480bb.jpg"
+      ],
+      "genre": "卡牌 / 角色扮演",
+      "store_excerpt": "\"正版授權，這次，換你成為光！\n收集跨世代光之英雄，開啟光之冒險！\n\n【正版授權 延續光之傳承】\n從巨人的身影，到經典的必殺光線，與熟悉的英雄重逢，一同續寫光之戰役！\n【精緻3D 重現經典特攝魅力】\n全3D高品質角色建模，搭配華麗光線特效，再現光之戰士的英姿！從經典戰鬥姿態到必殺技釋放瞬間，記憶中的光，高清重現！\n【五人編隊 打造專屬光之戰隊】\n平成之光、宇宙警備隊、黑暗巨人……自由搭配五人陣容，集結經典組合，發揮羈",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3c/d1/08/3cd108ea-8e0a-a41a-c595-a0ed5c965003/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "ios_expected_date": "2027-01-22",
+      "brands": [],
+      "focus": false,
+      "pick": true,
+      "selection_reason": "編輯精選 · Mover Games · 超人力霸王授權卡牌 RPG",
+      "simplified": "",
+      "gp_id": "com.mover.twultraman",
+      "gp_title": "超人力霸王:光之英雄",
+      "gp_publisher": "Mover Games Limited",
+      "gp_url": "https://play.google.com/store/apps/details?id=com.mover.twultraman&hl=zh_TW&gl=TW",
+      "gp_status": "preregister",
+      "gp_checked": "2026-12-31",
+      "gp_first_seen": "2026-12-31"
+    },
+    {
+      "game": "失落神域：倖存者",
+      "publisher": "Mover Games Limited",
+      "aliases": [],
+      "regions": [
+        "tw"
+      ],
+      "source": "Apple 台灣商店",
+      "url": "https://apps.apple.com/tw/app/id6820477628",
+      "ios_url": "https://apps.apple.com/tw/app/id6820477628",
+      "status": "iOS 預訂",
+      "app_id": "6820477628",
+      "apple_date": "2027-01-12",
+      "apple_checked": "2026-12-31",
+      "seller": "Mover Games Limited",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/96/e9/5296e97f-e995-87bf-dd9f-c5bf44b82d3a/2622x1206-1.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/55/f2/21/55f2217a-508d-e2f2-d3ea-db5fed41c10a/2622x1206-2.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/7c/87/b77c8787-daa1-3f97-3a1f-c368322bc370/2622x1206-3.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/cb/b7/7fcbb7d1-70b2-e851-7d75-20eea9d79975/2622x1206-4.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/b9/67/32b967a0-1d6b-7e67-7523-e4f20f5449d1/2622x1206-5.jpg/320x480bb.jpg"
+      ],
+      "genre": "遊戲",
+      "store_excerpt": "諸神同歸於盡，古文明一夕覆滅；龐大神軀崩碎沉降，化作異變與失控神性盤踞的禁忌遺跡。 地表秩序崩潰，凡人不再是高高在上的英雄，而是絕境中的「倖存者」——不為救世，唯有踏入漆黑遺跡，掠奪神骸上殘存的神核與生機，在黑暗吞噬前活著帶走最後的希望！\n\n◈ 遊戲特色 ◈\n▶ 神骸侵蝕，踏入禁忌遺跡\n 舊神殞落，神權文明崩塌，龐大的神骸與魔晶碎片散落於深淵廢墟之中。受到禁忌「魔力晶核」寶箱吸引，你以倖存者之姿深入神域追尋失落碎片—",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/2a/01/7a2a0157-22dd-cc6c-ada9-a34ee9e2825d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "ios_expected_date": "2027-01-12",
+      "brands": [],
+      "focus": false,
+      "pick": true,
+      "selection_reason": "編輯精選 · Mover Games · 繁中冒險 RPG",
+      "simplified": "失落神域：幸存者 游戏 失落神域：幸存者",
+      "gp_id": "com.mover.twd8",
+      "gp_title": "失落神域：倖存者",
+      "gp_publisher": "Mover Games Limited",
+      "gp_url": "https://play.google.com/store/apps/details?id=com.mover.twd8&hl=zh_TW&gl=TW",
+      "gp_status": "preregister",
+      "gp_checked": "2026-12-31",
+      "gp_first_seen": "2026-12-31"
     },
     {
       "game": "鬥陣派出所：警警有條",
@@ -1740,10 +2103,43 @@
       "pick": false,
       "selection_reason": "重點廠商觀察名單",
       "simplified": "塔塔冒险队 休闲 / 角色扮演 莉莉丝"
+    },
+    {
+      "gp_id": "com.dino.steeltw",
+      "gp_title": "巨獸重返",
+      "gp_publisher": "BLANCOZONE NETWORK CO., LIMITED",
+      "gp_url": "https://play.google.com/store/apps/details?id=com.dino.steeltw&hl=zh_TW&gl=TW",
+      "gp_status": "preregister",
+      "genre": "策略",
+      "icon": "https://play-lh.googleusercontent.com/FftiIgi25bLa3cC_RqzFShVnM-PEVo3ciSjcfJALEdV-Gf1HPONBvJSX9ZJzwNteQRjmF85eHMp6IqNyffRoEw",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/7KpuEAtPMJ-k0ZKXcSdc9URsh1UP80EPqYkb7npVsw_q32r0xEOiN-2Yr4svTUHclQKBvDenZoxkbCyP8fIwS-Q",
+        "https://play-lh.googleusercontent.com/cR_whI-LpQKlWMkQA9ubdGqbuFaLNQ-H3oURLyCaAiXzkF-5JHBpZ_ECvsq3mM13yCfXT9mfZBw5_zzm9BuX",
+        "https://play-lh.googleusercontent.com/e8Qn8q9sf1E0MjY24I2Af2ik4YQYSAWH91b4aG_5SN_ORD0el8yYZSKsiqyJjhcIgTnhqiZwhAP6q1Gv52sRqvU",
+        "https://play-lh.googleusercontent.com/VPK3VXGIsRnBoAUvC2gmjW_c93WyuR47ZgY0EYOHy2u0h0pe__khJvCQZP3vgFNJ4f1eyqvepm6D0NgeH9AKHyk",
+        "https://play-lh.googleusercontent.com/zRj9zP5TESji9AdRerL6kAZIhqSOVR9TCFwXx47yB1Xj7HTXgpFoje5Djjroh9fxXJ6JvEpI2JluNwKmOO70bQ"
+      ],
+      "store_excerpt": "廢土世界，巨獸肆虐，人類如何生存？ 曾經繁榮的人類世界因合金巨獸的出現化為烏有，巨獸所到之處，人類流離失所。 生存、逃亡、殺戮在這個世界輪迴了數百年，直到你——一位與眾不同的指揮官出現。 你將帶領倖存者們狩獵巨獸、改造巨獸、訓練部隊、組建同盟，拯救人類最後的家園。  【自由探索世界】 超大廢土世界任你自由探索，追尋曾經的人類遺跡。 罕見巨獸蹤跡？神秘人物求助？稀有資源點？冒險路上還有很多驚喜等著你。  【建造廢土家園",
+      "gp_checked": "2026-12-31",
+      "gp_first_seen": "2026-12-31",
+      "game": "巨獸重返",
+      "publisher": "BLANCOZONE NETWORK CO., LIMITED",
+      "regions": [
+        "tw"
+      ],
+      "status": "Google Play 預訂",
+      "source": "Google Play 台灣商店",
+      "url": "https://play.google.com/store/apps/details?id=com.dino.steeltw&hl=zh_TW&gl=TW",
+      "brands": [],
+      "focus": false,
+      "pick": true,
+      "selection_reason": "編輯精選 · BLANCOZONE · 台灣版末日生存策略遊戲",
+      "simplified": "巨兽重返 巨兽重返"
     }
   ],
   "qimai_observed": "2026-12-31",
   "qimai_url": "https://www.qimai.cn/rank/preOrder/genre/6014/country/tw/order/1/status/3",
   "qimai_count": 13,
-  "sync_date": "2026-12-31"
+  "sync_date": "2026-12-31",
+  "gp_collection_url": "https://play.google.com/store/apps/collection/promotion_3000000d51_pre_registration_games?hl=zh_TW&gl=TW"
 }
