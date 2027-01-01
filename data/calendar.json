@@ -34,8 +34,8 @@
       "app_id": "6789467258",
       "seller": "GORILLA ENTERTAINMENT PTE. LTD.",
       "tw_grossing": {
-        "rank": 61,
-        "date": "2026-12-31"
+        "rank": 94,
+        "date": "2027-01-01"
       },
       "appmagic": {
         "rank": 94,
@@ -81,9 +81,9 @@
       "positioning": "以裝備成長、武器改造與大規模競技為核心的跨平台 MMORPG",
       "slogan": "MMORPG到頭來，還是靠裝備",
       "regions": [
-        "tw",
         "hk",
-        "mo"
+        "mo",
+        "tw"
       ],
       "preorder_url": "https://tw.nexon.com/overgeared/zh/pre-register",
       "teaser_url": "https://tw.nexon.com/overgeared/zh/teaser",
@@ -97,6 +97,11 @@
       "launch_date": "2026-11-26",
       "launch_date_source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MQnlLLTFlRU9LdWFZajZVTGpwTmdURXNXX3dMcFQ5dkwwQVhXQVN1bTFwczkyN3I2cFNxQ2JiQ3F2dHhhTE1aZllNRVNmYUdVM0NwYlhFUTQ?oc=5",
       "app_id": "6673894896",
+      "seller": "NEXON Korea Corporation",
+      "tw_grossing": {
+        "rank": 70,
+        "date": "2027-01-01"
+      },
       "brands": [],
       "focus": false,
       "pick": false,
@@ -438,8 +443,8 @@
       "app_id": "6757695187",
       "seller": "BILIBILI HK LIMITED",
       "tw_grossing": {
-        "rank": 52,
-        "date": "2026-12-31"
+        "rank": 65,
+        "date": "2027-01-01"
       },
       "brands": [
         "B站 bilibili game"
@@ -570,8 +575,8 @@
       "app_id": "6780387121",
       "seller": "Hong Kong Just Game Technology Limited",
       "tw_grossing": {
-        "rank": 10,
-        "date": "2026-12-31"
+        "rank": 18,
+        "date": "2027-01-01"
       },
       "brands": [
         "益世界"
@@ -604,7 +609,7 @@
       "ios_url": "https://apps.apple.com/tw/app/id6841493968",
       "app_id": "6841493968",
       "apple_date": "2027-01-31",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "Startrail Games Limited",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/35/91/8c35917c-2c96-6e11-1af7-aaee5126c4af/2622-1206-1.jpg/320x480bb.jpg",
@@ -626,7 +631,7 @@
       "gp_publisher": "STARTRAIL GAMES",
       "gp_url": "https://play.google.com/store/apps/details?id=com.xttctw.gp&hl=zh_TW&gl=TW",
       "gp_status": "preregister",
-      "gp_checked": "2026-12-31",
+      "gp_checked": "2027-01-01",
       "gp_first_seen": "2026-12-31"
     },
     {
@@ -664,7 +669,7 @@
       "expected_date_source": "巴哈姆特 GNN",
       "app_id": "6804958931",
       "apple_date": "2027-01-14",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "Gravity Game Vision Limited",
       "store_excerpt": "Gravity 正版像素放置 RPG，還原經典端遊畫風，自動戰鬥離線升級，萌寵、轉職、組隊副本玩法豐富，實時聊天結交好友。新人上線還能領4000次連抽，即刻開啟你的冒險之旅！\n\n► 正版授權 經典像素\n Gravity 官方正版授權，原汁原味還原端遊像素畫風。老玩家重溫回憶，新玩家玩轉全新冒險世界！\n► 自動冒險 離線成長\n 全自動戰鬥探索，徹底解放你的雙手。 離線也能收獲海量經驗，日夜不斷輕鬆變強\n► 豐厚資源 爽",
       "ios_expected_date": "2027-01-14",
@@ -680,7 +685,7 @@
       "gp_url": "https://play.google.com/store/apps/details?id=com.ggv.rogohmt.aos&hl=zh_TW&gl=TW",
       "gp_status": "preregister",
       "gp_developer_id": "8503167265868140693",
-      "gp_checked": "2026-12-31",
+      "gp_checked": "2027-01-01",
       "gp_first_seen": "2026-12-31"
     },
     {
@@ -711,7 +716,7 @@
       ],
       "app_id": "6759413398",
       "apple_date": "2027-03-01",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "Kakao Games Corp.",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/30/0b/e8300b8e-6bf9-f551-3e04-50ad45f962a7/02__Uc544_Ud2b8_TW_2622x1206.png/320x480bb.jpg",
@@ -734,7 +739,7 @@
       "gp_url": "https://play.google.com/store/apps/details?id=com.kakaogames.odinq&hl=zh_TW&gl=TW",
       "gp_status": "preregister",
       "gp_developer_id": "6236189329207394247",
-      "gp_checked": "2026-12-31",
+      "gp_checked": "2027-01-01",
       "gp_first_seen": "2026-12-31"
     },
     {
@@ -771,7 +776,7 @@
       "qimai_date": "2027-01-20",
       "qimai_url": "https://www.qimai.cn/app/appstatus/appid/6805117419/country/tw",
       "apple_date": "2027-01-20",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "LINE Games",
       "store_excerpt": "傳說角色、付費禮包，都能親手免費打造的新概念放置型遊戲。\n確實減輕課金負擔，確實保留成長的樂趣，現在就來體驗壓倒性動作的打擊感吧！\n\n【強力推薦給這樣的玩家】\n1. 厭倦了抽卡，想找一款讓時間的付出獲得回報的遊戲的人\n2. 想在放置型遊戲中找到高品質畫面動作的人\n3. 因忙碌的日常生活而疲憊，想找一款放著也能成長的遊戲的人\n\n▶ 免費確定打造傳說角色！\n導入零失敗率的傳說角色免費打造系統。\n來體驗一款投入多少時間就確",
       "ios_expected_date": "2027-01-20",
@@ -786,7 +791,7 @@
       "gp_url": "https://play.google.com/store/apps/details?id=com.linegames.gmi&hl=zh_TW&gl=TW",
       "gp_status": "preregister",
       "gp_developer_id": "7874386212375009123",
-      "gp_checked": "2026-12-31",
+      "gp_checked": "2027-01-01",
       "gp_first_seen": "2026-12-31"
     },
     {
@@ -822,7 +827,7 @@
       "estimated_method": "僅依預約開啟日推算 30–90 天觀察窗，低信心、非官方預測",
       "app_id": "6820426309",
       "apple_date": "2027-01-05",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "NEWTON TECHNOLOGY LIMITED",
       "store_excerpt": "一場橫行魔界的爆裝大刀放置奇談，就此展開！勇者只有一把物理大刀，沒有元素加持，卻身懷「天命 buff」——拿刀砍任何東西都能爆好康。你帶上火、冰、雷三元素大武器幻靈陣，幻靈幫你打怪賺資源，你只要輕鬆掛機、爽爽變強。誰說打遊戲一定要手殘爆肝？碎片時間也能爽玩，不肝不卷，快來當最爽的幻靈勇者！\n\n【神將滿滿 輕鬆變強】\n火幻靈大武器一開，AOE 持續灼燒、鋪場壓制，清怪如割草，爽在範圍；冰幻靈凍結控場，鎖鏈般定身敵人，爽",
       "ios_expected_date": "2027-01-05",
@@ -836,7 +841,7 @@
       "gp_publisher": "Newton Technology Limited",
       "gp_url": "https://play.google.com/store/apps/details?id=com.xsmx.tw.google&hl=zh_TW&gl=TW",
       "gp_status": "preregister",
-      "gp_checked": "2026-12-31",
+      "gp_checked": "2027-01-01",
       "gp_first_seen": "2026-12-31"
     },
     {
@@ -871,8 +876,8 @@
       "app_id": "6799903239",
       "seller": "HongKong Dreamgame Limited",
       "tw_grossing": {
-        "rank": 6,
-        "date": "2026-12-31"
+        "rank": 7,
+        "date": "2027-01-01"
       },
       "brands": [],
       "focus": false,
@@ -948,8 +953,8 @@
       "app_id": "6758292278",
       "seller": "ELEMENTA GAMES PTE. LTD.",
       "tw_grossing": {
-        "rank": 89,
-        "date": "2026-12-31"
+        "rank": 100,
+        "date": "2027-01-01"
       },
       "brands": [],
       "focus": false,
@@ -973,7 +978,7 @@
       "focus": true,
       "app_id": "6805020515",
       "apple_date": "2027-01-06",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "U-LIKE ENTERTAINMENT LIMITED",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/51/65/3e5165a1-4cd6-434a-b484-7dc4d006ee54/2622-0.jpg/320x480bb.jpg",
@@ -996,7 +1001,7 @@
       "gp_url": "https://play.google.com/store/apps/details?id=com.global.zx&hl=zh_TW&gl=TW",
       "gp_status": "preregister",
       "gp_developer_id": "7734083285346131529",
-      "gp_checked": "2026-12-31",
+      "gp_checked": "2027-01-01",
       "gp_first_seen": "2026-12-31"
     },
     {
@@ -1014,7 +1019,7 @@
       "ios_url": "https://apps.apple.com/tw/app/id6788333666",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/90/79/c3907924-c960-dc1b-5edb-bfa9496ab9cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
       "apple_date": "2027-01-07",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "SHARK ENTERTAINMENT LIMITED",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/a0/7c/4da07caf-acc1-f337-f49c-fb8a4e3cfb75/_U67f3_U795eOB2-1-1622x1206.jpg/320x480bb.jpg",
@@ -1037,7 +1042,7 @@
       "gp_url": "https://play.google.com/store/apps/details?id=com.codex.gp.shark&hl=zh_TW&gl=TW",
       "gp_status": "preregister",
       "gp_developer_id": "6748221384782581411",
-      "gp_checked": "2026-12-31",
+      "gp_checked": "2027-01-01",
       "gp_first_seen": "2026-12-31"
     },
     {
@@ -1055,7 +1060,7 @@
       "ios_url": "https://apps.apple.com/tw/app/id6749342133",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/d8/23/b0d823a2-6229-3533-1537-7c690070b5ba/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png",
       "apple_date": "2027-01-14",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "Sanrio",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/d1/1a/70d11aa1-4ba4-d281-83bf-076c9372ece9/US_U7248_os_store_A0101_260909_O06_1320_U00d72868.png/320x480bb.jpg",
@@ -1077,7 +1082,7 @@
       "gp_publisher": "SANRIO CO.,LTD.",
       "gp_url": "https://play.google.com/store/apps/details?id=jp.co.sanrio.kawaiimelive&hl=zh_TW&gl=TW",
       "gp_status": "preregister",
-      "gp_checked": "2026-12-31",
+      "gp_checked": "2027-01-01",
       "gp_first_seen": "2026-12-31"
     },
     {
@@ -1095,7 +1100,7 @@
       "ios_url": "https://apps.apple.com/tw/app/id6780335064",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/35/bb/8535bbb8-7d74-240f-bff7-2d4cd09b9c39/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
       "apple_date": "2027-01-15",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "Heart Core Entertainment (H.K.) Co., Limited",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/40/91/6c409150-8dac-711f-ec4f-a763de760628/_U5546_U5e97_U9996_U56fe-iOS-2868x1320px-_U7e41_U4e2d.png/320x480bb.jpg",
@@ -1117,7 +1122,7 @@
       "gp_publisher": "心誠娛樂",
       "gp_url": "https://play.google.com/store/apps/details?id=com.heartcore.ananta.tw&hl=zh_TW&gl=TW",
       "gp_status": "preregister",
-      "gp_checked": "2026-12-31",
+      "gp_checked": "2027-01-01",
       "gp_first_seen": "2026-12-31"
     },
     {
@@ -1135,7 +1140,7 @@
       "ios_url": "https://apps.apple.com/tw/app/id6783646308",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/a6/e2/dba6e2ca-abfc-adc5-3d25-072808e8339c/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png",
       "apple_date": "2027-01-25",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "XINGXING INTERNATIONAL CO.,LIMITED",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/12/17/61/121761ee-79ad-018f-4dd3-88e6836adaba/_U9996_U56fe.jpg/320x480bb.jpg",
@@ -1157,7 +1162,7 @@
       "gp_publisher": "Tianlejoy",
       "gp_url": "https://play.google.com/store/apps/details?id=com.manaera.gggame&hl=zh_TW&gl=TW",
       "gp_status": "released",
-      "gp_checked": "2026-12-31"
+      "gp_checked": "2027-01-01"
     },
     {
       "game": "中年騎士 金大叔：初代放置RPG",
@@ -1174,7 +1179,7 @@
       "ios_url": "https://apps.apple.com/tw/app/id6762336894",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/6e/1b/ac6e1b9e-3b6e-4137-ea78-fb9af173e261/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
       "apple_date": "2027-01-29",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "NADDIC GAMES Co Ltd.",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8f/75/5e/8f755eae-36e0-db51-21e0-3a00a14bbcb8/bongsik2_ios_ZHT_01_idle.png/320x480bb.jpg",
@@ -1197,7 +1202,7 @@
       "gp_url": "https://play.google.com/store/apps/details?id=com.naddic.bongsik2&hl=zh_TW&gl=TW",
       "gp_status": "preregister",
       "gp_developer_id": "9008320467149344433",
-      "gp_checked": "2026-12-31",
+      "gp_checked": "2027-01-01",
       "gp_first_seen": "2026-12-31"
     },
     {
@@ -1215,7 +1220,7 @@
       "ios_url": "https://apps.apple.com/tw/app/id6740911222",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/2d/5e/bc2d5e87-5ec6-ad5b-112b-84df4274b162/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
       "apple_date": "2027-01-31",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "Beeworks co.,Ltd.",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/71/a5/fa71a552-2244-9def-d76e-bb8a0b3ed049/tw_iphone_title.PNG/320x480bb.jpg",
@@ -1238,7 +1243,7 @@
       "gp_url": "https://play.google.com/store/apps/details?id=jp.co.beeworks.nameko.tei&hl=zh_TW&gl=TW",
       "gp_status": "preregister",
       "gp_developer_id": "8786226368526474301",
-      "gp_checked": "2026-12-31",
+      "gp_checked": "2027-01-01",
       "gp_first_seen": "2026-12-31"
     },
     {
@@ -1256,7 +1261,7 @@
       "ios_url": "https://apps.apple.com/tw/app/id6779527511",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/a7/f1/37a7f1f8-1a33-1cef-a605-8523952202e5/AppIcon-0-0-1x_U007ephone-0-1-85-220.jpeg/180x180bb.png",
       "apple_date": "2027-02-01",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "Neptune Company",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/ba/32/a9ba32a9-ca62-e069-e785-32ad2e7a563e/WD_SC_01_TC_2556x1179.jpg/320x480bb.jpg",
@@ -1279,7 +1284,7 @@
       "gp_url": "https://play.google.com/store/apps/details?id=com.neptune.windtrace&hl=zh_TW&gl=TW",
       "gp_status": "preregister",
       "gp_developer_id": "7000232093175158762",
-      "gp_checked": "2026-12-31",
+      "gp_checked": "2027-01-01",
       "gp_first_seen": "2026-12-31"
     },
     {
@@ -1297,7 +1302,7 @@
       "ios_url": "https://apps.apple.com/tw/app/id6449565026",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/e5/98/b5e59806-c634-b21e-cf08-d446c1a8a704/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
       "apple_date": "2027-02-12",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "TEAM42 CO., LTD.",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cb/4e/38/cb4e3825-ff38-f4df-caed-9dcc5c78d022/iPhone_2622x1206_01tc.png/320x480bb.jpg",
@@ -1320,7 +1325,7 @@
       "gp_url": "https://play.google.com/store/apps/details?id=kr.team42.bi.client&hl=zh_TW&gl=TW",
       "gp_status": "preregister",
       "gp_developer_id": "9115065618870615433",
-      "gp_checked": "2026-12-31",
+      "gp_checked": "2027-01-01",
       "gp_first_seen": "2026-12-31"
     },
     {
@@ -1338,7 +1343,7 @@
       "ios_url": "https://apps.apple.com/tw/app/id6746180100",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/62/13/de62139d-ae7f-bd1d-ef0b-c8d76b4f60f4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
       "apple_date": "2027-03-31",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "Konami Digital Entertainment Co., Ltd.",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/66/be/f0/66bef052-0d08-63ab-d372-4f8e836a5881/TW_SuikodenSP_Screenshot_iOS_2868x1320_2026_01_01.png/320x480bb.jpg",
@@ -1360,7 +1365,7 @@
       "gp_publisher": "KONAMI",
       "gp_url": "https://play.google.com/store/apps/details?id=jp.konami.suikoden.starleap&hl=zh_TW&gl=TW",
       "gp_status": "preregister",
-      "gp_checked": "2026-12-31",
+      "gp_checked": "2027-01-01",
       "gp_first_seen": "2026-12-31"
     },
     {
@@ -1378,7 +1383,7 @@
       "ios_url": "https://apps.apple.com/tw/app/id6759781273",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/04/c4/c804c444-edbb-fce9-5f9e-e3fdc542e89d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
       "apple_date": "2027-03-31",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "Smilegate, Inc.",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/a2/f6/baa2f6ef-6c54-9d48-c8fd-209447cb9c65/DA_1179x2556_TW_Ud3ec_Uc2a4_Ud130.jpg/320x480bb.jpg",
@@ -1401,7 +1406,7 @@
       "gp_url": "https://play.google.com/store/apps/details?id=com.smilegate.deadaccount.stove.google&hl=zh_TW&gl=TW",
       "gp_status": "preregister",
       "gp_developer_id": "5153970434677900725",
-      "gp_checked": "2026-12-31",
+      "gp_checked": "2027-01-01",
       "gp_first_seen": "2026-12-31"
     },
     {
@@ -1419,7 +1424,7 @@
       "ios_url": "https://apps.apple.com/tw/app/id6745814650",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/74/b5/9474b558-2642-8893-fad6-451f17a95742/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png",
       "apple_date": "2027-04-01",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "COGNOSPHERE PTE. LTD.",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/8d/2b/4f8d2b04-09bc-4c0b-b5e3-8c22a464f17a/CHT-KV-2556_U00d71179.jpg/320x480bb.jpg",
@@ -1452,7 +1457,7 @@
       "ios_url": "https://apps.apple.com/tw/app/id6786529686",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/0b/af/d00baff9-be33-43ee-4a69-2bf428381e28/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
       "apple_date": "2027-04-28",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "INFINITY PULSE INTERACTIVE GROUP LIMITED",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/90/09/939009f4-52b9-d633-5bf3-94813468aec0/_U7f6e_U9876_U56fe.jpg/320x480bb.jpg",
@@ -1485,7 +1490,7 @@
       "status": "iOS 預訂",
       "app_id": "6809360644",
       "apple_date": "2027-02-28",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "Bandai Namco Entertainment Inc.",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/94/29/46942919-1c1e-352c-3f64-ed37ad2462fb/01-01_12842778_tw.jpg/320x480bb.jpg",
@@ -1507,7 +1512,7 @@
       "gp_publisher": "Bandai Namco Entertainment Inc.",
       "gp_url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.gundamblitzorder_ww&hl=zh_TW&gl=TW",
       "gp_status": "preregister",
-      "gp_checked": "2026-12-31",
+      "gp_checked": "2027-01-01",
       "gp_first_seen": "2026-12-31"
     },
     {
@@ -1523,7 +1528,7 @@
       "status": "iOS 預訂",
       "app_id": "6762597050",
       "apple_date": "2027-02-16",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "Hong Kong Black Beard Game Limited",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/ae/1c/67ae1c72-3bf9-5530-8991-2c5be8e66a3b/2208x1242-0.jpg/406x228bb.jpg",
@@ -1547,7 +1552,7 @@
       "gp_url": "https://play.google.com/store/apps/details?id=com.bbgame.taiko.gp.asia&hl=zh_TW&gl=TW",
       "gp_status": "preregister",
       "gp_developer_id": "7134190702847774609",
-      "gp_checked": "2026-12-31",
+      "gp_checked": "2027-01-01",
       "gp_first_seen": "2026-12-31"
     },
     {
@@ -1563,7 +1568,7 @@
       "status": "iOS 預訂",
       "app_id": "6776575982",
       "apple_date": "2027-02-26",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "Com2uS Holdings Corporation",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/31/38/2d313850-0539-aac5-286e-6b0ddfd271c1/iphone_2688x1242_tw_05.png/320x480bb.jpg",
@@ -1587,7 +1592,7 @@
       "gp_url": "https://play.google.com/store/apps/details?id=com.com2usholdings.rose.android.google.global.normal&hl=zh_TW&gl=TW",
       "gp_status": "preregister",
       "gp_developer_id": "8817065164862761736",
-      "gp_checked": "2026-12-31",
+      "gp_checked": "2027-01-01",
       "gp_first_seen": "2026-12-31"
     },
     {
@@ -1605,7 +1610,7 @@
       "status": "iOS 預訂",
       "app_id": "6830086143",
       "apple_date": "2027-02-02",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "Com2uS Holdings Corporation",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/ab/d6/b3abd6a5-93eb-f4c1-7f4c-55f619880103/iphone_1290x2796_en_01.png/320x480bb.jpg",
@@ -1629,7 +1634,7 @@
       "gp_url": "https://play.google.com/store/apps/details?id=com.com2usholdings.monwarrotl.android.google.global.normal&hl=zh_TW&gl=TW",
       "gp_status": "preregister",
       "gp_developer_id": "8817065164862761736",
-      "gp_checked": "2026-12-31",
+      "gp_checked": "2027-01-01",
       "gp_first_seen": "2026-12-31"
     },
     {
@@ -1647,7 +1652,7 @@
       "status": "iOS 預訂",
       "app_id": "6830972481",
       "apple_date": "2027-01-22",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "Mover Games Limited",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/bd/12/24bd12f2-15d8-7ee4-560e-919d4eaf0cb1/2622x1206-tw-00.jpg/320x480bb.jpg",
@@ -1670,7 +1675,7 @@
       "gp_publisher": "Mover Games Limited",
       "gp_url": "https://play.google.com/store/apps/details?id=com.mover.twultraman&hl=zh_TW&gl=TW",
       "gp_status": "preregister",
-      "gp_checked": "2026-12-31",
+      "gp_checked": "2027-01-01",
       "gp_first_seen": "2026-12-31"
     },
     {
@@ -1686,7 +1691,7 @@
       "status": "iOS 預訂",
       "app_id": "6820477628",
       "apple_date": "2027-01-12",
-      "apple_checked": "2026-12-31",
+      "apple_checked": "2027-01-01",
       "seller": "Mover Games Limited",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/96/e9/5296e97f-e995-87bf-dd9f-c5bf44b82d3a/2622x1206-1.jpg/320x480bb.jpg",
@@ -1709,7 +1714,7 @@
       "gp_publisher": "Mover Games Limited",
       "gp_url": "https://play.google.com/store/apps/details?id=com.mover.twd8&hl=zh_TW&gl=TW",
       "gp_status": "preregister",
-      "gp_checked": "2026-12-31",
+      "gp_checked": "2027-01-01",
       "gp_first_seen": "2026-12-31"
     },
     {
@@ -1741,10 +1746,10 @@
       "pick": false,
       "simplified": "斗阵派出所：警警有条 策略 / 娱乐",
       "tw_grossing": {
-        "rank": 59,
-        "date": "2026-12-31"
+        "rank": 72,
+        "date": "2027-01-01"
       },
-      "selection_reason": "台灣 iOS 遊戲暢銷榜第 59 名（2026-12-31）"
+      "selection_reason": "台灣 iOS 遊戲暢銷榜第 72 名（2027-01-01）"
     },
     {
       "game": "封魔道士：鬼鎮摸金",
@@ -1775,10 +1780,10 @@
       "pick": false,
       "simplified": "封魔道士：鬼镇摸金",
       "tw_grossing": {
-        "rank": 64,
-        "date": "2026-12-31"
+        "rank": 98,
+        "date": "2027-01-01"
       },
-      "selection_reason": "台灣 iOS 遊戲暢銷榜第 64 名（2026-12-31）"
+      "selection_reason": "台灣 iOS 遊戲暢銷榜第 98 名（2027-01-01）"
     },
     {
       "game": "天外星原：魔女覺醒",
@@ -1809,10 +1814,10 @@
       "pick": false,
       "simplified": "天外星原：魔女觉醒 动作 / 角色扮演",
       "tw_grossing": {
-        "rank": 38,
-        "date": "2026-12-31"
+        "rank": 43,
+        "date": "2027-01-01"
       },
-      "selection_reason": "台灣 iOS 遊戲暢銷榜第 38 名（2026-12-31）"
+      "selection_reason": "台灣 iOS 遊戲暢銷榜第 43 名（2027-01-01）"
     },
     {
       "game": "怪物必須死",
@@ -1887,8 +1892,8 @@
       "pick": false,
       "simplified": "三国志·战棋版 灵犀",
       "tw_grossing": {
-        "rank": 34,
-        "date": "2026-12-31"
+        "rank": 54,
+        "date": "2027-01-01"
       },
       "selection_reason": "重點廠商觀察名單"
     },
@@ -1921,10 +1926,10 @@
       "pick": false,
       "simplified": "我的斩魔刀：吞噬放置RPG 动作 / 角色扮演",
       "tw_grossing": {
-        "rank": 66,
-        "date": "2026-12-31"
+        "rank": 74,
+        "date": "2027-01-01"
       },
-      "selection_reason": "台灣 iOS 遊戲暢銷榜第 66 名（2026-12-31）"
+      "selection_reason": "台灣 iOS 遊戲暢銷榜第 74 名（2027-01-01）"
     },
     {
       "game": "魔物獵人：旅人",
@@ -1955,10 +1960,10 @@
       "pick": false,
       "simplified": "魔物猎人：旅人 动作 / 角色扮演 / 娱乐",
       "tw_grossing": {
-        "rank": 35,
-        "date": "2026-12-31"
+        "rank": 39,
+        "date": "2027-01-01"
       },
-      "selection_reason": "台灣 iOS 遊戲暢銷榜第 35 名（2026-12-31）"
+      "selection_reason": "台灣 iOS 遊戲暢銷榜第 39 名（2027-01-01）"
     },
     {
       "game": "遺棄之地TD",
@@ -1989,10 +1994,10 @@
       "pick": false,
       "simplified": "遗弃之地TD",
       "tw_grossing": {
-        "rank": 48,
-        "date": "2026-12-31"
+        "rank": 89,
+        "date": "2027-01-01"
       },
-      "selection_reason": "台灣 iOS 遊戲暢銷榜第 48 名（2026-12-31）"
+      "selection_reason": "台灣 iOS 遊戲暢銷榜第 89 名（2027-01-01）"
     },
     {
       "game": "機動三國-送你5000抽不要太激動",
@@ -2023,10 +2028,10 @@
       "pick": false,
       "simplified": "机动三国-送你5000抽不要太激动",
       "tw_grossing": {
-        "rank": 53,
-        "date": "2026-12-31"
+        "rank": 68,
+        "date": "2027-01-01"
       },
-      "selection_reason": "台灣 iOS 遊戲暢銷榜第 53 名（2026-12-31）"
+      "selection_reason": "台灣 iOS 遊戲暢銷榜第 68 名（2027-01-01）"
     },
     {
       "game": "王國W：血盟之誓",
@@ -2057,10 +2062,10 @@
       "pick": false,
       "simplified": "王国W：血盟之誓 角色扮演 / 冒险",
       "tw_grossing": {
-        "rank": 85,
-        "date": "2026-12-31"
+        "rank": 47,
+        "date": "2027-01-01"
       },
-      "selection_reason": "台灣 iOS 遊戲暢銷榜第 85 名（2026-12-31）"
+      "selection_reason": "台灣 iOS 遊戲暢銷榜第 47 名（2027-01-01）"
     },
     {
       "game": "StepHaven：計步器小鎮・療癒走路遊戲",
@@ -2121,8 +2126,8 @@
       "genre": "休閒 / 角色扮演",
       "store_excerpt": "【收集！100+塔塔輕鬆拿下！】\n拒絕千篇一律的設計——流口水的靈果蛙、委屈臉的鴨梨……每一隻都可愛爆棚。新玩家首月就有機會收集所有塔塔！\n\n【進化！萌度爆表但實力超標！】\n餵食，進化，實力增強！一路到霸氣四階狀態！還能隨機觸發異色形態，看看你能解鎖多少？\n\n【對戰！部署陣營，和臭臭一較高下！】\n屬性相剋、陣型部署、流派組合任你玩轉，碾壓蜂擁而至的臭臭大軍！\n\n【建造！為塔塔打造專屬小家】\n一磚一瓦，幫塔塔們打造一座",
       "tw_grossing": {
-        "rank": 3,
-        "date": "2026-12-31"
+        "rank": 8,
+        "date": "2027-01-01"
       },
       "appmagic": {
         "rank": 10,
@@ -2154,7 +2159,7 @@
         "https://play-lh.googleusercontent.com/zRj9zP5TESji9AdRerL6kAZIhqSOVR9TCFwXx47yB1Xj7HTXgpFoje5Djjroh9fxXJ6JvEpI2JluNwKmOO70bQ"
       ],
       "store_excerpt": "廢土世界，巨獸肆虐，人類如何生存？ 曾經繁榮的人類世界因合金巨獸的出現化為烏有，巨獸所到之處，人類流離失所。 生存、逃亡、殺戮在這個世界輪迴了數百年，直到你——一位與眾不同的指揮官出現。 你將帶領倖存者們狩獵巨獸、改造巨獸、訓練部隊、組建同盟，拯救人類最後的家園。  【自由探索世界】 超大廢土世界任你自由探索，追尋曾經的人類遺跡。 罕見巨獸蹤跡？神秘人物求助？稀有資源點？冒險路上還有很多驚喜等著你。  【建造廢土家園",
-      "gp_checked": "2026-12-31",
+      "gp_checked": "2027-01-01",
       "gp_first_seen": "2026-12-31",
       "game": "巨獸重返",
       "publisher": "BLANCOZONE NETWORK CO., LIMITED",
@@ -2174,6 +2179,6 @@
   "qimai_observed": "2026-12-31",
   "qimai_url": "https://www.qimai.cn/rank/preOrder/genre/6014/country/tw/order/1/status/3",
   "qimai_count": 13,
-  "sync_date": "2026-12-31",
+  "sync_date": "2027-01-01",
   "gp_collection_url": "https://play.google.com/store/apps/collection/promotion_3000000d51_pre_registration_games?hl=zh_TW&gl=TW"
 }
